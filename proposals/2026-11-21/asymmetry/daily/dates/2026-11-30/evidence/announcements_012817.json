@@ -7,7 +7,7 @@
   "family": "manager_012817",
   "code": "012817",
   "status": "collected",
-  "checked_at": "2026-11-30T16:45:37.682845+08:00",
+  "checked_at": "2026-11-30T17:54:43.190487+08:00",
   "publication_date": "2026-10-27",
   "date_candidates": [
     {
@@ -31,7 +31,7 @@
       "publication_date": "2026-08-31"
     }
   ],
-  "content_sha256": "4fdc88f15c1b9ad48c056d5c49c8ada3b641d342fdcbef9753197353cd6ea6a5",
+  "content_sha256": "b121e8ab85388a218717d6cb24677a3a98feaa552d3d40128f9517d7e07e8d67",
   "excerpt": "",
   "http_status": 200,
   "error": null,
@@ -39,9 +39,9 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "announcements_012817",
-    "checked_at": "2026-11-30T16:45:37.682845+08:00",
+    "checked_at": "2026-11-30T17:54:43.190487+08:00",
     "publication_date": "2026-10-27",
-    "content_sha256": "4fdc88f15c1b9ad48c056d5c49c8ada3b641d342fdcbef9753197353cd6ea6a5",
+    "content_sha256": "b121e8ab85388a218717d6cb24677a3a98feaa552d3d40128f9517d7e07e8d67",
     "status": "collected",
     "announcements": {
       "items": [
@@ -87,7 +87,7 @@
         }
       ],
       "records_returned": 20,
-      "api_total_count": 251,
+      "api_total_count": 252,
       "window": "first 20 announcements only; older or omitted pages are not reviewed",
       "excluded_future_count": 0,
       "fact_reverified": false
@@ -117,7 +117,7 @@
     "excerpt": ""
   },
   "stale": false,
-  "bytes": 5653,
+  "bytes": 5634,
   "final_url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=012817&pageIndex=1&pageSize=20&type=0",
   "announcements": {
     "items": [
@@ -163,11 +163,11 @@
       }
     ],
     "records_returned": 20,
-    "api_total_count": 251,
+    "api_total_count": 252,
     "window": "first 20 announcements only; older or omitted pages are not reviewed",
     "excluded_future_count": 0,
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "unchanged bytes; not reverified"
+  "change_status": "changed"
 }

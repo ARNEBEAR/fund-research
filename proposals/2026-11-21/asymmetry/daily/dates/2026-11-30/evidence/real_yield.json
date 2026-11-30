@@ -7,7 +7,7 @@
   "group": "macro_market",
   "scope": "current index or series; linked release bodies are not collected",
   "status": "collected",
-  "checked_at": "2026-11-30T16:45:22.342027+08:00",
+  "checked_at": "2026-11-30T17:54:29.675570+08:00",
   "publication_date": "2026-11-25",
   "date_candidates": [],
   "content_sha256": "7f55e2fc8b403d9d6b8b57f100965b12dee3920344a92f298c973c0657704de7",
@@ -18,7 +18,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "real_yield",
-    "checked_at": "2026-11-30T16:45:22.342027+08:00",
+    "checked_at": "2026-11-30T17:54:29.675570+08:00",
     "publication_date": "2026-11-25",
     "content_sha256": "7f55e2fc8b403d9d6b8b57f100965b12dee3920344a92f298c973c0657704de7",
     "status": "collected",
