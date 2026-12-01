@@ -7,7 +7,7 @@
   "group": "macro_market",
   "scope": "current index or series; linked release bodies are not collected",
   "status": "collected",
-  "checked_at": "2026-12-02T00:19:24.092384+08:00",
+  "checked_at": "2026-12-02T01:26:22.591117+08:00",
   "publication_date": "2026-11-27",
   "date_candidates": [],
   "content_sha256": "8214b393cc6ed3981925343f23bd1408c43540c663e2066c9b071697adc5b082",
@@ -18,7 +18,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "real_yield",
-    "checked_at": "2026-12-02T00:19:24.092384+08:00",
+    "checked_at": "2026-12-02T01:26:22.591117+08:00",
     "publication_date": "2026-11-27",
     "content_sha256": "8214b393cc6ed3981925343f23bd1408c43540c663e2066c9b071697adc5b082",
     "status": "collected",
@@ -38,5 +38,5 @@
   },
   "excerpt_scope": "latest structured observation; not an article",
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }

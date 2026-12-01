@@ -7,7 +7,7 @@
   "family": "manager_027170",
   "code": "027170",
   "status": "collected",
-  "checked_at": "2026-12-02T00:19:54.589494+08:00",
+  "checked_at": "2026-12-02T01:26:32.542594+08:00",
   "publication_date": "2026-10-29",
   "date_candidates": [
     {
@@ -44,7 +44,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "announcements_027170",
-    "checked_at": "2026-12-02T00:19:54.589494+08:00",
+    "checked_at": "2026-12-02T01:26:32.542594+08:00",
     "publication_date": "2026-10-29",
     "content_sha256": "06ab39900bda2efc1c602bf9b2926e80e09bf241c2cbff132276db16f466f85b",
     "status": "collected",

@@ -8,7 +8,7 @@
   "code": "019032",
   "product_kind": "fund",
   "status": "collected",
-  "checked_at": "2026-12-02T00:19:31.059171+08:00",
+  "checked_at": "2026-12-02T01:26:26.622643+08:00",
   "publication_date": "2026-12-01",
   "date_candidates": [],
   "content_sha256": "3483c1e2a616fbab1398076fa545c32bdb334e33af3fb53d1b5beaee64619be5",
@@ -19,7 +19,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "nav_019032",
-    "checked_at": "2026-12-02T00:19:31.059171+08:00",
+    "checked_at": "2026-12-02T01:26:26.622643+08:00",
     "publication_date": "2026-12-01",
     "content_sha256": "3483c1e2a616fbab1398076fa545c32bdb334e33af3fb53d1b5beaee64619be5",
     "status": "collected",
@@ -58,5 +58,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }
