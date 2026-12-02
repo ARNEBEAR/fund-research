@@ -7,7 +7,7 @@
   "family": "manager_011066",
   "code": "011066",
   "status": "collected",
-  "checked_at": "2026-12-03T05:46:48.840204+08:00",
+  "checked_at": "2026-12-03T06:46:33.235896+08:00",
   "publication_date": "2026-10-27",
   "date_candidates": [
     {
@@ -59,7 +59,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "announcements_011066",
-    "checked_at": "2026-12-03T05:46:48.840204+08:00",
+    "checked_at": "2026-12-03T06:46:33.235896+08:00",
     "publication_date": "2026-10-27",
     "content_sha256": "54a58ae1a4b83f40e2701b8080179d647f62247059c14118231fdee66e1b0916",
     "status": "collected",

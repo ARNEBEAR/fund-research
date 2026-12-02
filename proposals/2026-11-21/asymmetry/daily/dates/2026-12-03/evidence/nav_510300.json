@@ -8,7 +8,7 @@
   "code": "510300",
   "product_kind": "etf",
   "status": "collected",
-  "checked_at": "2026-12-03T05:46:46.529025+08:00",
+  "checked_at": "2026-12-03T06:46:31.938703+08:00",
   "publication_date": "2026-12-02",
   "date_candidates": [],
   "content_sha256": "e663efd37ee3c1289c6e4ee22d7b7c702e171e87bfbac0c1f6d2ef6ee4cd957b",
@@ -19,7 +19,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "nav_510300",
-    "checked_at": "2026-12-03T05:46:46.529025+08:00",
+    "checked_at": "2026-12-03T06:46:31.938703+08:00",
     "publication_date": "2026-12-02",
     "content_sha256": "e663efd37ee3c1289c6e4ee22d7b7c702e171e87bfbac0c1f6d2ef6ee4cd957b",
     "status": "collected",
@@ -58,5 +58,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }
