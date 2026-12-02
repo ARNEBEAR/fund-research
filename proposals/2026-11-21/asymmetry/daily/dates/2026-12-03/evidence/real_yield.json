@@ -1,0 +1,35 @@
+{
+  "id": "real_yield",
+  "name": "FRED十年实际利率",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
+  "kind": "csv",
+  "family": "rates",
+  "group": "macro_market",
+  "scope": "current index or series; linked release bodies are not collected",
+  "status": "failed",
+  "checked_at": "2026-12-03T05:46:39.881920+08:00",
+  "publication_date": null,
+  "date_candidates": [],
+  "content_sha256": null,
+  "excerpt": "",
+  "http_status": null,
+  "error": "TimeoutError",
+  "fact_reverified": false,
+  "requires_independent_review": true,
+  "last_success": {
+    "id": "real_yield",
+    "checked_at": "2026-12-02T01:26:22.591117+08:00",
+    "publication_date": "2026-11-27",
+    "content_sha256": "8214b393cc6ed3981925343f23bd1408c43540c663e2066c9b071697adc5b082",
+    "status": "collected",
+    "observation": {
+      "date": "2026-11-27",
+      "value_pct": 2.79
+    },
+    "date_candidates": [],
+    "excerpt": "Observed 10-year real yield: 2026-11-27, 2.79%. No forecast."
+  },
+  "stale": true,
+  "attempted": true,
+  "change_status": "first observation or unavailable"
+}
