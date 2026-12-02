@@ -1,14 +1,14 @@
 {
-  "generated_on": "2026-12-02",
+  "generated_on": "2026-12-03",
   "type": "archive_home",
-  "sha256": "e5d11e645283800f5b99e99bd4628b2c233128f660147b79b5711be8544ebb61",
+  "sha256": "4088d86bab34aebbccc3329d4795dc39d6d26f78c15476f307fabe55427e0246",
   "latest_report": {
-    "date": "2026-12-02",
-    "path": "reports/2026-12-02/",
+    "date": "2026-12-03",
+    "path": "reports/2026-12-03/",
     "title": "目标组合 · 最新判断与条件赔率",
     "type": "target_portfolio_review",
-    "nav_cutoff": "2026-12-01",
+    "nav_cutoff": "2026-12-02",
     "revision": 1,
-    "html_sha256": "a4ef178fa18cf9432187932c463fc67c92b0ba23ae7d1f7667344165fb362106"
+    "html_sha256": "794a71c7e416e0a5e12aa6350793ace9c406e8f808942f3a5854ec2d1139a0ad"
   }
 }
