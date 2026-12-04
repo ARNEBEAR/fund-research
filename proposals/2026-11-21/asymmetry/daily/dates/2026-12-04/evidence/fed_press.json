@@ -7,7 +7,7 @@
   "group": "macro_market",
   "scope": "current index or series; linked release bodies are not collected",
   "status": "collected",
-  "checked_at": "2026-12-04T09:15:43.852539+08:00",
+  "checked_at": "2026-12-04T10:01:03.398351+08:00",
   "publication_date": "2026-12-01",
   "date_candidates": [
     {
@@ -139,7 +139,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "fed_press",
-    "checked_at": "2026-12-04T09:15:43.852539+08:00",
+    "checked_at": "2026-12-04T10:01:03.398351+08:00",
     "publication_date": "2026-12-01",
     "content_sha256": "e8275cd98cd802baba497c1247609eb291fabec859e4befbe3a02519e6ef93a6",
     "status": "collected",

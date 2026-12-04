@@ -7,7 +7,7 @@
   "group": "macro_market",
   "scope": "current index or series; linked release bodies are not collected",
   "status": "collected",
-  "checked_at": "2026-12-04T09:15:43.852354+08:00",
+  "checked_at": "2026-12-04T10:01:03.398012+08:00",
   "publication_date": "2026-11-27",
   "date_candidates": [
     {
@@ -109,7 +109,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "sse_latest",
-    "checked_at": "2026-12-04T09:15:43.852354+08:00",
+    "checked_at": "2026-12-04T10:01:03.398012+08:00",
     "publication_date": "2026-11-27",
     "content_sha256": "962e5bb5300d9156cb30905f58010931607cfd069cdee1e651905a7a3502eb64",
     "status": "collected",
