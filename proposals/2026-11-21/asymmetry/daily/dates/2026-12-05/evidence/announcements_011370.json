@@ -7,7 +7,7 @@
   "family": "manager_011370",
   "code": "011370",
   "status": "collected",
-  "checked_at": "2026-12-05T16:06:10.309986+08:00",
+  "checked_at": "2026-12-05T17:08:40.650310+08:00",
   "publication_date": "2026-10-27",
   "date_candidates": [
     {
@@ -49,7 +49,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "announcements_011370",
-    "checked_at": "2026-12-05T16:06:10.309986+08:00",
+    "checked_at": "2026-12-05T17:08:40.650310+08:00",
     "publication_date": "2026-10-27",
     "content_sha256": "a4994e73b2653daf58fa1e4ceeea7476f8fdc6e1305449a65e588ebf180f8d83",
     "status": "collected",

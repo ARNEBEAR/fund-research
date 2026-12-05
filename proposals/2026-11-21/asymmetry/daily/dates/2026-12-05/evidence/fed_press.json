@@ -7,7 +7,7 @@
   "group": "macro_market",
   "scope": "current index or series; linked release bodies are not collected",
   "status": "collected",
-  "checked_at": "2026-12-05T16:05:53.803691+08:00",
+  "checked_at": "2026-12-05T17:08:25.500090+08:00",
   "publication_date": "2026-12-04",
   "date_candidates": [
     {
@@ -139,7 +139,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "fed_press",
-    "checked_at": "2026-12-05T16:05:53.803691+08:00",
+    "checked_at": "2026-12-05T17:08:25.500090+08:00",
     "publication_date": "2026-12-04",
     "content_sha256": "c5d8ce4e1f205b936a3c3a33412f3bdb5dd36125ad58cc2571e593059f30b32c",
     "status": "collected",
@@ -273,5 +273,5 @@
   "excerpt_scope": "fresh official feed titles, not full linked articles",
   "excluded_future_count": 0,
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }

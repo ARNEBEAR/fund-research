@@ -7,7 +7,7 @@
   "family": "manager_021902",
   "code": "021902",
   "status": "collected",
-  "checked_at": "2026-12-05T16:06:05.580765+08:00",
+  "checked_at": "2026-12-05T17:08:36.988031+08:00",
   "publication_date": "2026-10-27",
   "date_candidates": [
     {
@@ -39,7 +39,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "announcements_021902",
-    "checked_at": "2026-12-05T16:06:05.580765+08:00",
+    "checked_at": "2026-12-05T17:08:36.988031+08:00",
     "publication_date": "2026-10-27",
     "content_sha256": "853516def05ee9dd035d9de6c8d251b5bbf0ccdccb8fe4c508275fe35e0a2bdb",
     "status": "collected",
