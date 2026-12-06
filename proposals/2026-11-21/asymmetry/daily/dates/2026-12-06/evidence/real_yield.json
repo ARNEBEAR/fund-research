@@ -6,14 +6,14 @@
   "family": "rates",
   "group": "macro_market",
   "scope": "current index or series; linked release bodies are not collected",
-  "status": "collected",
-  "checked_at": "2026-12-06T15:52:13.902378+08:00",
-  "publication_date": "2026-12-03",
+  "status": "failed",
+  "checked_at": "2026-12-06T16:54:27.114161+08:00",
+  "publication_date": null,
   "date_candidates": [],
-  "content_sha256": "815d4e05c53b6a7136d0a66ecb984f0bd460b366c56f63cd8a858ccdb6e13ee1",
-  "excerpt": "Observed 10-year real yield: 2026-12-03, 2.95%. No forecast.",
-  "http_status": 200,
-  "error": null,
+  "content_sha256": null,
+  "excerpt": "",
+  "http_status": null,
+  "error": "TimeoutError",
   "fact_reverified": false,
   "requires_independent_review": true,
   "last_success": {
@@ -29,14 +29,7 @@
     "date_candidates": [],
     "excerpt": "Observed 10-year real yield: 2026-12-03, 2.95%. No forecast."
   },
-  "stale": false,
-  "bytes": 99807,
-  "final_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
-  "observation": {
-    "date": "2026-12-03",
-    "value_pct": 2.95
-  },
-  "excerpt_scope": "latest structured observation; not an article",
+  "stale": true,
   "attempted": true,
-  "change_status": "unchanged bytes; not reverified"
+  "change_status": "first observation or unavailable"
 }

@@ -7,7 +7,7 @@
   "family": "manager_017787",
   "code": "017787",
   "status": "collected",
-  "checked_at": "2026-12-06T15:52:29.909201+08:00",
+  "checked_at": "2026-12-06T16:54:45.942887+08:00",
   "publication_date": "2023-01-17",
   "date_candidates": [],
   "content_sha256": "1f0432528a019a52284ca5d50671a848c469d22b4695ef2c4a2e1c4808eac8b5",
@@ -18,7 +18,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_017787",
-    "checked_at": "2026-12-06T15:52:29.909201+08:00",
+    "checked_at": "2026-12-06T16:54:45.942887+08:00",
     "publication_date": "2023-01-17",
     "content_sha256": "1f0432528a019a52284ca5d50671a848c469d22b4695ef2c4a2e1c4808eac8b5",
     "status": "collected",
@@ -85,5 +85,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }

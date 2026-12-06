@@ -7,7 +7,7 @@
   "group": "macro_market",
   "scope": "current index or series; linked release bodies are not collected",
   "status": "collected",
-  "checked_at": "2026-12-06T15:52:12.848561+08:00",
+  "checked_at": "2026-12-06T16:54:26.179851+08:00",
   "publication_date": "2026-12-03",
   "date_candidates": [
     {
@@ -133,7 +133,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "nbs_interpretation",
-    "checked_at": "2026-12-06T15:52:12.848561+08:00",
+    "checked_at": "2026-12-06T16:54:26.179851+08:00",
     "publication_date": "2026-12-03",
     "content_sha256": "9b19bdc646f19df0ee2443d2fdb1a41ec1e48d87a3a4c590874fa4e0b27db039",
     "status": "collected",
