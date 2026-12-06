@@ -1,0 +1,123 @@
+{
+  "id": "manager_519697",
+  "name": "何帅 appointment",
+  "url": "https://fundf10.eastmoney.com/jjjl_519697.html",
+  "kind": "manager",
+  "group": "manager",
+  "family": "manager_519697",
+  "code": "519697",
+  "status": "collected",
+  "checked_at": "2026-12-06T15:52:28.163066+08:00",
+  "publication_date": "2015-07-11",
+  "date_candidates": [],
+  "content_sha256": "b415f5bb4f60062e62ce3a0193093a0ca318561893c8c9f04fc575000ee8efa5",
+  "excerpt": "",
+  "http_status": 200,
+  "error": null,
+  "fact_reverified": false,
+  "requires_independent_review": true,
+  "last_success": {
+    "id": "manager_519697",
+    "checked_at": "2026-12-06T15:52:28.163066+08:00",
+    "publication_date": "2015-07-11",
+    "content_sha256": "b415f5bb4f60062e62ce3a0193093a0ca318561893c8c9f04fc575000ee8efa5",
+    "status": "collected",
+    "manager": {
+      "appointments": [
+        {
+          "start_date": "2015-07-11",
+          "end_date": null,
+          "managers": [
+            "何帅"
+          ],
+          "end_marker": "至今"
+        },
+        {
+          "start_date": "2015-07-09",
+          "end_date": "2015-07-10",
+          "managers": [
+            "何帅",
+            "张迎军"
+          ],
+          "end_marker": "2015-07-10"
+        },
+        {
+          "start_date": "2009-01-21",
+          "end_date": "2015-07-08",
+          "managers": [
+            "张迎军"
+          ],
+          "end_marker": "2015-07-08"
+        }
+      ],
+      "current_appointments": [
+        {
+          "start_date": "2015-07-11",
+          "end_date": null,
+          "managers": [
+            "何帅"
+          ],
+          "end_marker": "至今"
+        }
+      ],
+      "current_managers": [
+        "何帅"
+      ],
+      "appointment_signature": "db2ac5f9c17fcb2b21326313fb27444af85c32f97789bf280882f5ec337ba6ff",
+      "excluded_future_count": 0,
+      "fact_reverified": false
+    },
+    "date_candidates": [],
+    "excerpt": ""
+  },
+  "stale": false,
+  "bytes": 44930,
+  "final_url": "https://fundf10.eastmoney.com/jjjl_519697.html",
+  "manager": {
+    "appointments": [
+      {
+        "start_date": "2015-07-11",
+        "end_date": null,
+        "managers": [
+          "何帅"
+        ],
+        "end_marker": "至今"
+      },
+      {
+        "start_date": "2015-07-09",
+        "end_date": "2015-07-10",
+        "managers": [
+          "何帅",
+          "张迎军"
+        ],
+        "end_marker": "2015-07-10"
+      },
+      {
+        "start_date": "2009-01-21",
+        "end_date": "2015-07-08",
+        "managers": [
+          "张迎军"
+        ],
+        "end_marker": "2015-07-08"
+      }
+    ],
+    "current_appointments": [
+      {
+        "start_date": "2015-07-11",
+        "end_date": null,
+        "managers": [
+          "何帅"
+        ],
+        "end_marker": "至今"
+      }
+    ],
+    "current_managers": [
+      "何帅"
+    ],
+    "appointment_signature": "db2ac5f9c17fcb2b21326313fb27444af85c32f97789bf280882f5ec337ba6ff",
+    "excluded_future_count": 0,
+    "fact_reverified": false
+  },
+  "attempted": true,
+  "change_status": "changed"
+}
