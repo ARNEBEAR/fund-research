@@ -1,0 +1,277 @@
+{
+  "id": "fed_press",
+  "name": "美联储公告",
+  "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+  "kind": "rss",
+  "family": "fed",
+  "group": "macro_market",
+  "scope": "current index or series; linked release bodies are not collected",
+  "status": "collected",
+  "checked_at": "2026-12-07T16:37:30.646238+08:00",
+  "publication_date": "2026-12-04",
+  "date_candidates": [
+    {
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "publication_date": "2026-12-04",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "publication_date": "2026-12-01",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "publication_date": "2026-11-25",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "publication_date": "2026-11-25",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "publication_date": "2026-11-24",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Federal Reserve announces College Fed Challenge winners",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+      "publication_date": "2026-11-20",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+      "publication_date": "2026-11-20",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+      "publication_date": "2026-11-19",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+      "publication_date": "2026-11-18",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Agencies extend comment period for proposed third-party risk management guidance ",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+      "publication_date": "2026-11-13",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+      "publication_date": "2026-11-12",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+      "publication_date": "2026-11-12",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+      "publication_date": "2026-11-12",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+      "publication_date": "2026-11-09",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+      "publication_date": "2026-11-05",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+      "publication_date": "2026-10-29",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "publication_date": "2026-10-28",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
+      "publication_date": "2026-10-16",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+      "publication_date": "2026-10-13",
+      "date_basis": "RSS pubDate"
+    },
+    {
+      "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
+      "publication_date": "2026-10-09",
+      "date_basis": "RSS pubDate"
+    }
+  ],
+  "content_sha256": "c5d8ce4e1f205b936a3c3a33412f3bdb5dd36125ad58cc2571e593059f30b32c",
+  "excerpt": "Federal Reserve Board announces approval of application by First Bancorp | Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure | Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions | Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans | Minutes of the Board's discount rate meetings on October 19 and October 28, 2026 | Federal Reserve announces College Fed Challenge winners",
+  "http_status": 200,
+  "error": null,
+  "fact_reverified": false,
+  "requires_independent_review": true,
+  "last_success": {
+    "id": "fed_press",
+    "checked_at": "2026-12-07T16:37:30.646238+08:00",
+    "publication_date": "2026-12-04",
+    "content_sha256": "c5d8ce4e1f205b936a3c3a33412f3bdb5dd36125ad58cc2571e593059f30b32c",
+    "status": "collected",
+    "date_candidates": [
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "publication_date": "2026-12-04",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "publication_date": "2026-12-01",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+        "publication_date": "2026-11-25",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+        "publication_date": "2026-11-25",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+        "publication_date": "2026-11-24",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Federal Reserve announces College Fed Challenge winners",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+        "publication_date": "2026-11-20",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+        "publication_date": "2026-11-20",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+        "publication_date": "2026-11-19",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+        "publication_date": "2026-11-18",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Agencies extend comment period for proposed third-party risk management guidance ",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+        "publication_date": "2026-11-13",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+        "publication_date": "2026-11-12",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+        "publication_date": "2026-11-12",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+        "publication_date": "2026-11-12",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+        "publication_date": "2026-11-09",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+        "publication_date": "2026-11-05",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+        "publication_date": "2026-10-29",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "publication_date": "2026-10-28",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
+        "publication_date": "2026-10-16",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+        "publication_date": "2026-10-13",
+        "date_basis": "RSS pubDate"
+      },
+      {
+        "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
+        "publication_date": "2026-10-09",
+        "date_basis": "RSS pubDate"
+      }
+    ],
+    "excerpt": "Federal Reserve Board announces approval of application by First Bancorp | Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure | Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions | Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans | Minutes of the Board's discount rate meetings on October 19 and October 28, 2026 | Federal Reserve announces College Fed Challenge winners"
+  },
+  "stale": false,
+  "bytes": 14541,
+  "final_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+  "excerpt_scope": "fresh official feed titles, not full linked articles",
+  "excluded_future_count": 0,
+  "attempted": true,
+  "change_status": "unchanged bytes; not reverified"
+}
