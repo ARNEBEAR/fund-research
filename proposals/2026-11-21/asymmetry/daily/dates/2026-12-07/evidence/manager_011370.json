@@ -7,10 +7,10 @@
   "family": "manager_011370",
   "code": "011370",
   "status": "collected",
-  "checked_at": "2026-12-07T16:37:47.167392+08:00",
+  "checked_at": "2026-12-07T17:52:53.369063+08:00",
   "publication_date": "2025-03-04",
   "date_candidates": [],
-  "content_sha256": "16798d793903389bdec17bf4545352a9732cf6b63dec68efc6465913b960a573",
+  "content_sha256": "f9c172beb357b907290ed7b0ab6202823ecab819fbc6e02b44be72bdca14a26a",
   "excerpt": "",
   "http_status": 200,
   "error": null,
@@ -18,9 +18,9 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_011370",
-    "checked_at": "2026-12-07T16:37:47.167392+08:00",
+    "checked_at": "2026-12-07T17:52:53.369063+08:00",
     "publication_date": "2025-03-04",
-    "content_sha256": "16798d793903389bdec17bf4545352a9732cf6b63dec68efc6465913b960a573",
+    "content_sha256": "f9c172beb357b907290ed7b0ab6202823ecab819fbc6e02b44be72bdca14a26a",
     "status": "collected",
     "manager": {
       "appointments": [
@@ -79,7 +79,7 @@
     "excerpt": ""
   },
   "stale": false,
-  "bytes": 45727,
+  "bytes": 45775,
   "final_url": "https://fundf10.eastmoney.com/jjjl_011370.html",
   "manager": {
     "appointments": [
