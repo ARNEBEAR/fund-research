@@ -6,14 +6,14 @@
   "group": "manager",
   "family": "manager_011066",
   "code": "011066",
-  "status": "collected",
-  "checked_at": "2026-12-08T19:04:31.379117+08:00",
-  "publication_date": "2020-12-25",
+  "status": "failed",
+  "checked_at": "2026-12-08T19:54:41.044308+08:00",
+  "publication_date": null,
   "date_candidates": [],
-  "content_sha256": "ca34cc0bd80bf3f1f3b80f80500bd6fc3e14f11e51e31c9868eda38417fdc7af",
+  "content_sha256": null,
   "excerpt": "",
-  "http_status": 200,
-  "error": null,
+  "http_status": null,
+  "error": "URLError",
   "fact_reverified": false,
   "requires_independent_review": true,
   "last_success": {
@@ -53,37 +53,7 @@
     "date_candidates": [],
     "excerpt": ""
   },
-  "stale": false,
-  "bytes": 50680,
-  "final_url": "https://fundf10.eastmoney.com/jjjl_011066.html",
-  "manager": {
-    "appointments": [
-      {
-        "start_date": "2020-12-25",
-        "end_date": null,
-        "managers": [
-          "刘旭"
-        ],
-        "end_marker": "至今"
-      }
-    ],
-    "current_appointments": [
-      {
-        "start_date": "2020-12-25",
-        "end_date": null,
-        "managers": [
-          "刘旭"
-        ],
-        "end_marker": "至今"
-      }
-    ],
-    "current_managers": [
-      "刘旭"
-    ],
-    "appointment_signature": "d92788258bb20eafc43986d687b0115c40adf80475f6a2791ddac9c60d31d9e2",
-    "excluded_future_count": 0,
-    "fact_reverified": false
-  },
+  "stale": true,
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "first observation or unavailable"
 }

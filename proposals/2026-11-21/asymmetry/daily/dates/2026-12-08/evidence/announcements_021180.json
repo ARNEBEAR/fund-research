@@ -7,7 +7,7 @@
   "family": "manager_021180",
   "code": "021180",
   "status": "collected",
-  "checked_at": "2026-12-08T19:04:32.264078+08:00",
+  "checked_at": "2026-12-08T19:54:41.980510+08:00",
   "publication_date": "2026-10-27",
   "date_candidates": [
     {
@@ -24,7 +24,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "announcements_021180",
-    "checked_at": "2026-12-08T19:04:32.264078+08:00",
+    "checked_at": "2026-12-08T19:54:41.980510+08:00",
     "publication_date": "2026-10-27",
     "content_sha256": "bf7a586a54aea9f50846ffb83bafed5d2c43dd1106abba77b2d72622d83c6346",
     "status": "collected",
