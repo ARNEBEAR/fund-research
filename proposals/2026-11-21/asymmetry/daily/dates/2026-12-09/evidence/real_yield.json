@@ -1,0 +1,42 @@
+{
+  "id": "real_yield",
+  "name": "FRED十年实际利率",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
+  "kind": "csv",
+  "family": "rates",
+  "group": "macro_market",
+  "scope": "current index or series; linked release bodies are not collected",
+  "status": "collected",
+  "checked_at": "2026-12-09T19:44:16.705937+08:00",
+  "publication_date": "2026-12-07",
+  "date_candidates": [],
+  "content_sha256": "60d12546545baa8ea83fefe3ffaeaab02479cd4ec295d4a44aded6eac350fc2c",
+  "excerpt": "Observed 10-year real yield: 2026-12-07, 2.89%. No forecast.",
+  "http_status": 200,
+  "error": null,
+  "fact_reverified": false,
+  "requires_independent_review": true,
+  "last_success": {
+    "id": "real_yield",
+    "checked_at": "2026-12-09T19:44:16.705937+08:00",
+    "publication_date": "2026-12-07",
+    "content_sha256": "60d12546545baa8ea83fefe3ffaeaab02479cd4ec295d4a44aded6eac350fc2c",
+    "status": "collected",
+    "observation": {
+      "date": "2026-12-07",
+      "value_pct": 2.89
+    },
+    "date_candidates": [],
+    "excerpt": "Observed 10-year real yield: 2026-12-07, 2.89%. No forecast."
+  },
+  "stale": false,
+  "bytes": 99839,
+  "final_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
+  "observation": {
+    "date": "2026-12-07",
+    "value_pct": 2.89
+  },
+  "excerpt_scope": "latest structured observation; not an article",
+  "attempted": true,
+  "change_status": "changed"
+}
