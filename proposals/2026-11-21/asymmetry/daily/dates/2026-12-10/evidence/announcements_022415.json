@@ -7,7 +7,7 @@
   "family": "manager_022415",
   "code": "022415",
   "status": "collected",
-  "checked_at": "2026-12-10T22:39:20.549309+08:00",
+  "checked_at": "2026-12-10T23:25:53.933560+08:00",
   "publication_date": "2026-10-27",
   "date_candidates": [
     {
@@ -39,7 +39,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "announcements_022415",
-    "checked_at": "2026-12-10T22:39:20.549309+08:00",
+    "checked_at": "2026-12-10T23:25:53.933560+08:00",
     "publication_date": "2026-10-27",
     "content_sha256": "9029a7ff3f399b29fdeb49d05cc57465fa1c69125218e4169e804d459cbb4dff",
     "status": "collected",

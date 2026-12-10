@@ -7,7 +7,7 @@
   "group": "macro_market",
   "scope": "current index or series; linked release bodies are not collected",
   "status": "collected",
-  "checked_at": "2026-12-10T22:39:09.420224+08:00",
+  "checked_at": "2026-12-10T23:25:37.452407+08:00",
   "publication_date": "2026-12-09",
   "date_candidates": [
     {
@@ -191,7 +191,7 @@
       "date_basis": "link title or URL"
     }
   ],
-  "content_sha256": "62ef4eeac82f05ecc0c396b988cf93e82f5617a44e9b17b576ed55f6b9235533",
+  "content_sha256": "4587bf9597293a5c658f6e801abb3f95a0926b7cb0bd74b130a5214c82970993",
   "excerpt": "﻿ The Fed - Meeting calendars and information Skip to main content An official website of the United States Government Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Back to Home Board of Governors of the Federal Reserve System Stay Connected Federal Reserve Facebook Page Federal Reserve Instagram Page Federal Reserve YouTube Page Federal Reserve Flickr Page Federal Reserve LinkedIn Page Federal Reserve Threads Page Federal Reserve X Page Federal Reserve Bluesky Page Subscribe to RSS Subscribe to Email Recent Postings Calendar Publications Site Map A-Z index Careers FAQs Videos Contact Search Submit Search Button Advanced Toggle Dropdown Menu Main Menu Toggle Button Sections Search Toggle Button Search Search Submit Button Submit Home Monetary Policy Federal Open Market Committee Federal Open Market Committee About the FOMC Meeting calendars and information Transcripts and other historical materials FAQs Meeti",
   "http_status": 200,
   "error": null,
@@ -199,9 +199,9 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "fed_calendar",
-    "checked_at": "2026-12-10T22:39:09.420224+08:00",
+    "checked_at": "2026-12-10T23:25:37.452407+08:00",
     "publication_date": "2026-12-09",
-    "content_sha256": "62ef4eeac82f05ecc0c396b988cf93e82f5617a44e9b17b576ed55f6b9235533",
+    "content_sha256": "4587bf9597293a5c658f6e801abb3f95a0926b7cb0bd74b130a5214c82970993",
     "status": "collected",
     "date_candidates": [
       {
