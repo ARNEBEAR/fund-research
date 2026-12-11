@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-12",
+  "collected_at": "2026-12-12T00:28:07.879218+08:00",
+  "items": [
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_on": "2026-12-10",
+      "topic": "rates",
+      "rank": "official",
+      "source_id": "fed_press",
+      "excerpt": "Federal Reserve issues FOMC statement",
+      "status": "官方发布摘要",
+      "metrics": {}
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting ",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "published_on": "2026-12-10",
+      "topic": "rates",
+      "rank": "official",
+      "source_id": "fed_press",
+      "excerpt": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "status": "官方发布摘要",
+      "metrics": {}
+    },
+    {
+      "title": "博时标普500交易型开放式指数证券投资基金联接基金2026年境外主要市场节假日暂停申购、赎回等交易类业务公告",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202612091832500240_1.pdf",
+      "published_on": "2026-12-09",
+      "topic": "manager",
+      "rank": "issuer",
+      "source_id": "announcement_006075",
+      "excerpt": "",
+      "status": "法定披露原文已归档；摘要不作全文判断",
+      "metrics": {}
+    },
+    {
+      "title": "中际旭创:关于回购股份注销完成暨股份变动公告",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202612071832455160_1.pdf",
+      "published_on": "2026-12-07",
+      "topic": "earnings",
+      "rank": "issuer",
+      "source_id": "announcement_300308",
+      "excerpt": "",
+      "status": "法定披露原文已归档；摘要不作全文判断",
+      "metrics": {}
+    },
+    {
+      "title": "天孚通信:关于回购公司股份进展的公告",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202612011832261375_1.pdf",
+      "published_on": "2026-12-01",
+      "topic": "earnings",
+      "rank": "issuer",
+      "source_id": "announcement_300394",
+      "excerpt": "",
+      "status": "法定披露原文已归档；摘要不作全文判断",
+      "metrics": {}
+    },
+    {
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "published_on": "2026-11-25",
+      "topic": "rates",
+      "rank": "official",
+      "source_id": "fed_press",
+      "excerpt": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "status": "官方发布摘要",
+      "metrics": {}
+    },
+    {
+      "title": "交银施罗德基金管理有限公司关于旗下部分基金于境外主要投资市场节假日暂停及节后恢复基金申购、赎回、转换和定期定额投资业务的公告",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202611231831957382_1.pdf",
+      "published_on": "2026-11-24",
+      "topic": "manager",
+      "rank": "issuer",
+      "source_id": "announcement_027170",
+      "excerpt": "",
+      "status": "法定披露原文已归档；摘要不作全文判断",
+      "metrics": {}
+    }
+  ],
+  "availability": {
+    "code": "006075",
+    "checked_on": "2026-12-12",
+    "state": "paused",
+    "source": "https://fundf10.eastmoney.com/jjfl_006075.html",
+    "note": "代销公开状态，不代表蚂蚁具体额度。"
+  },
+  "events": [],
+  "rates": {
+    "date": "2026-12-09",
+    "value_pct": 2.81,
+    "change20_bp": 14.999999999999991,
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10"
+  },
+  "sources": [
+    {
+      "id": "fed_press",
+      "name": "美联储公告",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "type": "rss",
+      "rank": "official",
+      "topic": "rates",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "542076575293f16977f10e32de2ee14679b312c20cf47f5faa8eb8d9405056da",
+      "bytes": 14517
+    },
+    {
+      "id": "msft_ir",
+      "name": "微软投资者关系",
+      "url": "https://www.microsoft.com/en-us/investor/default",
+      "type": "html",
+      "rank": "issuer",
+      "topic": "earnings",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "a9c59ac438f0cc680001171f37c0ee29e0b346a1eac6f3d9338b9ce5772a8fe0",
+      "bytes": 320641
+    },
+    {
+      "id": "fed_calendar",
+      "name": "FOMC日历",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "type": "html",
+      "rank": "official",
+      "topic": "rates",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "7aa8558437c8aed1ceb55010091a83ba2afb392eeecb98964bf41ee6da76ca96",
+      "bytes": 167170
+    },
+    {
+      "id": "real_yield",
+      "name": "FRED十年实际利率",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
+      "type": "csv",
+      "rank": "official_data",
+      "topic": "rates",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "c0c7d1e9184a23cbc0cd1995ab0508563f51384140843c0482ec44f14ad5f0c0",
+      "bytes": 99871
+    },
+    {
+      "id": "treasury_real",
+      "name": "美国财政部实际收益率曲线",
+      "url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+      "type": "xml_rates",
+      "rank": "official_data",
+      "topic": "rates",
+      "retrieved_on": "2026-12-12",
+      "status": "unavailable",
+      "error": "HTTPError"
+    },
+    {
+      "id": "sp500_availability",
+      "name": "标普代理申购状态",
+      "url": "https://fundf10.eastmoney.com/jjfl_006075.html",
+      "type": "html",
+      "rank": "distributor",
+      "topic": "execution",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "a44a79295f65b26d00a8fe9369fb50a83927a2d4a2b7ea078ee5113a3146bd0f",
+      "bytes": 44800
+    },
+    {
+      "id": "announcement_022714",
+      "name": "万家新兴蓝筹C公告目录",
+      "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=022714&pageIndex=1&pageSize=20&type=0",
+      "rank": "disclosure_index",
+      "topic": "manager",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "2cbd6bcacafb65173beda89d58084e9f11a19daa583f5d94da852b0e530e2cc0",
+      "count": 20
+    },
+    {
+      "id": "announcement_021180",
+      "name": "易方达产业机遇C公告目录",
+      "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=021180&pageIndex=1&pageSize=20&type=0",
+      "rank": "disclosure_index",
+      "topic": "manager",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "2a8b26f4f45dbf758699cbdf2b3471a7a55711842b21bae4266ec96e2c51d4a1",
+      "count": 20
+    },
+    {
+      "id": "announcement_010390",
+      "name": "易方达科益C公告目录",
+      "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=010390&pageIndex=1&pageSize=20&type=0",
+      "rank": "disclosure_index",
+      "topic": "manager",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "771c3df6e827649c242e0b0e5174eb3c63d52178954f6a6991447740e024a108",
+      "count": 20
+    },
+    {
+      "id": "announcement_011370",
+      "name": "华商均衡成长C公告目录",
+      "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=011370&pageIndex=1&pageSize=20&type=0",
+      "rank": "disclosure_index",
+      "topic": "manager",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "b8b8049a463b58c9c4df127bfdf5c961d45f580ab981fcf00e01927f0a5eee6f",
+      "count": 20
+    },
+    {
+      "id": "announcement_519697",
+      "name": "交银优势行业公告目录",
+      "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=519697&pageIndex=1&pageSize=20&type=0",
+      "rank": "disclosure_index",
+      "topic": "manager",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "e48c3af5bd1d6f1f4cf98a353e1c626070b57129050a9c5e03673f69920ca72c",
+      "count": 20
+    },
+    {
+      "id": "announcement_022415",
+      "name": "前海开源国企精选C公告目录",
+      "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=022415&pageIndex=1&pageSize=20&type=0",
+      "rank": "disclosure_index",
+      "topic": "manager",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "9029a7ff3f399b29fdeb49d05cc57465fa1c69125218e4169e804d459cbb4dff",
+      "count": 20
+    },
+    {
+      "id": "announcement_021902",
+      "name": "广发主题领先C公告目录",
+      "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=021902&pageIndex=1&pageSize=20&type=0",
+      "rank": "disclosure_index",
+      "topic": "manager",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "f17b9cde151b967edbca091b591f4aa1b5819361e0ed3c9a9f5d9feec0850591",
+      "count": 20
+    },
+    {
+      "id": "announcement_006075",
+      "name": "标普500宽基资产公告目录",
+      "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=006075&pageIndex=1&pageSize=20&type=0",
+      "rank": "disclosure_index",
+      "topic": "manager",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "ea26092af5993be1c96ad2f5c9864a82270776439dbdb2cb6a95ec0e15e6082b",
+      "count": 20
+    },
+    {
+      "id": "announcement_027170",
+      "name": "交银环球精选C公告目录",
+      "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=027170&pageIndex=1&pageSize=20&type=0",
+      "rank": "disclosure_index",
+      "topic": "manager",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "06ab39900bda2efc1c602bf9b2926e80e09bf241c2cbff132276db16f466f85b",
+      "count": 20
+    },
+    {
+      "id": "announcement_002611",
+      "name": "黄金ETF联接C公告目录",
+      "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=002611&pageIndex=1&pageSize=20&type=0",
+      "rank": "disclosure_index",
+      "topic": "manager",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "92481648532a1a1d2863739a161505625a714a1804c84832e491ebd692d10436",
+      "count": 20
+    },
+    {
+      "id": "announcement_300308",
+      "name": "300308公告目录",
+      "url": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=8&page_index=1&ann_type=A&client_source=web&stock_list=300308",
+      "rank": "disclosure_index",
+      "topic": "earnings",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "fa9d62232276c626eba351f0abe9c7b31d585e2071f1d33d38acaf69ff667c4a",
+      "count": 8
+    },
+    {
+      "id": "announcement_300502",
+      "name": "300502公告目录",
+      "url": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=8&page_index=1&ann_type=A&client_source=web&stock_list=300502",
+      "rank": "disclosure_index",
+      "topic": "earnings",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "c28dd936ac90f8ff91b7ae366aad7183f43c28263fc5dadc84a747dc843c1ee8",
+      "count": 8
+    },
+    {
+      "id": "announcement_300394",
+      "name": "300394公告目录",
+      "url": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=8&page_index=1&ann_type=A&client_source=web&stock_list=300394",
+      "rank": "disclosure_index",
+      "topic": "earnings",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "71ddd64610cd8b4bc164a5f2e813d2c76ff1522ee1af90b9d08ec5c84234274b",
+      "count": 8
+    },
+    {
+      "id": "announcement_300620",
+      "name": "300620公告目录",
+      "url": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=8&page_index=1&ann_type=A&client_source=web&stock_list=300620",
+      "rank": "disclosure_index",
+      "topic": "earnings",
+      "retrieved_on": "2026-12-12",
+      "status": "ok",
+      "sha256": "c5f1bee473e5b1041d83bb85a173fbbed9b4c79bc6c3c535bcddc940fb61e3e6",
+      "count": 8
+    }
+  ],
+  "coverage": {
+    "ok": 19,
+    "total": 20,
+    "status": "partial"
+  },
+  "rules": "官方日历与披露正文优先；媒体回应和公告标题不自动构成盈利已验证，不由情绪关键词生成概率。已过期事件自动移出前瞻日历，未核实的新日期不编造。"
+}
