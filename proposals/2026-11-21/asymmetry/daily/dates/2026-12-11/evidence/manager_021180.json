@@ -1,0 +1,89 @@
+{
+  "id": "manager_021180",
+  "name": "杨宗昌 appointment",
+  "url": "https://fundf10.eastmoney.com/jjjl_021180.html",
+  "kind": "manager",
+  "group": "manager",
+  "family": "manager_021180",
+  "code": "021180",
+  "status": "collected",
+  "checked_at": "2026-12-11T23:27:53.467426+08:00",
+  "publication_date": "2024-08-28",
+  "date_candidates": [],
+  "content_sha256": "7169756a505fea8655ec5ac3c69d01f548c24f44de93e311ed691527551749e0",
+  "excerpt": "",
+  "http_status": 200,
+  "error": null,
+  "fact_reverified": false,
+  "requires_independent_review": true,
+  "last_success": {
+    "id": "manager_021180",
+    "checked_at": "2026-12-11T23:27:53.467426+08:00",
+    "publication_date": "2024-08-28",
+    "content_sha256": "7169756a505fea8655ec5ac3c69d01f548c24f44de93e311ed691527551749e0",
+    "status": "collected",
+    "manager": {
+      "appointments": [
+        {
+          "start_date": "2024-08-28",
+          "end_date": null,
+          "managers": [
+            "杨宗昌"
+          ],
+          "end_marker": "至今"
+        }
+      ],
+      "current_appointments": [
+        {
+          "start_date": "2024-08-28",
+          "end_date": null,
+          "managers": [
+            "杨宗昌"
+          ],
+          "end_marker": "至今"
+        }
+      ],
+      "current_managers": [
+        "杨宗昌"
+      ],
+      "appointment_signature": "3432f7213d091db74993036a31104c2df91acc5f84798b17f2be0bf678c67a50",
+      "excluded_future_count": 0,
+      "fact_reverified": false
+    },
+    "date_candidates": [],
+    "excerpt": ""
+  },
+  "stale": false,
+  "bytes": 44120,
+  "final_url": "https://fundf10.eastmoney.com/jjjl_021180.html",
+  "manager": {
+    "appointments": [
+      {
+        "start_date": "2024-08-28",
+        "end_date": null,
+        "managers": [
+          "杨宗昌"
+        ],
+        "end_marker": "至今"
+      }
+    ],
+    "current_appointments": [
+      {
+        "start_date": "2024-08-28",
+        "end_date": null,
+        "managers": [
+          "杨宗昌"
+        ],
+        "end_marker": "至今"
+      }
+    ],
+    "current_managers": [
+      "杨宗昌"
+    ],
+    "appointment_signature": "3432f7213d091db74993036a31104c2df91acc5f84798b17f2be0bf678c67a50",
+    "excluded_future_count": 0,
+    "fact_reverified": false
+  },
+  "attempted": true,
+  "change_status": "changed"
+}
