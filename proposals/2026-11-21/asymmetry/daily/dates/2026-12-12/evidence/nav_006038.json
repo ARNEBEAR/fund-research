@@ -7,14 +7,14 @@
   "family": "eastmoney_nav",
   "code": "006038",
   "product_kind": "fund",
-  "status": "collected",
-  "checked_at": "2026-12-12T22:56:07.409818+08:00",
-  "publication_date": "2026-12-11",
+  "status": "failed",
+  "checked_at": "2026-12-12T23:38:29.356231+08:00",
+  "publication_date": null,
   "date_candidates": [],
-  "content_sha256": "7897adc0c1e048a16f82aab2b19d605fe8b71b67e422ebf9f1644aa47f2a9dfe",
-  "excerpt": "006038 unit NAV 3.1413 on 2026-12-11",
-  "http_status": 200,
-  "error": null,
+  "content_sha256": null,
+  "excerpt": "",
+  "http_status": null,
+  "error": "TimeoutError",
   "fact_reverified": false,
   "requires_independent_review": true,
   "last_success": {
@@ -40,23 +40,7 @@
     "date_candidates": [],
     "excerpt": "006038 unit NAV 3.1413 on 2026-12-11"
   },
-  "stale": false,
-  "bytes": 1278,
-  "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=006038&pageIndex=1&pageSize=5&endDate=2026-12-12",
-  "nav": {
-    "code": "006038",
-    "date": "2026-12-11",
-    "unit_nav": 3.1413,
-    "cumulative_nav": 3.1413,
-    "subscription_status": "限制大额申购",
-    "redemption_status": "开放赎回",
-    "distribution_note": null,
-    "observations": 5,
-    "api_total_count": 2061,
-    "return_method": "none; unit NAV observation only, no dividend fill or forecast",
-    "identity_basis": "exact fundCode request; response schema has no code field",
-    "fact_reverified": false
-  },
+  "stale": true,
   "attempted": true,
-  "change_status": "unchanged bytes; not reverified"
+  "change_status": "first observation or unavailable"
 }

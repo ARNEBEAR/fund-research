@@ -7,7 +7,7 @@
   "family": "manager_019032",
   "code": "019032",
   "status": "collected",
-  "checked_at": "2026-12-12T22:56:26.156494+08:00",
+  "checked_at": "2026-12-12T23:38:53.732722+08:00",
   "publication_date": "2023-11-15",
   "date_candidates": [],
   "content_sha256": "d9a2ee9e27515bfce71b1f79a8b6534b852dfe3c9ae593211bff73fe3b30a2ec",
@@ -18,7 +18,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_019032",
-    "checked_at": "2026-12-12T22:56:26.156494+08:00",
+    "checked_at": "2026-12-12T23:38:53.732722+08:00",
     "publication_date": "2023-11-15",
     "content_sha256": "d9a2ee9e27515bfce71b1f79a8b6534b852dfe3c9ae593211bff73fe3b30a2ec",
     "status": "collected",
@@ -85,5 +85,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }
