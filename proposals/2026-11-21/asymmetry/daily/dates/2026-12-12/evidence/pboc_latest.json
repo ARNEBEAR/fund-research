@@ -7,7 +7,7 @@
   "group": "macro_market",
   "scope": "current index or series; linked release bodies are not collected",
   "status": "collected",
-  "checked_at": "2026-12-12T00:28:45.341736+08:00",
+  "checked_at": "2026-12-12T22:56:01.069664+08:00",
   "publication_date": "2026-12-11",
   "date_candidates": [
     {
@@ -109,7 +109,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "pboc_latest",
-    "checked_at": "2026-12-12T00:28:45.341736+08:00",
+    "checked_at": "2026-12-12T22:56:01.069664+08:00",
     "publication_date": "2026-12-11",
     "content_sha256": "3b152387720d369ace93031f0fac70b4a0bb2e7073e72e7f6a6fb16e781a61ff",
     "status": "collected",

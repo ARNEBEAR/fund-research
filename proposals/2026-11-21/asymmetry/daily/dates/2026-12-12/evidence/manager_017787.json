@@ -7,10 +7,10 @@
   "family": "manager_017787",
   "code": "017787",
   "status": "collected",
-  "checked_at": "2026-12-12T00:29:06.122668+08:00",
+  "checked_at": "2026-12-12T22:56:26.617021+08:00",
   "publication_date": "2023-01-17",
   "date_candidates": [],
-  "content_sha256": "9dd34451816068796e4e26c4118a81867d0958f639ca835437992fb7481e6630",
+  "content_sha256": "67d24c374068e031742bf3ebf8c974247e7db25b27728f19216fbd9120e381f6",
   "excerpt": "",
   "http_status": 200,
   "error": null,
@@ -18,9 +18,9 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_017787",
-    "checked_at": "2026-12-12T00:29:06.122668+08:00",
+    "checked_at": "2026-12-12T22:56:26.617021+08:00",
     "publication_date": "2023-01-17",
-    "content_sha256": "9dd34451816068796e4e26c4118a81867d0958f639ca835437992fb7481e6630",
+    "content_sha256": "67d24c374068e031742bf3ebf8c974247e7db25b27728f19216fbd9120e381f6",
     "status": "collected",
     "manager": {
       "appointments": [
@@ -54,7 +54,7 @@
     "excerpt": ""
   },
   "stale": false,
-  "bytes": 46291,
+  "bytes": 46293,
   "final_url": "https://fundf10.eastmoney.com/jjjl_017787.html",
   "manager": {
     "appointments": [
@@ -85,5 +85,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "unchanged bytes; not reverified"
+  "change_status": "changed"
 }

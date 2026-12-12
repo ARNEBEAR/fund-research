@@ -1,7 +1,7 @@
 {
   "schema_version": "asymmetry-daily-evidence/1",
   "asof": "2026-12-12",
-  "checked_at": "2026-12-12T00:29:10.865549+08:00",
+  "checked_at": "2026-12-12T22:56:41.276339+08:00",
   "verified_on": "2026-12-12",
   "source_dates": [
     "2015-07-11",
@@ -17,7 +17,6 @@
     "2024-11-27",
     "2024-12-06",
     "2025-03-04",
-    "2026-05-29",
     "2026-10-21",
     "2026-10-26",
     "2026-10-27",
@@ -59,13 +58,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:49.239456+08:00",
+      "checked_at": "2026-12-12T22:56:04.384661+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=001076&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_001076",
       "last_success": {
         "id": "nav_001076",
-        "checked_at": "2026-12-12T00:28:49.239456+08:00",
+        "checked_at": "2026-12-12T22:56:04.384661+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "81bea4cbe9de82eb96ad8395a7665c6a95e6cbc4c4b2dd94c3398466f46f9427",
         "status": "collected",
@@ -100,13 +99,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:49.379447+08:00",
+      "checked_at": "2026-12-12T22:56:04.768176+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002051&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_002051",
       "last_success": {
         "id": "nav_002051",
-        "checked_at": "2026-12-12T00:28:49.379447+08:00",
+        "checked_at": "2026-12-12T22:56:04.768176+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "b5b50adbd7abad2fb7de8ec8e717a1b9c0dd32f659b14fbfcb98be3f7accbff3",
         "status": "collected",
@@ -141,13 +140,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:49.556275+08:00",
+      "checked_at": "2026-12-12T22:56:05.403059+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002244&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_002244",
       "last_success": {
         "id": "nav_002244",
-        "checked_at": "2026-12-12T00:28:49.556275+08:00",
+        "checked_at": "2026-12-12T22:56:05.403059+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "118044760119a557898eed30e5d80902d5945b5336fd52910e75d750ef4a8010",
         "status": "collected",
@@ -182,13 +181,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:49.610234+08:00",
+      "checked_at": "2026-12-12T22:56:05.554085+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002943&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_002943",
       "last_success": {
         "id": "nav_002943",
-        "checked_at": "2026-12-12T00:28:49.610234+08:00",
+        "checked_at": "2026-12-12T22:56:05.554085+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "df5956daca22e262086131e977c237cb0058b163832d628625dd4ee35d21b7f2",
         "status": "collected",
@@ -223,13 +222,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:50.053240+08:00",
+      "checked_at": "2026-12-12T22:56:05.884864+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004237&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_004237",
       "last_success": {
         "id": "nav_004237",
-        "checked_at": "2026-12-12T00:28:50.053240+08:00",
+        "checked_at": "2026-12-12T22:56:05.884864+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "e994d541e8403e4cf291b8adea54caf6c72f496029898aa9d73b859f3f7008ae",
         "status": "collected",
@@ -264,13 +263,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:50.157890+08:00",
+      "checked_at": "2026-12-12T22:56:06.459197+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004407&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_004407",
       "last_success": {
         "id": "nav_004407",
-        "checked_at": "2026-12-12T00:28:50.157890+08:00",
+        "checked_at": "2026-12-12T22:56:06.459197+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "12e698904943e8865fe2a660f379ad5cd003eb9b90211202772fab750b2053fe",
         "status": "collected",
@@ -305,13 +304,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:50.927057+08:00",
+      "checked_at": "2026-12-12T22:56:07.409818+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=006038&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_006038",
       "last_success": {
         "id": "nav_006038",
-        "checked_at": "2026-12-12T00:28:50.927057+08:00",
+        "checked_at": "2026-12-12T22:56:07.409818+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "7897adc0c1e048a16f82aab2b19d605fe8b71b67e422ebf9f1644aa47f2a9dfe",
         "status": "collected",
@@ -346,13 +345,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:50.975268+08:00",
+      "checked_at": "2026-12-12T22:56:07.638143+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=008270&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_008270",
       "last_success": {
         "id": "nav_008270",
-        "checked_at": "2026-12-12T00:28:50.975268+08:00",
+        "checked_at": "2026-12-12T22:56:07.638143+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "3efacd4903e8e7547262c60521ed41cf434f7b32b73b765f11d3c3b4e153f1a0",
         "status": "collected",
@@ -387,13 +386,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:51.016479+08:00",
+      "checked_at": "2026-12-12T22:56:07.855624+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=010390&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_010390",
       "last_success": {
         "id": "nav_010390",
-        "checked_at": "2026-12-12T00:28:51.016479+08:00",
+        "checked_at": "2026-12-12T22:56:07.855624+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "d7827ca47c8772a0df5198ccb62d110fb7117b559d770107ce1f7f31d4bff473",
         "status": "collected",
@@ -428,13 +427,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:51.288353+08:00",
+      "checked_at": "2026-12-12T22:56:08.027588+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011066&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_011066",
       "last_success": {
         "id": "nav_011066",
-        "checked_at": "2026-12-12T00:28:51.288353+08:00",
+        "checked_at": "2026-12-12T22:56:08.027588+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "e8776b6944a03cf6bf776a7554907d5b1b3bf80a6e1a0527161d18402c60037f",
         "status": "collected",
@@ -469,13 +468,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:51.853024+08:00",
+      "checked_at": "2026-12-12T22:56:08.989551+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011370&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_011370",
       "last_success": {
         "id": "nav_011370",
-        "checked_at": "2026-12-12T00:28:51.853024+08:00",
+        "checked_at": "2026-12-12T22:56:08.989551+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "3f5d2436340ee1be7725bac390f05fd67058fb86ecae988478ee6f45eb1750cb",
         "status": "collected",
@@ -510,13 +509,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:51.903728+08:00",
+      "checked_at": "2026-12-12T22:56:09.372990+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011437&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_011437",
       "last_success": {
         "id": "nav_011437",
-        "checked_at": "2026-12-12T00:28:51.903728+08:00",
+        "checked_at": "2026-12-12T22:56:09.372990+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "6ae6a76cb5dd475370c060fe8a0b288404382326f6174be3a41ed616ff3fb5f4",
         "status": "collected",
@@ -551,13 +550,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:51.940912+08:00",
+      "checked_at": "2026-12-12T22:56:09.581692+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012449&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_012449",
       "last_success": {
         "id": "nav_012449",
-        "checked_at": "2026-12-12T00:28:51.940912+08:00",
+        "checked_at": "2026-12-12T22:56:09.581692+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "d58e0b50b565c3acc441a0d4eca2c7cce62e83388bda2f08ba320cece86ad944",
         "status": "collected",
@@ -592,13 +591,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:52.638272+08:00",
+      "checked_at": "2026-12-12T22:56:09.777270+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012817&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_012817",
       "last_success": {
         "id": "nav_012817",
-        "checked_at": "2026-12-12T00:28:52.638272+08:00",
+        "checked_at": "2026-12-12T22:56:09.777270+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "415edd3b9e79bc5bebd189ff20210a42a55b21371ff77bfb39dc35ada24aab9f",
         "status": "collected",
@@ -633,15 +632,15 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:52.997533+08:00",
+      "checked_at": "2026-12-12T22:56:09.778973+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012940&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_012940",
       "last_success": {
         "id": "nav_012940",
-        "checked_at": "2026-12-12T00:28:52.997533+08:00",
+        "checked_at": "2026-12-12T22:56:09.778973+08:00",
         "publication_date": "2026-12-11",
-        "content_sha256": "7dfffdc1c9779cb1de78ae01369b1ccff8f8ad12a042ef7502ed65d21db2e3dd",
+        "content_sha256": "2845c90ef438ec8469b5dc0d69f524accc3311b30ade16c7e994f86c0503e3a3",
         "status": "collected",
         "nav": {
           "code": "012940",
@@ -674,13 +673,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:53.128071+08:00",
+      "checked_at": "2026-12-12T22:56:10.297576+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013620&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_013620",
       "last_success": {
         "id": "nav_013620",
-        "checked_at": "2026-12-12T00:28:53.128071+08:00",
+        "checked_at": "2026-12-12T22:56:10.297576+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "f488fcb7681607bb987f19cde5301c659ebc3c8a9037448a0488e9b2b689d519",
         "status": "collected",
@@ -715,13 +714,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:53.404838+08:00",
+      "checked_at": "2026-12-12T22:56:10.545939+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013860&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_013860",
       "last_success": {
         "id": "nav_013860",
-        "checked_at": "2026-12-12T00:28:53.404838+08:00",
+        "checked_at": "2026-12-12T22:56:10.545939+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "5b40aa461a645cc84ce6ac74645e17316435c1471ddb6447fe9dbee0f5dfbf7d",
         "status": "collected",
@@ -756,13 +755,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:53.873740+08:00",
+      "checked_at": "2026-12-12T22:56:10.637031+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=017787&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_017787",
       "last_success": {
         "id": "nav_017787",
-        "checked_at": "2026-12-12T00:28:53.873740+08:00",
+        "checked_at": "2026-12-12T22:56:10.637031+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "6811da9c2efbe5ac254c40a52a2349181641418056719538192c4cac663ae895",
         "status": "collected",
@@ -797,13 +796,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:54.148948+08:00",
+      "checked_at": "2026-12-12T22:56:10.939626+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019032&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_019032",
       "last_success": {
         "id": "nav_019032",
-        "checked_at": "2026-12-12T00:28:54.148948+08:00",
+        "checked_at": "2026-12-12T22:56:10.939626+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "396c2c2fd169a5662123d633986302f0313d163c6c08c1e6afab5053ca93f141",
         "status": "collected",
@@ -838,13 +837,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:54.836785+08:00",
+      "checked_at": "2026-12-12T22:56:11.803091+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019484&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_019484",
       "last_success": {
         "id": "nav_019484",
-        "checked_at": "2026-12-12T00:28:54.836785+08:00",
+        "checked_at": "2026-12-12T22:56:11.803091+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "d655ef7af79e2621d1f793409f58d8bdd0aaaa00dfc399577f5efc576edccfe7",
         "status": "collected",
@@ -879,13 +878,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:54.890583+08:00",
+      "checked_at": "2026-12-12T22:56:11.995572+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=020254&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_020254",
       "last_success": {
         "id": "nav_020254",
-        "checked_at": "2026-12-12T00:28:54.890583+08:00",
+        "checked_at": "2026-12-12T22:56:11.995572+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "bc92a052bbfe90a25e45508e31a91b7f23ab6a8275e0156478d390dc90f6a85a",
         "status": "collected",
@@ -920,13 +919,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:54.975814+08:00",
+      "checked_at": "2026-12-12T22:56:12.565979+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021180&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_021180",
       "last_success": {
         "id": "nav_021180",
-        "checked_at": "2026-12-12T00:28:54.975814+08:00",
+        "checked_at": "2026-12-12T22:56:12.565979+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "d36a0adeae52421b1bf9d45d762c429f2dc76707f6831956bf6a6a3dbfafdced",
         "status": "collected",
@@ -961,13 +960,13 @@
       "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:55.097592+08:00",
+      "checked_at": "2026-12-12T22:56:12.626022+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021277&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_021277",
       "last_success": {
         "id": "nav_021277",
-        "checked_at": "2026-12-12T00:28:55.097592+08:00",
+        "checked_at": "2026-12-12T22:56:12.626022+08:00",
         "publication_date": "2026-12-10",
         "content_sha256": "b21d187d88455f5bd439e5e85bf99a0bc63202996345a8e1d3602f9276c0f60e",
         "status": "collected",
@@ -1002,13 +1001,13 @@
       "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:55.505757+08:00",
+      "checked_at": "2026-12-12T22:56:13.435702+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021662&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_021662",
       "last_success": {
         "id": "nav_021662",
-        "checked_at": "2026-12-12T00:28:55.505757+08:00",
+        "checked_at": "2026-12-12T22:56:13.435702+08:00",
         "publication_date": "2026-12-10",
         "content_sha256": "0164eb356696c8b547ac891f3c9c79359f5fc765352ec62388273b7b105849a8",
         "status": "collected",
@@ -1043,13 +1042,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:55.641637+08:00",
+      "checked_at": "2026-12-12T22:56:14.167571+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021902&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_021902",
       "last_success": {
         "id": "nav_021902",
-        "checked_at": "2026-12-12T00:28:55.641637+08:00",
+        "checked_at": "2026-12-12T22:56:14.167571+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "77b86976ee538fe37b65275b8dc3b19bc3d7fa38de5311f250fd1e3e8de9a57d",
         "status": "collected",
@@ -1084,13 +1083,13 @@
       "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:55.860474+08:00",
+      "checked_at": "2026-12-12T22:56:14.339838+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022184&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_022184",
       "last_success": {
         "id": "nav_022184",
-        "checked_at": "2026-12-12T00:28:55.860474+08:00",
+        "checked_at": "2026-12-12T22:56:14.339838+08:00",
         "publication_date": "2026-12-10",
         "content_sha256": "4893ae47e4c62980c06df742a7c09a2a29702e1b8ca831cdd56135c64343a34c",
         "status": "collected",
@@ -1125,13 +1124,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:55.914658+08:00",
+      "checked_at": "2026-12-12T22:56:15.452600+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022415&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_022415",
       "last_success": {
         "id": "nav_022415",
-        "checked_at": "2026-12-12T00:28:55.914658+08:00",
+        "checked_at": "2026-12-12T22:56:15.452600+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "551a23163eb32622a356f3243a12a5dd3a4441c9103822581997a5584999235b",
         "status": "collected",
@@ -1166,13 +1165,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:56.382861+08:00",
+      "checked_at": "2026-12-12T22:56:15.591875+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022714&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_022714",
       "last_success": {
         "id": "nav_022714",
-        "checked_at": "2026-12-12T00:28:56.382861+08:00",
+        "checked_at": "2026-12-12T22:56:15.591875+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "a2d9c4e7cc2590844129ea627942ba7027379acfde8d8e413948f4b8b59fc1c9",
         "status": "collected",
@@ -1207,13 +1206,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:56.504715+08:00",
+      "checked_at": "2026-12-12T22:56:15.654066+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=023875&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_023875",
       "last_success": {
         "id": "nav_023875",
-        "checked_at": "2026-12-12T00:28:56.504715+08:00",
+        "checked_at": "2026-12-12T22:56:15.654066+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "5717e0883b219b672425d6c3230b3a9046f509a28b4353d1f7bb3a6898053439",
         "status": "collected",
@@ -1248,13 +1247,13 @@
       "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:56.796332+08:00",
+      "checked_at": "2026-12-12T22:56:15.815614+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=027170&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_027170",
       "last_success": {
         "id": "nav_027170",
-        "checked_at": "2026-12-12T00:28:56.796332+08:00",
+        "checked_at": "2026-12-12T22:56:15.815614+08:00",
         "publication_date": "2026-12-10",
         "content_sha256": "6de9aeb2643e7e0ef2a1dcbbf38162afa4c9d4f1469b54564c516b1362e4471f",
         "status": "collected",
@@ -1289,13 +1288,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:57.082190+08:00",
+      "checked_at": "2026-12-12T22:56:16.714793+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=519697&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_519697",
       "last_success": {
         "id": "nav_519697",
-        "checked_at": "2026-12-12T00:28:57.082190+08:00",
+        "checked_at": "2026-12-12T22:56:16.714793+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "f9a7552231470fcbf44f5d117f6b89a82438e061b4bf9327ecd5bc99c0acaec0",
         "status": "collected",
@@ -1330,13 +1329,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:57.352738+08:00",
+      "checked_at": "2026-12-12T22:56:17.279843+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=110020&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_110020",
       "last_success": {
         "id": "nav_110020",
-        "checked_at": "2026-12-12T00:28:57.352738+08:00",
+        "checked_at": "2026-12-12T22:56:17.279843+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "a786f6cdc57d2ad81bf4c31886460d2edcde2fb8e38098392817f0dca973d38e",
         "status": "collected",
@@ -1371,13 +1370,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:58.692315+08:00",
+      "checked_at": "2026-12-12T22:56:17.415628+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510300&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_510300",
       "last_success": {
         "id": "nav_510300",
-        "checked_at": "2026-12-12T00:28:58.692315+08:00",
+        "checked_at": "2026-12-12T22:56:17.415628+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "13708a7dbaa4f447483e71f6667f0234bfc694c92eb6dcace72b3770139e9991",
         "status": "collected",
@@ -1412,13 +1411,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:59.041475+08:00",
+      "checked_at": "2026-12-12T22:56:18.220126+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510880&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_510880",
       "last_success": {
         "id": "nav_510880",
-        "checked_at": "2026-12-12T00:28:59.041475+08:00",
+        "checked_at": "2026-12-12T22:56:18.220126+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "82e22f7faf83107b883a4cc24e963aa1027b25fb58a3ff6789484aaa0ceb6f60",
         "status": "collected",
@@ -1453,13 +1452,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:59.104229+08:00",
+      "checked_at": "2026-12-12T22:56:18.375909+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512010&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_512010",
       "last_success": {
         "id": "nav_512010",
-        "checked_at": "2026-12-12T00:28:59.104229+08:00",
+        "checked_at": "2026-12-12T22:56:18.375909+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "4cf37e546bdab58afcdb9f6e2eef18bd24dbbb08df8a3d6ba866e896d44faf30",
         "status": "collected",
@@ -1494,13 +1493,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:59.145413+08:00",
+      "checked_at": "2026-12-12T22:56:18.591951+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512400&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_512400",
       "last_success": {
         "id": "nav_512400",
-        "checked_at": "2026-12-12T00:28:59.145413+08:00",
+        "checked_at": "2026-12-12T22:56:18.591951+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "e2cd5f9a11934d542528221a8f6a1ffecd55f3fff971ad76a978f121d2a3d62d",
         "status": "collected",
@@ -1535,13 +1534,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:59.570365+08:00",
+      "checked_at": "2026-12-12T22:56:19.720074+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512480&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_512480",
       "last_success": {
         "id": "nav_512480",
-        "checked_at": "2026-12-12T00:28:59.570365+08:00",
+        "checked_at": "2026-12-12T22:56:19.720074+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "b1c5f3f0477aecf55622d717947c9b2661004c3eb1ca0c1185d6c4607d6f7289",
         "status": "collected",
@@ -1576,15 +1575,15 @@
       "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:28:59.882530+08:00",
+      "checked_at": "2026-12-12T22:56:19.970969+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=513500&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_513500",
       "last_success": {
         "id": "nav_513500",
-        "checked_at": "2026-12-12T00:28:59.882530+08:00",
+        "checked_at": "2026-12-12T22:56:19.970969+08:00",
         "publication_date": "2026-12-10",
-        "content_sha256": "e05de1d2247b44b4632c18e996e049115e8ded2f8e7a22c34e07cca1bdbb9f07",
+        "content_sha256": "4867fa0140f8968b0eff5026afca98932fd7242ebe8439336f4d85d4edb0aee3",
         "status": "collected",
         "nav": {
           "code": "513500",
@@ -1617,13 +1616,13 @@
       "age_calendar_days": 1,
       "stale": false,
       "error": null,
-      "checked_at": "2026-12-12T00:29:00.242670+08:00",
+      "checked_at": "2026-12-12T22:56:20.091169+08:00",
       "verified_on": "2026-12-12",
       "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=515880&pageIndex=1&pageSize=5&endDate=2026-12-12",
       "source_check_id": "nav_515880",
       "last_success": {
         "id": "nav_515880",
-        "checked_at": "2026-12-12T00:29:00.242670+08:00",
+        "checked_at": "2026-12-12T22:56:20.091169+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "d858f570e64f07bc6f10fb6c3ef01a3d06f62ce8e50ec44fa9491250e1215648",
         "status": "collected",
@@ -1658,7 +1657,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:45.340493+08:00",
+      "checked_at": "2026-12-12T22:56:01.068828+08:00",
       "publication_date": "2026-11-25",
       "date_candidates": [
         {
@@ -1730,7 +1729,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "mof_latest",
-        "checked_at": "2026-12-12T00:28:45.340493+08:00",
+        "checked_at": "2026-12-12T22:56:01.068828+08:00",
         "publication_date": "2026-11-25",
         "content_sha256": "57a037bbbd81676c5cd2e5a821c29628b5fd60d04d37a270cded074ed00a1357",
         "status": "collected",
@@ -1867,7 +1866,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:45.341480+08:00",
+      "checked_at": "2026-12-12T22:56:01.069481+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [
         {
@@ -1993,7 +1992,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nbs_latest",
-        "checked_at": "2026-12-12T00:28:45.341480+08:00",
+        "checked_at": "2026-12-12T22:56:01.069481+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "fbbf1b945bbc9ddc1eb00977fd722df92ee26b195737a1a39c73a18b11aced69",
         "status": "collected",
@@ -2209,7 +2208,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:45.341736+08:00",
+      "checked_at": "2026-12-12T22:56:01.069664+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [
         {
@@ -2311,7 +2310,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "pboc_latest",
-        "checked_at": "2026-12-12T00:28:45.341736+08:00",
+        "checked_at": "2026-12-12T22:56:01.069664+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "3b152387720d369ace93031f0fac70b4a0bb2e7073e72e7f6a6fb16e781a61ff",
         "status": "collected",
@@ -2503,7 +2502,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:45.341994+08:00",
+      "checked_at": "2026-12-12T22:56:01.069804+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [
         {
@@ -2597,17 +2596,17 @@
           "date_basis": "bounded link row text"
         }
       ],
-      "content_sha256": "b34e8e239b79bdf04245896b535bc33332841059f80247f8bab6f174728b0090",
-      "excerpt": "新闻发布会  | 上海证券交易所 上海证券交易所服务热线： 400-8888-400 APP下载 微博微信 English 繁 一网通办 “三开门”专栏 简中 EN 一网通办 “三开门”专栏 用户入口 投资者 会员机构 拟上市公司 债券机构 上市公司 基金公司 高效办成一件事 股票投资一件事 债券发行上市一件事 期权投资一件事 REITs发行上市一件事 企业上市一件事 服务预约一件事 信息披露一件事 一网通办移动端 上交所APP\"通办\"栏目 - 欢迎扫码安装 - 展开导航菜单 上交所发布 上交所移动App 2026-12-11 第五百二十九期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-12-04 第五百二十八期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-27 第五百二十七期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-20 第五百二十六期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-13 第五百二十五期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-06 第五百二十四期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-10-30 第五百二十三期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-10-23 第五百二十二期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-10-16 第五百二十一期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-30 第五百二十期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-18 第五百一十九期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-11 第五百一十八期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-04 第五百一十七期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-08-28 第五百一十六期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-08-21 第五百一十五期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 上一页 下一页",
+      "content_sha256": "8c1e38acb557fe9fd131cf8b61efeef5479ac323afe0223d547eade15a4cccfe",
+      "excerpt": "新闻发布会  | 上海证券交易所 上海证券交易所服务热线： 400-8888-400 APP下载 微博微信 English 繁 一网通办 “三开门”专栏 简中 EN 一网通办 “三开门”专栏 用户入口 投资者 会员机构 拟上市公司 债券机构 上市公司 基金公司 高效办成一件事 股票投资一件事 信息披露一件事 基金投资一件事 债券发行上市一件事 期权投资一件事 REITs发行上市一件事 企业上市一件事 服务预约一件事 一网通办移动端 上交所APP\"通办\"栏目 - 欢迎扫码安装 - 展开导航菜单 上交所发布 上交所移动App 2026-12-11 第五百二十九期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-12-04 第五百二十八期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-27 第五百二十七期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-20 第五百二十六期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-13 第五百二十五期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-06 第五百二十四期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-10-30 第五百二十三期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-10-23 第五百二十二期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-10-16 第五百二十一期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-30 第五百二十期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-18 第五百一十九期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-11 第五百一十八期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-04 第五百一十七期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-08-28 第五百一十六期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-08-21 第五百一十五期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 上一页 下一页",
       "http_status": 200,
       "error": null,
       "fact_reverified": false,
       "requires_independent_review": true,
       "last_success": {
         "id": "sse_latest",
-        "checked_at": "2026-12-12T00:28:45.341994+08:00",
+        "checked_at": "2026-12-12T22:56:01.069804+08:00",
         "publication_date": "2026-12-11",
-        "content_sha256": "b34e8e239b79bdf04245896b535bc33332841059f80247f8bab6f174728b0090",
+        "content_sha256": "8c1e38acb557fe9fd131cf8b61efeef5479ac323afe0223d547eade15a4cccfe",
         "status": "collected",
         "date_candidates": [
           {
@@ -2701,10 +2700,10 @@
             "date_basis": "bounded link row text"
           }
         ],
-        "excerpt": "新闻发布会  | 上海证券交易所 上海证券交易所服务热线： 400-8888-400 APP下载 微博微信 English 繁 一网通办 “三开门”专栏 简中 EN 一网通办 “三开门”专栏 用户入口 投资者 会员机构 拟上市公司 债券机构 上市公司 基金公司 高效办成一件事 股票投资一件事 债券发行上市一件事 期权投资一件事 REITs发行上市一件事 企业上市一件事 服务预约一件事 信息披露一件事 一网通办移动端 上交所APP\"通办\"栏目 - 欢迎扫码安装 - 展开导航菜单 上交所发布 上交所移动App 2026-12-11 第五百二十九期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-12-04 第五百二十八期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-27 第五百二十七期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-20 第五百二十六期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-13 第五百二十五期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-06 第五百二十四期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-10-30 第五百二十三期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-10-23 第五百二十二期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-10-16 第五百二十一期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-30 第五百二十期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-18 第五百一十九期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-11 第五百一十八期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-04 第五百一十七期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-08-28 第五百一十六期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-08-21 第五百一十五期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 上一页 下一页"
+        "excerpt": "新闻发布会  | 上海证券交易所 上海证券交易所服务热线： 400-8888-400 APP下载 微博微信 English 繁 一网通办 “三开门”专栏 简中 EN 一网通办 “三开门”专栏 用户入口 投资者 会员机构 拟上市公司 债券机构 上市公司 基金公司 高效办成一件事 股票投资一件事 信息披露一件事 基金投资一件事 债券发行上市一件事 期权投资一件事 REITs发行上市一件事 企业上市一件事 服务预约一件事 一网通办移动端 上交所APP\"通办\"栏目 - 欢迎扫码安装 - 展开导航菜单 上交所发布 上交所移动App 2026-12-11 第五百二十九期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-12-04 第五百二十八期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-27 第五百二十七期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-20 第五百二十六期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-13 第五百二十五期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-11-06 第五百二十四期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-10-30 第五百二十三期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-10-23 第五百二十二期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-10-16 第五百二十一期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-30 第五百二十期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-18 第五百一十九期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-11 第五百一十八期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-09-04 第五百一十七期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-08-28 第五百一十六期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 2026-08-21 第五百一十五期新闻发布会 本次新闻发布会内容包括沪市市场运行情况... [详情] 上一页 下一页"
       },
       "stale": false,
-      "bytes": 33916,
+      "bytes": 35070,
       "final_url": "https://www.sse.com.cn/aboutus/mediacenter/conference/",
       "undated_links": [
         {
@@ -2778,15 +2777,15 @@
           "publication_date": null
         },
         {
-          "title": "债券发行上市一件事",
-          "url": "https://one.sse.com.cn/onething/zqfx/",
+          "title": "信息披露一件事",
+          "url": "https://one.sse.com.cn/onething/xxpl/",
           "publication_date": null
         }
       ],
       "excerpt_scope": "freshly retrieved index visible text only; linked bodies not reviewed",
       "excluded_future_count": 0,
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "fed_press",
@@ -2797,7 +2796,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:45.342285+08:00",
+      "checked_at": "2026-12-12T22:56:01.069948+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [
         {
@@ -2929,7 +2928,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "fed_press",
-        "checked_at": "2026-12-12T00:28:45.342285+08:00",
+        "checked_at": "2026-12-12T22:56:01.069948+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "542076575293f16977f10e32de2ee14679b312c20cf47f5faa8eb8d9405056da",
         "status": "collected",
@@ -3063,7 +3062,7 @@
       "excerpt_scope": "fresh official feed titles, not full linked articles",
       "excluded_future_count": 0,
       "attempted": true,
-      "change_status": "changed"
+      "change_status": "unchanged bytes; not reverified"
     },
     {
       "id": "priority_6108d826c324",
@@ -3074,7 +3073,7 @@
       "group": "macro_market",
       "scope": "configured current public source",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:45.342628+08:00",
+      "checked_at": "2026-12-12T22:56:01.070114+08:00",
       "publication_date": null,
       "date_candidates": [],
       "content_sha256": "e5a6a77aef219992aeb9ba4ffe97358e01c7f7a5a72f4426e04c9129d1d7c982",
@@ -3085,7 +3084,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "priority_6108d826c324",
-        "checked_at": "2026-12-12T00:28:45.342628+08:00",
+        "checked_at": "2026-12-12T22:56:01.070114+08:00",
         "publication_date": null,
         "content_sha256": "e5a6a77aef219992aeb9ba4ffe97358e01c7f7a5a72f4426e04c9129d1d7c982",
         "status": "collected",
@@ -3110,7 +3109,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:45.440374+08:00",
+      "checked_at": "2026-12-12T22:56:01.137564+08:00",
       "publication_date": "2026-11-20",
       "date_candidates": [],
       "content_sha256": "c436fe9bd6a7e38fe042caef85de95497d1d30b528f4d7f9d20f2f53e0e62790",
@@ -3121,7 +3120,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "mof_current",
-        "checked_at": "2026-12-12T00:28:45.440374+08:00",
+        "checked_at": "2026-12-12T22:56:01.137564+08:00",
         "publication_date": "2026-11-20",
         "content_sha256": "c436fe9bd6a7e38fe042caef85de95497d1d30b528f4d7f9d20f2f53e0e62790",
         "status": "collected",
@@ -3182,7 +3181,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:48.240075+08:00",
+      "checked_at": "2026-12-12T22:56:02.649148+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [
         {
@@ -3308,7 +3307,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nbs_interpretation",
-        "checked_at": "2026-12-12T00:28:48.240075+08:00",
+        "checked_at": "2026-12-12T22:56:02.649148+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "a7e3db3f89b43d0b41688be0732ffcd27b8e9945447d701aee9391d6da2a0a80",
         "status": "collected",
@@ -3524,7 +3523,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:48.259049+08:00",
+      "checked_at": "2026-12-12T22:56:02.726267+08:00",
       "publication_date": "2023-02-19",
       "date_candidates": [
         {
@@ -3560,7 +3559,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nbs_calendar",
-        "checked_at": "2026-12-12T00:28:48.259049+08:00",
+        "checked_at": "2026-12-12T22:56:02.726267+08:00",
         "publication_date": "2023-02-19",
         "content_sha256": "dc4e07081e16d3c81cf7ee4e68dc42043faf14b57109b4b731fd393a4a2e5646",
         "status": "collected",
@@ -3686,7 +3685,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:48.526077+08:00",
+      "checked_at": "2026-12-12T22:56:03.298043+08:00",
       "publication_date": "2026-12-09",
       "date_candidates": [
         {
@@ -3870,7 +3869,7 @@
           "date_basis": "link title or URL"
         }
       ],
-      "content_sha256": "dc6a06b4b07cb6274e2d001a04c28d8e9dd9f233624910652e09902d6084370e",
+      "content_sha256": "e3b1452e56168c3f0ea291bc947dbd5bb11f2657ab1251dfeb4525a877c35475",
       "excerpt": "﻿ The Fed - Meeting calendars and information Skip to main content An official website of the United States Government Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Back to Home Board of Governors of the Federal Reserve System Stay Connected Federal Reserve Facebook Page Federal Reserve Instagram Page Federal Reserve YouTube Page Federal Reserve Flickr Page Federal Reserve LinkedIn Page Federal Reserve Threads Page Federal Reserve X Page Federal Reserve Bluesky Page Subscribe to RSS Subscribe to Email Recent Postings Calendar Publications Site Map A-Z index Careers FAQs Videos Contact Search Submit Search Button Advanced Toggle Dropdown Menu Main Menu Toggle Button Sections Search Toggle Button Search Search Submit Button Submit Home Monetary Policy Federal Open Market Committee Federal Open Market Committee About the FOMC Meeting calendars and information Transcripts and other historical materials FAQs Meeti",
       "http_status": 200,
       "error": null,
@@ -3878,9 +3877,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "fed_calendar",
-        "checked_at": "2026-12-12T00:28:48.526077+08:00",
+        "checked_at": "2026-12-12T22:56:03.298043+08:00",
         "publication_date": "2026-12-09",
-        "content_sha256": "dc6a06b4b07cb6274e2d001a04c28d8e9dd9f233624910652e09902d6084370e",
+        "content_sha256": "e3b1452e56168c3f0ea291bc947dbd5bb11f2657ab1251dfeb4525a877c35475",
         "status": "collected",
         "date_candidates": [
           {
@@ -4160,7 +4159,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:48.748333+08:00",
+      "checked_at": "2026-12-12T22:56:03.438227+08:00",
       "publication_date": "2026-10-21",
       "date_candidates": [
         {
@@ -4182,17 +4181,17 @@
           "date_basis": "link title or URL"
         }
       ],
-      "content_sha256": "e111824b09063f61f1b935cc6848afc48886fa4daac16c9b8837bd97ac182883",
-      "excerpt": "Home page This is the Trace Id: f8da5b952125c06e6967cf1b2c6c4f01 Skip to main content Investor Relations Press Release & Webcast Metrics Overview Overview Board of Directors Board Committees Policies and Guidelines Environment Overview Responsible AI Privacy & Cybersecurity Workplace & Culture Diversity & Inclusion Human Rights Responsible Sourcing ESG Reports Hub Awards & Recognition Annual Reports SEC Filings Information for Investors Annual Meeting Dividends & Stock History Investment History Acquisition History FAQ All Events Past Events Upcoming Events Contacts Microsoft 365 Azure Copilot Windows Surface XBOX Deals Small Business Support Windows Apps Outlook OneDrive Microsoft Teams OneNote Microsoft Edge Moving from Skype to Teams Computers Shop XBOX Accessories VR & mixed reality Certified Refurbished Trade-in for cash XBOX Game Pass Ultimate PC Game Pass XBOX games PC games Microsoft AI Microsoft Security Dynamics 365 Microsoft 365 for business Microsoft Power Platform Windows 365 Small Business Digital Sovereignty Azure Microsoft Developer Microsoft Learn Support for AI marketplace apps Microsoft Tech Community Microsoft Marketplace Software companies Visual Studio Microso",
+      "content_sha256": "80895ce3c4172a2e15d6f3f7dff39eacd0631b4da3d5f20656031e178a04d83b",
+      "excerpt": "Home page This is the Trace Id: a4eafc3bb6862346222f54b5537e5838 Skip to main content Investor Relations Press Release & Webcast Metrics Overview Overview Board of Directors Board Committees Policies and Guidelines Environment Overview Responsible AI Privacy & Cybersecurity Workplace & Culture Diversity & Inclusion Human Rights Responsible Sourcing ESG Reports Hub Awards & Recognition Annual Reports SEC Filings Information for Investors Annual Meeting Dividends & Stock History Investment History Acquisition History FAQ All Events Past Events Upcoming Events Contacts Microsoft 365 Azure Copilot Windows Surface XBOX Deals Small Business Support Windows Apps Outlook OneDrive Microsoft Teams OneNote Microsoft Edge Moving from Skype to Teams Computers Shop XBOX Accessories VR & mixed reality Certified Refurbished Trade-in for cash XBOX Game Pass Ultimate PC Game Pass XBOX games PC games Microsoft AI Microsoft Security Dynamics 365 Microsoft 365 for business Microsoft Power Platform Windows 365 Small Business Digital Sovereignty Azure Microsoft Developer Microsoft Learn Support for AI marketplace apps Microsoft Tech Community Microsoft Marketplace Software companies Visual Studio Microso",
       "http_status": 200,
       "error": null,
       "fact_reverified": false,
       "requires_independent_review": true,
       "last_success": {
         "id": "msft_ir",
-        "checked_at": "2026-12-12T00:28:48.748333+08:00",
+        "checked_at": "2026-12-12T22:56:03.438227+08:00",
         "publication_date": "2026-10-21",
-        "content_sha256": "e111824b09063f61f1b935cc6848afc48886fa4daac16c9b8837bd97ac182883",
+        "content_sha256": "80895ce3c4172a2e15d6f3f7dff39eacd0631b4da3d5f20656031e178a04d83b",
         "status": "collected",
         "date_candidates": [
           {
@@ -4214,10 +4213,10 @@
             "date_basis": "link title or URL"
           }
         ],
-        "excerpt": "Home page This is the Trace Id: f8da5b952125c06e6967cf1b2c6c4f01 Skip to main content Investor Relations Press Release & Webcast Metrics Overview Overview Board of Directors Board Committees Policies and Guidelines Environment Overview Responsible AI Privacy & Cybersecurity Workplace & Culture Diversity & Inclusion Human Rights Responsible Sourcing ESG Reports Hub Awards & Recognition Annual Reports SEC Filings Information for Investors Annual Meeting Dividends & Stock History Investment History Acquisition History FAQ All Events Past Events Upcoming Events Contacts Microsoft 365 Azure Copilot Windows Surface XBOX Deals Small Business Support Windows Apps Outlook OneDrive Microsoft Teams OneNote Microsoft Edge Moving from Skype to Teams Computers Shop XBOX Accessories VR & mixed reality Certified Refurbished Trade-in for cash XBOX Game Pass Ultimate PC Game Pass XBOX games PC games Microsoft AI Microsoft Security Dynamics 365 Microsoft 365 for business Microsoft Power Platform Windows 365 Small Business Digital Sovereignty Azure Microsoft Developer Microsoft Learn Support for AI marketplace apps Microsoft Tech Community Microsoft Marketplace Software companies Visual Studio Microso"
+        "excerpt": "Home page This is the Trace Id: a4eafc3bb6862346222f54b5537e5838 Skip to main content Investor Relations Press Release & Webcast Metrics Overview Overview Board of Directors Board Committees Policies and Guidelines Environment Overview Responsible AI Privacy & Cybersecurity Workplace & Culture Diversity & Inclusion Human Rights Responsible Sourcing ESG Reports Hub Awards & Recognition Annual Reports SEC Filings Information for Investors Annual Meeting Dividends & Stock History Investment History Acquisition History FAQ All Events Past Events Upcoming Events Contacts Microsoft 365 Azure Copilot Windows Surface XBOX Deals Small Business Support Windows Apps Outlook OneDrive Microsoft Teams OneNote Microsoft Edge Moving from Skype to Teams Computers Shop XBOX Accessories VR & mixed reality Certified Refurbished Trade-in for cash XBOX Game Pass Ultimate PC Game Pass XBOX games PC games Microsoft AI Microsoft Security Dynamics 365 Microsoft 365 for business Microsoft Power Platform Windows 365 Small Business Digital Sovereignty Azure Microsoft Developer Microsoft Learn Support for AI marketplace apps Microsoft Tech Community Microsoft Marketplace Software companies Visual Studio Microso"
       },
       "stale": false,
-      "bytes": 320526,
+      "bytes": 320455,
       "final_url": "https://www.microsoft.com/en-us/investor/default",
       "undated_links": [
         {
@@ -4309,14 +4308,14 @@
       "family": "rates",
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
-      "status": "collected",
-      "checked_at": "2026-12-12T00:28:48.814367+08:00",
-      "publication_date": "2026-12-09",
+      "status": "failed",
+      "checked_at": "2026-12-12T22:56:03.692365+08:00",
+      "publication_date": null,
       "date_candidates": [],
-      "content_sha256": "c0c7d1e9184a23cbc0cd1995ab0508563f51384140843c0482ec44f14ad5f0c0",
-      "excerpt": "Observed 10-year real yield: 2026-12-09, 2.81%. No forecast.",
-      "http_status": 200,
-      "error": null,
+      "content_sha256": null,
+      "excerpt": "",
+      "http_status": null,
+      "error": "TimeoutError",
       "fact_reverified": false,
       "requires_independent_review": true,
       "last_success": {
@@ -4332,16 +4331,9 @@
         "date_candidates": [],
         "excerpt": "Observed 10-year real yield: 2026-12-09, 2.81%. No forecast."
       },
-      "stale": false,
-      "bytes": 99871,
-      "final_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
-      "observation": {
-        "date": "2026-12-09",
-        "value_pct": 2.81
-      },
-      "excerpt_scope": "latest structured observation; not an article",
+      "stale": true,
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "first observation or unavailable"
     },
     {
       "id": "treasury_real",
@@ -4352,7 +4344,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "failed",
-      "checked_at": "2026-12-12T00:28:48.962599+08:00",
+      "checked_at": "2026-12-12T22:56:03.831925+08:00",
       "publication_date": null,
       "date_candidates": [],
       "content_sha256": null,
@@ -4375,10 +4367,10 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:49.081799+08:00",
+      "checked_at": "2026-12-12T22:56:04.023321+08:00",
       "publication_date": null,
       "date_candidates": [],
-      "content_sha256": "457bd102aeaf71d7ca32ea14485d419399943a915ced92986da86d2eb5a3ce9c",
+      "content_sha256": "3183fd1434384ab005b7db6631d63e327739532758dd6454452d6c9059d24c56",
       "excerpt": "NVIDIA Corporation - Home Skip to main content Home Corporate Profile NVIDIA is the pioneer of GPU-accelerated computing. We specialize in products and platforms for the large, growing markets of gaming, professional visualization, data center, and automotive. Our creations are loved by the most demanding computer users in the world – gamers, designers, and scientists. And our work is at the center of the most consequential mega-trends in technology. Learn More Quarterly Results All Results Latest News All News Events All Events Featured Presentation Quick Links Email Alerts RSS Request Printed Materials Download Library Email Alerts To receive notifications via email, enter your email address and select at least one subscription below. After submitting your information, you will receive an email. You must click the link in the email to activate your subscription. You can sign up for additional subscriptions at any time. * Required Email Address * Investor Alert Options Mailing Lists * SEC Filing Presentation Event End of Day Stock Quote Enter the code shown above. * Email Alert Sign Up Confirmation Investor Contact 2788 San Tomas Expressway Santa Clara, CA 95051 Contact Investor R",
       "http_status": 200,
       "error": null,
@@ -4386,9 +4378,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nvidia_ir",
-        "checked_at": "2026-12-12T00:28:49.081799+08:00",
+        "checked_at": "2026-12-12T22:56:04.023321+08:00",
         "publication_date": null,
-        "content_sha256": "457bd102aeaf71d7ca32ea14485d419399943a915ced92986da86d2eb5a3ce9c",
+        "content_sha256": "3183fd1434384ab005b7db6631d63e327739532758dd6454452d6c9059d24c56",
         "status": "collected",
         "date_candidates": [],
         "excerpt": "NVIDIA Corporation - Home Skip to main content Home Corporate Profile NVIDIA is the pioneer of GPU-accelerated computing. We specialize in products and platforms for the large, growing markets of gaming, professional visualization, data center, and automotive. Our creations are loved by the most demanding computer users in the world – gamers, designers, and scientists. And our work is at the center of the most consequential mega-trends in technology. Learn More Quarterly Results All Results Latest News All News Events All Events Featured Presentation Quick Links Email Alerts RSS Request Printed Materials Download Library Email Alerts To receive notifications via email, enter your email address and select at least one subscription below. After submitting your information, you will receive an email. You must click the link in the email to activate your subscription. You can sign up for additional subscriptions at any time. * Required Email Address * Investor Alert Options Mailing Lists * SEC Filing Presentation Event End of Day Stock Quote Enter the code shown above. * Email Alert Sign Up Confirmation Investor Contact 2788 San Tomas Expressway Santa Clara, CA 95051 Contact Investor R"
@@ -4487,10 +4479,10 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "failed",
-      "checked_at": "2026-12-12T00:28:49.197154+08:00",
+      "checked_at": "2026-12-12T22:56:04.323124+08:00",
       "publication_date": null,
       "date_candidates": [],
-      "content_sha256": "4e9af7ddc3e14693c611870f44e7faecc52dc91c76be9581bbf3c96ccb4512c5",
+      "content_sha256": "e34f60fc380230cd0099c2d3918c8d619df7fca42663fa497e7725d1e3c7ccfd",
       "excerpt": "",
       "http_status": 200,
       "error": "Short, empty, or access-challenge index",
@@ -4513,7 +4505,7 @@
       "code": "001076",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:49.239456+08:00",
+      "checked_at": "2026-12-12T22:56:04.384661+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "81bea4cbe9de82eb96ad8395a7665c6a95e6cbc4c4b2dd94c3398466f46f9427",
@@ -4524,7 +4516,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_001076",
-        "checked_at": "2026-12-12T00:28:49.239456+08:00",
+        "checked_at": "2026-12-12T22:56:04.384661+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "81bea4cbe9de82eb96ad8395a7665c6a95e6cbc4c4b2dd94c3398466f46f9427",
         "status": "collected",
@@ -4563,7 +4555,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "changed"
+      "change_status": "unchanged bytes; not reverified"
     },
     {
       "id": "nav_002051",
@@ -4575,7 +4567,7 @@
       "code": "002051",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:49.379447+08:00",
+      "checked_at": "2026-12-12T22:56:04.768176+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "b5b50adbd7abad2fb7de8ec8e717a1b9c0dd32f659b14fbfcb98be3f7accbff3",
@@ -4586,7 +4578,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_002051",
-        "checked_at": "2026-12-12T00:28:49.379447+08:00",
+        "checked_at": "2026-12-12T22:56:04.768176+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "b5b50adbd7abad2fb7de8ec8e717a1b9c0dd32f659b14fbfcb98be3f7accbff3",
         "status": "collected",
@@ -4637,7 +4629,7 @@
       "code": "002244",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:49.556275+08:00",
+      "checked_at": "2026-12-12T22:56:05.403059+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "118044760119a557898eed30e5d80902d5945b5336fd52910e75d750ef4a8010",
@@ -4648,7 +4640,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_002244",
-        "checked_at": "2026-12-12T00:28:49.556275+08:00",
+        "checked_at": "2026-12-12T22:56:05.403059+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "118044760119a557898eed30e5d80902d5945b5336fd52910e75d750ef4a8010",
         "status": "collected",
@@ -4699,7 +4691,7 @@
       "code": "002943",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:49.610234+08:00",
+      "checked_at": "2026-12-12T22:56:05.554085+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "df5956daca22e262086131e977c237cb0058b163832d628625dd4ee35d21b7f2",
@@ -4710,7 +4702,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_002943",
-        "checked_at": "2026-12-12T00:28:49.610234+08:00",
+        "checked_at": "2026-12-12T22:56:05.554085+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "df5956daca22e262086131e977c237cb0058b163832d628625dd4ee35d21b7f2",
         "status": "collected",
@@ -4761,7 +4753,7 @@
       "code": "004237",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:50.053240+08:00",
+      "checked_at": "2026-12-12T22:56:05.884864+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "e994d541e8403e4cf291b8adea54caf6c72f496029898aa9d73b859f3f7008ae",
@@ -4772,7 +4764,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_004237",
-        "checked_at": "2026-12-12T00:28:50.053240+08:00",
+        "checked_at": "2026-12-12T22:56:05.884864+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "e994d541e8403e4cf291b8adea54caf6c72f496029898aa9d73b859f3f7008ae",
         "status": "collected",
@@ -4823,7 +4815,7 @@
       "code": "004407",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:50.157890+08:00",
+      "checked_at": "2026-12-12T22:56:06.459197+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "12e698904943e8865fe2a660f379ad5cd003eb9b90211202772fab750b2053fe",
@@ -4834,7 +4826,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_004407",
-        "checked_at": "2026-12-12T00:28:50.157890+08:00",
+        "checked_at": "2026-12-12T22:56:06.459197+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "12e698904943e8865fe2a660f379ad5cd003eb9b90211202772fab750b2053fe",
         "status": "collected",
@@ -4885,7 +4877,7 @@
       "code": "006038",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:50.927057+08:00",
+      "checked_at": "2026-12-12T22:56:07.409818+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "7897adc0c1e048a16f82aab2b19d605fe8b71b67e422ebf9f1644aa47f2a9dfe",
@@ -4896,7 +4888,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_006038",
-        "checked_at": "2026-12-12T00:28:50.927057+08:00",
+        "checked_at": "2026-12-12T22:56:07.409818+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "7897adc0c1e048a16f82aab2b19d605fe8b71b67e422ebf9f1644aa47f2a9dfe",
         "status": "collected",
@@ -4947,7 +4939,7 @@
       "code": "008270",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:50.975268+08:00",
+      "checked_at": "2026-12-12T22:56:07.638143+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "3efacd4903e8e7547262c60521ed41cf434f7b32b73b765f11d3c3b4e153f1a0",
@@ -4958,7 +4950,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_008270",
-        "checked_at": "2026-12-12T00:28:50.975268+08:00",
+        "checked_at": "2026-12-12T22:56:07.638143+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "3efacd4903e8e7547262c60521ed41cf434f7b32b73b765f11d3c3b4e153f1a0",
         "status": "collected",
@@ -5009,7 +5001,7 @@
       "code": "010390",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:51.016479+08:00",
+      "checked_at": "2026-12-12T22:56:07.855624+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "d7827ca47c8772a0df5198ccb62d110fb7117b559d770107ce1f7f31d4bff473",
@@ -5020,7 +5012,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_010390",
-        "checked_at": "2026-12-12T00:28:51.016479+08:00",
+        "checked_at": "2026-12-12T22:56:07.855624+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "d7827ca47c8772a0df5198ccb62d110fb7117b559d770107ce1f7f31d4bff473",
         "status": "collected",
@@ -5071,7 +5063,7 @@
       "code": "011066",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:51.288353+08:00",
+      "checked_at": "2026-12-12T22:56:08.027588+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "e8776b6944a03cf6bf776a7554907d5b1b3bf80a6e1a0527161d18402c60037f",
@@ -5082,7 +5074,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_011066",
-        "checked_at": "2026-12-12T00:28:51.288353+08:00",
+        "checked_at": "2026-12-12T22:56:08.027588+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "e8776b6944a03cf6bf776a7554907d5b1b3bf80a6e1a0527161d18402c60037f",
         "status": "collected",
@@ -5133,7 +5125,7 @@
       "code": "011370",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:51.853024+08:00",
+      "checked_at": "2026-12-12T22:56:08.989551+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "3f5d2436340ee1be7725bac390f05fd67058fb86ecae988478ee6f45eb1750cb",
@@ -5144,7 +5136,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_011370",
-        "checked_at": "2026-12-12T00:28:51.853024+08:00",
+        "checked_at": "2026-12-12T22:56:08.989551+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "3f5d2436340ee1be7725bac390f05fd67058fb86ecae988478ee6f45eb1750cb",
         "status": "collected",
@@ -5195,7 +5187,7 @@
       "code": "011437",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:51.903728+08:00",
+      "checked_at": "2026-12-12T22:56:09.372990+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "6ae6a76cb5dd475370c060fe8a0b288404382326f6174be3a41ed616ff3fb5f4",
@@ -5206,7 +5198,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_011437",
-        "checked_at": "2026-12-12T00:28:51.903728+08:00",
+        "checked_at": "2026-12-12T22:56:09.372990+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "6ae6a76cb5dd475370c060fe8a0b288404382326f6174be3a41ed616ff3fb5f4",
         "status": "collected",
@@ -5245,7 +5237,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "changed"
+      "change_status": "unchanged bytes; not reverified"
     },
     {
       "id": "nav_012449",
@@ -5257,7 +5249,7 @@
       "code": "012449",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:51.940912+08:00",
+      "checked_at": "2026-12-12T22:56:09.581692+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "d58e0b50b565c3acc441a0d4eca2c7cce62e83388bda2f08ba320cece86ad944",
@@ -5268,7 +5260,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_012449",
-        "checked_at": "2026-12-12T00:28:51.940912+08:00",
+        "checked_at": "2026-12-12T22:56:09.581692+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "d58e0b50b565c3acc441a0d4eca2c7cce62e83388bda2f08ba320cece86ad944",
         "status": "collected",
@@ -5319,7 +5311,7 @@
       "code": "012817",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:52.638272+08:00",
+      "checked_at": "2026-12-12T22:56:09.777270+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "415edd3b9e79bc5bebd189ff20210a42a55b21371ff77bfb39dc35ada24aab9f",
@@ -5330,7 +5322,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_012817",
-        "checked_at": "2026-12-12T00:28:52.638272+08:00",
+        "checked_at": "2026-12-12T22:56:09.777270+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "415edd3b9e79bc5bebd189ff20210a42a55b21371ff77bfb39dc35ada24aab9f",
         "status": "collected",
@@ -5381,10 +5373,10 @@
       "code": "012940",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:52.997533+08:00",
+      "checked_at": "2026-12-12T22:56:09.778973+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
-      "content_sha256": "7dfffdc1c9779cb1de78ae01369b1ccff8f8ad12a042ef7502ed65d21db2e3dd",
+      "content_sha256": "2845c90ef438ec8469b5dc0d69f524accc3311b30ade16c7e994f86c0503e3a3",
       "excerpt": "012940 unit NAV 2.8667 on 2026-12-11",
       "http_status": 200,
       "error": null,
@@ -5392,9 +5384,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_012940",
-        "checked_at": "2026-12-12T00:28:52.997533+08:00",
+        "checked_at": "2026-12-12T22:56:09.778973+08:00",
         "publication_date": "2026-12-11",
-        "content_sha256": "7dfffdc1c9779cb1de78ae01369b1ccff8f8ad12a042ef7502ed65d21db2e3dd",
+        "content_sha256": "2845c90ef438ec8469b5dc0d69f524accc3311b30ade16c7e994f86c0503e3a3",
         "status": "collected",
         "nav": {
           "code": "012940",
@@ -5431,7 +5423,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "nav_013620",
@@ -5443,7 +5435,7 @@
       "code": "013620",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:53.128071+08:00",
+      "checked_at": "2026-12-12T22:56:10.297576+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "f488fcb7681607bb987f19cde5301c659ebc3c8a9037448a0488e9b2b689d519",
@@ -5454,7 +5446,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_013620",
-        "checked_at": "2026-12-12T00:28:53.128071+08:00",
+        "checked_at": "2026-12-12T22:56:10.297576+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "f488fcb7681607bb987f19cde5301c659ebc3c8a9037448a0488e9b2b689d519",
         "status": "collected",
@@ -5505,7 +5497,7 @@
       "code": "013860",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:53.404838+08:00",
+      "checked_at": "2026-12-12T22:56:10.545939+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "5b40aa461a645cc84ce6ac74645e17316435c1471ddb6447fe9dbee0f5dfbf7d",
@@ -5516,7 +5508,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_013860",
-        "checked_at": "2026-12-12T00:28:53.404838+08:00",
+        "checked_at": "2026-12-12T22:56:10.545939+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "5b40aa461a645cc84ce6ac74645e17316435c1471ddb6447fe9dbee0f5dfbf7d",
         "status": "collected",
@@ -5567,7 +5559,7 @@
       "code": "017787",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:53.873740+08:00",
+      "checked_at": "2026-12-12T22:56:10.637031+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "6811da9c2efbe5ac254c40a52a2349181641418056719538192c4cac663ae895",
@@ -5578,7 +5570,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_017787",
-        "checked_at": "2026-12-12T00:28:53.873740+08:00",
+        "checked_at": "2026-12-12T22:56:10.637031+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "6811da9c2efbe5ac254c40a52a2349181641418056719538192c4cac663ae895",
         "status": "collected",
@@ -5629,7 +5621,7 @@
       "code": "019032",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:54.148948+08:00",
+      "checked_at": "2026-12-12T22:56:10.939626+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "396c2c2fd169a5662123d633986302f0313d163c6c08c1e6afab5053ca93f141",
@@ -5640,7 +5632,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_019032",
-        "checked_at": "2026-12-12T00:28:54.148948+08:00",
+        "checked_at": "2026-12-12T22:56:10.939626+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "396c2c2fd169a5662123d633986302f0313d163c6c08c1e6afab5053ca93f141",
         "status": "collected",
@@ -5691,7 +5683,7 @@
       "code": "019484",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:54.836785+08:00",
+      "checked_at": "2026-12-12T22:56:11.803091+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "d655ef7af79e2621d1f793409f58d8bdd0aaaa00dfc399577f5efc576edccfe7",
@@ -5702,7 +5694,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_019484",
-        "checked_at": "2026-12-12T00:28:54.836785+08:00",
+        "checked_at": "2026-12-12T22:56:11.803091+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "d655ef7af79e2621d1f793409f58d8bdd0aaaa00dfc399577f5efc576edccfe7",
         "status": "collected",
@@ -5753,7 +5745,7 @@
       "code": "020254",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:54.890583+08:00",
+      "checked_at": "2026-12-12T22:56:11.995572+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "bc92a052bbfe90a25e45508e31a91b7f23ab6a8275e0156478d390dc90f6a85a",
@@ -5764,7 +5756,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_020254",
-        "checked_at": "2026-12-12T00:28:54.890583+08:00",
+        "checked_at": "2026-12-12T22:56:11.995572+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "bc92a052bbfe90a25e45508e31a91b7f23ab6a8275e0156478d390dc90f6a85a",
         "status": "collected",
@@ -5815,7 +5807,7 @@
       "code": "021180",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:54.975814+08:00",
+      "checked_at": "2026-12-12T22:56:12.565979+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "d36a0adeae52421b1bf9d45d762c429f2dc76707f6831956bf6a6a3dbfafdced",
@@ -5826,7 +5818,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_021180",
-        "checked_at": "2026-12-12T00:28:54.975814+08:00",
+        "checked_at": "2026-12-12T22:56:12.565979+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "d36a0adeae52421b1bf9d45d762c429f2dc76707f6831956bf6a6a3dbfafdced",
         "status": "collected",
@@ -5877,7 +5869,7 @@
       "code": "021277",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:55.097592+08:00",
+      "checked_at": "2026-12-12T22:56:12.626022+08:00",
       "publication_date": "2026-12-10",
       "date_candidates": [],
       "content_sha256": "b21d187d88455f5bd439e5e85bf99a0bc63202996345a8e1d3602f9276c0f60e",
@@ -5888,7 +5880,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_021277",
-        "checked_at": "2026-12-12T00:28:55.097592+08:00",
+        "checked_at": "2026-12-12T22:56:12.626022+08:00",
         "publication_date": "2026-12-10",
         "content_sha256": "b21d187d88455f5bd439e5e85bf99a0bc63202996345a8e1d3602f9276c0f60e",
         "status": "collected",
@@ -5927,7 +5919,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "changed"
+      "change_status": "unchanged bytes; not reverified"
     },
     {
       "id": "nav_021662",
@@ -5939,7 +5931,7 @@
       "code": "021662",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:55.505757+08:00",
+      "checked_at": "2026-12-12T22:56:13.435702+08:00",
       "publication_date": "2026-12-10",
       "date_candidates": [],
       "content_sha256": "0164eb356696c8b547ac891f3c9c79359f5fc765352ec62388273b7b105849a8",
@@ -5950,7 +5942,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_021662",
-        "checked_at": "2026-12-12T00:28:55.505757+08:00",
+        "checked_at": "2026-12-12T22:56:13.435702+08:00",
         "publication_date": "2026-12-10",
         "content_sha256": "0164eb356696c8b547ac891f3c9c79359f5fc765352ec62388273b7b105849a8",
         "status": "collected",
@@ -6001,7 +5993,7 @@
       "code": "021902",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:55.641637+08:00",
+      "checked_at": "2026-12-12T22:56:14.167571+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "77b86976ee538fe37b65275b8dc3b19bc3d7fa38de5311f250fd1e3e8de9a57d",
@@ -6012,7 +6004,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_021902",
-        "checked_at": "2026-12-12T00:28:55.641637+08:00",
+        "checked_at": "2026-12-12T22:56:14.167571+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "77b86976ee538fe37b65275b8dc3b19bc3d7fa38de5311f250fd1e3e8de9a57d",
         "status": "collected",
@@ -6063,7 +6055,7 @@
       "code": "022184",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:55.860474+08:00",
+      "checked_at": "2026-12-12T22:56:14.339838+08:00",
       "publication_date": "2026-12-10",
       "date_candidates": [],
       "content_sha256": "4893ae47e4c62980c06df742a7c09a2a29702e1b8ca831cdd56135c64343a34c",
@@ -6074,7 +6066,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_022184",
-        "checked_at": "2026-12-12T00:28:55.860474+08:00",
+        "checked_at": "2026-12-12T22:56:14.339838+08:00",
         "publication_date": "2026-12-10",
         "content_sha256": "4893ae47e4c62980c06df742a7c09a2a29702e1b8ca831cdd56135c64343a34c",
         "status": "collected",
@@ -6125,7 +6117,7 @@
       "code": "022415",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:55.914658+08:00",
+      "checked_at": "2026-12-12T22:56:15.452600+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "551a23163eb32622a356f3243a12a5dd3a4441c9103822581997a5584999235b",
@@ -6136,7 +6128,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_022415",
-        "checked_at": "2026-12-12T00:28:55.914658+08:00",
+        "checked_at": "2026-12-12T22:56:15.452600+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "551a23163eb32622a356f3243a12a5dd3a4441c9103822581997a5584999235b",
         "status": "collected",
@@ -6187,7 +6179,7 @@
       "code": "022714",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:56.382861+08:00",
+      "checked_at": "2026-12-12T22:56:15.591875+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "a2d9c4e7cc2590844129ea627942ba7027379acfde8d8e413948f4b8b59fc1c9",
@@ -6198,7 +6190,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_022714",
-        "checked_at": "2026-12-12T00:28:56.382861+08:00",
+        "checked_at": "2026-12-12T22:56:15.591875+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "a2d9c4e7cc2590844129ea627942ba7027379acfde8d8e413948f4b8b59fc1c9",
         "status": "collected",
@@ -6249,7 +6241,7 @@
       "code": "023875",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:56.504715+08:00",
+      "checked_at": "2026-12-12T22:56:15.654066+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "5717e0883b219b672425d6c3230b3a9046f509a28b4353d1f7bb3a6898053439",
@@ -6260,7 +6252,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_023875",
-        "checked_at": "2026-12-12T00:28:56.504715+08:00",
+        "checked_at": "2026-12-12T22:56:15.654066+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "5717e0883b219b672425d6c3230b3a9046f509a28b4353d1f7bb3a6898053439",
         "status": "collected",
@@ -6311,7 +6303,7 @@
       "code": "027170",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:56.796332+08:00",
+      "checked_at": "2026-12-12T22:56:15.815614+08:00",
       "publication_date": "2026-12-10",
       "date_candidates": [],
       "content_sha256": "6de9aeb2643e7e0ef2a1dcbbf38162afa4c9d4f1469b54564c516b1362e4471f",
@@ -6322,7 +6314,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_027170",
-        "checked_at": "2026-12-12T00:28:56.796332+08:00",
+        "checked_at": "2026-12-12T22:56:15.815614+08:00",
         "publication_date": "2026-12-10",
         "content_sha256": "6de9aeb2643e7e0ef2a1dcbbf38162afa4c9d4f1469b54564c516b1362e4471f",
         "status": "collected",
@@ -6373,7 +6365,7 @@
       "code": "519697",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:57.082190+08:00",
+      "checked_at": "2026-12-12T22:56:16.714793+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "f9a7552231470fcbf44f5d117f6b89a82438e061b4bf9327ecd5bc99c0acaec0",
@@ -6384,7 +6376,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_519697",
-        "checked_at": "2026-12-12T00:28:57.082190+08:00",
+        "checked_at": "2026-12-12T22:56:16.714793+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "f9a7552231470fcbf44f5d117f6b89a82438e061b4bf9327ecd5bc99c0acaec0",
         "status": "collected",
@@ -6435,7 +6427,7 @@
       "code": "110020",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:57.352738+08:00",
+      "checked_at": "2026-12-12T22:56:17.279843+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "a786f6cdc57d2ad81bf4c31886460d2edcde2fb8e38098392817f0dca973d38e",
@@ -6446,7 +6438,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_110020",
-        "checked_at": "2026-12-12T00:28:57.352738+08:00",
+        "checked_at": "2026-12-12T22:56:17.279843+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "a786f6cdc57d2ad81bf4c31886460d2edcde2fb8e38098392817f0dca973d38e",
         "status": "collected",
@@ -6497,7 +6489,7 @@
       "code": "510300",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:58.692315+08:00",
+      "checked_at": "2026-12-12T22:56:17.415628+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "13708a7dbaa4f447483e71f6667f0234bfc694c92eb6dcace72b3770139e9991",
@@ -6508,7 +6500,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_510300",
-        "checked_at": "2026-12-12T00:28:58.692315+08:00",
+        "checked_at": "2026-12-12T22:56:17.415628+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "13708a7dbaa4f447483e71f6667f0234bfc694c92eb6dcace72b3770139e9991",
         "status": "collected",
@@ -6559,7 +6551,7 @@
       "code": "510880",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:59.041475+08:00",
+      "checked_at": "2026-12-12T22:56:18.220126+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "82e22f7faf83107b883a4cc24e963aa1027b25fb58a3ff6789484aaa0ceb6f60",
@@ -6570,7 +6562,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_510880",
-        "checked_at": "2026-12-12T00:28:59.041475+08:00",
+        "checked_at": "2026-12-12T22:56:18.220126+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "82e22f7faf83107b883a4cc24e963aa1027b25fb58a3ff6789484aaa0ceb6f60",
         "status": "collected",
@@ -6621,7 +6613,7 @@
       "code": "512010",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:59.104229+08:00",
+      "checked_at": "2026-12-12T22:56:18.375909+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "4cf37e546bdab58afcdb9f6e2eef18bd24dbbb08df8a3d6ba866e896d44faf30",
@@ -6632,7 +6624,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_512010",
-        "checked_at": "2026-12-12T00:28:59.104229+08:00",
+        "checked_at": "2026-12-12T22:56:18.375909+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "4cf37e546bdab58afcdb9f6e2eef18bd24dbbb08df8a3d6ba866e896d44faf30",
         "status": "collected",
@@ -6683,7 +6675,7 @@
       "code": "512400",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:59.145413+08:00",
+      "checked_at": "2026-12-12T22:56:18.591951+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "e2cd5f9a11934d542528221a8f6a1ffecd55f3fff971ad76a978f121d2a3d62d",
@@ -6694,7 +6686,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_512400",
-        "checked_at": "2026-12-12T00:28:59.145413+08:00",
+        "checked_at": "2026-12-12T22:56:18.591951+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "e2cd5f9a11934d542528221a8f6a1ffecd55f3fff971ad76a978f121d2a3d62d",
         "status": "collected",
@@ -6745,7 +6737,7 @@
       "code": "512480",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:59.570365+08:00",
+      "checked_at": "2026-12-12T22:56:19.720074+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "b1c5f3f0477aecf55622d717947c9b2661004c3eb1ca0c1185d6c4607d6f7289",
@@ -6756,7 +6748,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_512480",
-        "checked_at": "2026-12-12T00:28:59.570365+08:00",
+        "checked_at": "2026-12-12T22:56:19.720074+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "b1c5f3f0477aecf55622d717947c9b2661004c3eb1ca0c1185d6c4607d6f7289",
         "status": "collected",
@@ -6807,10 +6799,10 @@
       "code": "513500",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2026-12-12T00:28:59.882530+08:00",
+      "checked_at": "2026-12-12T22:56:19.970969+08:00",
       "publication_date": "2026-12-10",
       "date_candidates": [],
-      "content_sha256": "e05de1d2247b44b4632c18e996e049115e8ded2f8e7a22c34e07cca1bdbb9f07",
+      "content_sha256": "4867fa0140f8968b0eff5026afca98932fd7242ebe8439336f4d85d4edb0aee3",
       "excerpt": "513500 unit NAV 2.2338 on 2026-12-10",
       "http_status": 200,
       "error": null,
@@ -6818,9 +6810,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_513500",
-        "checked_at": "2026-12-12T00:28:59.882530+08:00",
+        "checked_at": "2026-12-12T22:56:19.970969+08:00",
         "publication_date": "2026-12-10",
-        "content_sha256": "e05de1d2247b44b4632c18e996e049115e8ded2f8e7a22c34e07cca1bdbb9f07",
+        "content_sha256": "4867fa0140f8968b0eff5026afca98932fd7242ebe8439336f4d85d4edb0aee3",
         "status": "collected",
         "nav": {
           "code": "513500",
@@ -6869,7 +6861,7 @@
       "code": "515880",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:00.242670+08:00",
+      "checked_at": "2026-12-12T22:56:20.091169+08:00",
       "publication_date": "2026-12-11",
       "date_candidates": [],
       "content_sha256": "d858f570e64f07bc6f10fb6c3ef01a3d06f62ce8e50ec44fa9491250e1215648",
@@ -6880,7 +6872,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_515880",
-        "checked_at": "2026-12-12T00:29:00.242670+08:00",
+        "checked_at": "2026-12-12T22:56:20.091169+08:00",
         "publication_date": "2026-12-11",
         "content_sha256": "d858f570e64f07bc6f10fb6c3ef01a3d06f62ce8e50ec44fa9491250e1215648",
         "status": "collected",
@@ -6930,10 +6922,10 @@
       "family": "manager_022415",
       "code": "022415",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:00.505905+08:00",
+      "checked_at": "2026-12-12T22:56:20.232004+08:00",
       "publication_date": "2024-12-06",
       "date_candidates": [],
-      "content_sha256": "a68616ab2ab544ca2d8ff39ff4b77ae62d36bec9cc12a270cabb74d78d69be27",
+      "content_sha256": "4431a21b1ee9d61732f888812395a93edbd74da9b773664397be4320afe01f2b",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -6941,9 +6933,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_022415",
-        "checked_at": "2026-12-12T00:29:00.505905+08:00",
+        "checked_at": "2026-12-12T22:56:20.232004+08:00",
         "publication_date": "2024-12-06",
-        "content_sha256": "a68616ab2ab544ca2d8ff39ff4b77ae62d36bec9cc12a270cabb74d78d69be27",
+        "content_sha256": "4431a21b1ee9d61732f888812395a93edbd74da9b773664397be4320afe01f2b",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -7008,7 +7000,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_022415",
@@ -7019,7 +7011,7 @@
       "family": "manager_022415",
       "code": "022415",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:00.734554+08:00",
+      "checked_at": "2026-12-12T22:56:20.825785+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -7051,7 +7043,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_022415",
-        "checked_at": "2026-12-12T00:29:00.734554+08:00",
+        "checked_at": "2026-12-12T22:56:20.825785+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "9029a7ff3f399b29fdeb49d05cc57465fa1c69125218e4169e804d459cbb4dff",
         "status": "collected",
@@ -7192,10 +7184,10 @@
       "family": "manager_021902",
       "code": "021902",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:00.940028+08:00",
+      "checked_at": "2026-12-12T22:56:21.657565+08:00",
       "publication_date": "2024-07-25",
       "date_candidates": [],
-      "content_sha256": "36c38129c13c568d22d0ce01816623aa5344e604cd33b261b17b000f821043e9",
+      "content_sha256": "fa3c6e35fe9aa687c58302c855f83bf4fa7ebedd33d837f65dedf55434700030",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -7203,9 +7195,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_021902",
-        "checked_at": "2026-12-12T00:29:00.940028+08:00",
+        "checked_at": "2026-12-12T22:56:21.657565+08:00",
         "publication_date": "2024-07-25",
-        "content_sha256": "36c38129c13c568d22d0ce01816623aa5344e604cd33b261b17b000f821043e9",
+        "content_sha256": "fa3c6e35fe9aa687c58302c855f83bf4fa7ebedd33d837f65dedf55434700030",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -7270,7 +7262,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "first observation or unavailable"
+      "change_status": "changed"
     },
     {
       "id": "announcements_021902",
@@ -7281,7 +7273,7 @@
       "family": "manager_021902",
       "code": "021902",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:01.146875+08:00",
+      "checked_at": "2026-12-12T22:56:21.729259+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -7313,7 +7305,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_021902",
-        "checked_at": "2026-12-12T00:29:01.146875+08:00",
+        "checked_at": "2026-12-12T22:56:21.729259+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "f17b9cde151b967edbca091b591f4aa1b5819361e0ed3c9a9f5d9feec0850591",
         "status": "collected",
@@ -7454,10 +7446,10 @@
       "family": "manager_011066",
       "code": "011066",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:01.452744+08:00",
+      "checked_at": "2026-12-12T22:56:21.777444+08:00",
       "publication_date": "2020-12-25",
       "date_candidates": [],
-      "content_sha256": "597b8fc0a657a34af277ef54c0bde2927d199a0bb5f7d3b5403697b8d4b0025f",
+      "content_sha256": "af98cbcde30dfbb26e5b99be37d7d31a28af29768433fa6fad1bbc6064350058",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -7465,9 +7457,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_011066",
-        "checked_at": "2026-12-12T00:29:01.452744+08:00",
+        "checked_at": "2026-12-12T22:56:21.777444+08:00",
         "publication_date": "2020-12-25",
-        "content_sha256": "597b8fc0a657a34af277ef54c0bde2927d199a0bb5f7d3b5403697b8d4b0025f",
+        "content_sha256": "af98cbcde30dfbb26e5b99be37d7d31a28af29768433fa6fad1bbc6064350058",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -7532,7 +7524,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "first observation or unavailable"
+      "change_status": "changed"
     },
     {
       "id": "announcements_011066",
@@ -7543,7 +7535,7 @@
       "family": "manager_011066",
       "code": "011066",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:01.599514+08:00",
+      "checked_at": "2026-12-12T22:56:21.778618+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -7585,7 +7577,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_011066",
-        "checked_at": "2026-12-12T00:29:01.599514+08:00",
+        "checked_at": "2026-12-12T22:56:21.778618+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "1c6256b694eba38a60dfa3122f765ea427b9576a58fb439097dc2da829fead90",
         "status": "collected",
@@ -7776,10 +7768,10 @@
       "family": "manager_021180",
       "code": "021180",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:01.892242+08:00",
+      "checked_at": "2026-12-12T22:56:21.810885+08:00",
       "publication_date": "2024-08-28",
       "date_candidates": [],
-      "content_sha256": "530a49767dfd434ca9a1deb1d5decfcf5c9fa6995ae37261b7e3a0a05150fda7",
+      "content_sha256": "a07d926b70fa0fa44d7aa6c2ce59e5447ba5f939e20fb03bcdbc46f53bea0945",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -7787,9 +7779,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_021180",
-        "checked_at": "2026-12-12T00:29:01.892242+08:00",
+        "checked_at": "2026-12-12T22:56:21.810885+08:00",
         "publication_date": "2024-08-28",
-        "content_sha256": "530a49767dfd434ca9a1deb1d5decfcf5c9fa6995ae37261b7e3a0a05150fda7",
+        "content_sha256": "a07d926b70fa0fa44d7aa6c2ce59e5447ba5f939e20fb03bcdbc46f53bea0945",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -7865,7 +7857,7 @@
       "family": "manager_021180",
       "code": "021180",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:01.914981+08:00",
+      "checked_at": "2026-12-12T22:56:22.842407+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -7882,7 +7874,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_021180",
-        "checked_at": "2026-12-12T00:29:01.914981+08:00",
+        "checked_at": "2026-12-12T22:56:22.842407+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "2a8b26f4f45dbf758699cbdf2b3471a7a55711842b21bae4266ec96e2c51d4a1",
         "status": "collected",
@@ -7947,14 +7939,14 @@
       "group": "manager",
       "family": "manager_010390",
       "code": "010390",
-      "status": "collected",
-      "checked_at": "2026-12-12T00:29:02.536972+08:00",
-      "publication_date": "2026-05-29",
+      "status": "failed",
+      "checked_at": "2026-12-12T22:56:22.976060+08:00",
+      "publication_date": null,
       "date_candidates": [],
-      "content_sha256": "3b6a15b4fd50c0ab3ed93c281511fb7b54f9fba74787934b1d7ff5f5e69e31ee",
+      "content_sha256": null,
       "excerpt": "",
-      "http_status": 200,
-      "error": null,
+      "http_status": null,
+      "error": "URLError",
       "fact_reverified": false,
       "requires_independent_review": true,
       "last_success": {
@@ -8028,73 +8020,9 @@
         "date_candidates": [],
         "excerpt": ""
       },
-      "stale": false,
-      "bytes": 43335,
-      "final_url": "https://fundf10.eastmoney.com/jjjl_010390.html",
-      "manager": {
-        "appointments": [
-          {
-            "start_date": "2026-05-29",
-            "end_date": null,
-            "managers": [
-              "黄蕴藉"
-            ],
-            "end_marker": "至今"
-          },
-          {
-            "start_date": "2025-09-17",
-            "end_date": "2026-05-28",
-            "managers": [
-              "彭珂",
-              "黄蕴藉"
-            ],
-            "end_marker": "2026-05-28"
-          },
-          {
-            "start_date": "2024-09-28",
-            "end_date": "2025-09-16",
-            "managers": [
-              "彭珂"
-            ],
-            "end_marker": "2025-09-16"
-          },
-          {
-            "start_date": "2023-10-14",
-            "end_date": "2024-09-27",
-            "managers": [
-              "彭珂",
-              "杨嘉文"
-            ],
-            "end_marker": "2024-09-27"
-          },
-          {
-            "start_date": "2020-11-02",
-            "end_date": "2023-10-13",
-            "managers": [
-              "杨嘉文"
-            ],
-            "end_marker": "2023-10-13"
-          }
-        ],
-        "current_appointments": [
-          {
-            "start_date": "2026-05-29",
-            "end_date": null,
-            "managers": [
-              "黄蕴藉"
-            ],
-            "end_marker": "至今"
-          }
-        ],
-        "current_managers": [
-          "黄蕴藉"
-        ],
-        "appointment_signature": "d802fe4b098f2f1af18cf8dc763dd2326d1336bb0573feeed58c22a92d2df529",
-        "excluded_future_count": 0,
-        "fact_reverified": false
-      },
+      "stale": true,
       "attempted": true,
-      "change_status": "changed"
+      "change_status": "first observation or unavailable"
     },
     {
       "id": "announcements_010390",
@@ -8105,7 +8033,7 @@
       "family": "manager_010390",
       "code": "010390",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:02.721048+08:00",
+      "checked_at": "2026-12-12T22:56:23.096105+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -8122,7 +8050,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_010390",
-        "checked_at": "2026-12-12T00:29:02.721048+08:00",
+        "checked_at": "2026-12-12T22:56:23.096105+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "771c3df6e827649c242e0b0e5174eb3c63d52178954f6a6991447740e024a108",
         "status": "collected",
@@ -8188,10 +8116,10 @@
       "family": "manager_022714",
       "code": "022714",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:02.857936+08:00",
+      "checked_at": "2026-12-12T22:56:23.282475+08:00",
       "publication_date": "2024-11-27",
       "date_candidates": [],
-      "content_sha256": "fefcc3c3163fdc83d01a9e5a3397d2852b87f505ea5a240cc931f1d2943613c1",
+      "content_sha256": "f54d0214a496d81f6cc3fccb05ee27b6d687b0a8844d5ad4cad854a92bd118f7",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -8199,9 +8127,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_022714",
-        "checked_at": "2026-12-12T00:29:02.857936+08:00",
+        "checked_at": "2026-12-12T22:56:23.282475+08:00",
         "publication_date": "2024-11-27",
-        "content_sha256": "fefcc3c3163fdc83d01a9e5a3397d2852b87f505ea5a240cc931f1d2943613c1",
+        "content_sha256": "f54d0214a496d81f6cc3fccb05ee27b6d687b0a8844d5ad4cad854a92bd118f7",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -8266,7 +8194,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_022714",
@@ -8277,7 +8205,7 @@
       "family": "manager_022714",
       "code": "022714",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:03.789228+08:00",
+      "checked_at": "2026-12-12T22:56:23.779470+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -8309,7 +8237,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_022714",
-        "checked_at": "2026-12-12T00:29:03.789228+08:00",
+        "checked_at": "2026-12-12T22:56:23.779470+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "2cbd6bcacafb65173beda89d58084e9f11a19daa583f5d94da852b0e530e2cc0",
         "status": "collected",
@@ -8450,10 +8378,10 @@
       "family": "manager_519697",
       "code": "519697",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:03.861631+08:00",
+      "checked_at": "2026-12-12T22:56:24.041664+08:00",
       "publication_date": "2015-07-11",
       "date_candidates": [],
-      "content_sha256": "ec362ddea93c16e4ebc4f6959eddb873f2a52f958dc49fe283c27cfef3cb0865",
+      "content_sha256": "5d4706e4c74867b241323bad9cd8b7d9ae227becb7603cbfba058c77f049f628",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -8461,9 +8389,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_519697",
-        "checked_at": "2026-12-12T00:29:03.861631+08:00",
+        "checked_at": "2026-12-12T22:56:24.041664+08:00",
         "publication_date": "2015-07-11",
-        "content_sha256": "ec362ddea93c16e4ebc4f6959eddb873f2a52f958dc49fe283c27cfef3cb0865",
+        "content_sha256": "5d4706e4c74867b241323bad9cd8b7d9ae227becb7603cbfba058c77f049f628",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -8514,7 +8442,7 @@
         "excerpt": ""
       },
       "stale": false,
-      "bytes": 44929,
+      "bytes": 44928,
       "final_url": "https://fundf10.eastmoney.com/jjjl_519697.html",
       "manager": {
         "appointments": [
@@ -8562,7 +8490,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "first observation or unavailable"
+      "change_status": "changed"
     },
     {
       "id": "announcements_519697",
@@ -8573,7 +8501,7 @@
       "family": "manager_519697",
       "code": "519697",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:04.030271+08:00",
+      "checked_at": "2026-12-12T22:56:24.472029+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -8630,7 +8558,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_519697",
-        "checked_at": "2026-12-12T00:29:04.030271+08:00",
+        "checked_at": "2026-12-12T22:56:24.472029+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "e48c3af5bd1d6f1f4cf98a353e1c626070b57129050a9c5e03673f69920ca72c",
         "status": "collected",
@@ -8896,10 +8824,10 @@
       "family": "manager_027170",
       "code": "027170",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:04.128987+08:00",
+      "checked_at": "2026-12-12T22:56:24.741424+08:00",
       "publication_date": "2026-10-29",
       "date_candidates": [],
-      "content_sha256": "855f14ff30dbb7ee57e0c8a45891bcba9dd2591bafdceeac8f72198979921d2d",
+      "content_sha256": "f469d3320ddb40154844e5db95fa5948c68d0c3fbaca26a8077f68b54bb108b6",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -8907,9 +8835,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_027170",
-        "checked_at": "2026-12-12T00:29:04.128987+08:00",
+        "checked_at": "2026-12-12T22:56:24.741424+08:00",
         "publication_date": "2026-10-29",
-        "content_sha256": "855f14ff30dbb7ee57e0c8a45891bcba9dd2591bafdceeac8f72198979921d2d",
+        "content_sha256": "f469d3320ddb40154844e5db95fa5948c68d0c3fbaca26a8077f68b54bb108b6",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -8952,7 +8880,7 @@
         "excerpt": ""
       },
       "stale": false,
-      "bytes": 60466,
+      "bytes": 60469,
       "final_url": "https://fundf10.eastmoney.com/jjjl_027170.html",
       "manager": {
         "appointments": [
@@ -8992,7 +8920,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_027170",
@@ -9003,7 +8931,7 @@
       "family": "manager_027170",
       "code": "027170",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:04.635112+08:00",
+      "checked_at": "2026-12-12T22:56:24.792005+08:00",
       "publication_date": "2026-10-29",
       "date_candidates": [
         {
@@ -9040,7 +8968,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_027170",
-        "checked_at": "2026-12-12T00:29:04.635112+08:00",
+        "checked_at": "2026-12-12T22:56:24.792005+08:00",
         "publication_date": "2026-10-29",
         "content_sha256": "06ab39900bda2efc1c602bf9b2926e80e09bf241c2cbff132276db16f466f85b",
         "status": "collected",
@@ -9206,10 +9134,10 @@
       "family": "manager_008270",
       "code": "008270",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:04.939171+08:00",
+      "checked_at": "2026-12-12T22:56:25.577912+08:00",
       "publication_date": "2019-12-30",
       "date_candidates": [],
-      "content_sha256": "d550208c46e9945f0f5cae1a4f2a84acacb5d85a04ae0b16703bb2247209a4b3",
+      "content_sha256": "15d1f1e32267aad8504f4fee7b950fdd8a24b0602dddacb03efab6fd3a1f87e9",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -9217,9 +9145,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_008270",
-        "checked_at": "2026-12-12T00:29:04.939171+08:00",
+        "checked_at": "2026-12-12T22:56:25.577912+08:00",
         "publication_date": "2019-12-30",
-        "content_sha256": "d550208c46e9945f0f5cae1a4f2a84acacb5d85a04ae0b16703bb2247209a4b3",
+        "content_sha256": "15d1f1e32267aad8504f4fee7b950fdd8a24b0602dddacb03efab6fd3a1f87e9",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -9253,7 +9181,7 @@
         "excerpt": ""
       },
       "stale": false,
-      "bytes": 51980,
+      "bytes": 51981,
       "final_url": "https://fundf10.eastmoney.com/jjjl_008270.html",
       "manager": {
         "appointments": [
@@ -9295,7 +9223,7 @@
       "family": "manager_008270",
       "code": "008270",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:04.994661+08:00",
+      "checked_at": "2026-12-12T22:56:25.866996+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -9337,7 +9265,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_008270",
-        "checked_at": "2026-12-12T00:29:04.994661+08:00",
+        "checked_at": "2026-12-12T22:56:25.866996+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "746623531d88f1d3755fcfcbbd02ed6a5d509881b626dec9d6a5a28ec5a15322",
         "status": "collected",
@@ -9528,10 +9456,10 @@
       "family": "manager_019032",
       "code": "019032",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:05.901101+08:00",
+      "checked_at": "2026-12-12T22:56:26.156494+08:00",
       "publication_date": "2023-11-15",
       "date_candidates": [],
-      "content_sha256": "38e075e307679259bce66fd169012b1cf88f5af601e3cd30d08095762cf3ff90",
+      "content_sha256": "d9a2ee9e27515bfce71b1f79a8b6534b852dfe3c9ae593211bff73fe3b30a2ec",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -9539,9 +9467,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_019032",
-        "checked_at": "2026-12-12T00:29:05.901101+08:00",
+        "checked_at": "2026-12-12T22:56:26.156494+08:00",
         "publication_date": "2023-11-15",
-        "content_sha256": "38e075e307679259bce66fd169012b1cf88f5af601e3cd30d08095762cf3ff90",
+        "content_sha256": "d9a2ee9e27515bfce71b1f79a8b6534b852dfe3c9ae593211bff73fe3b30a2ec",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -9575,7 +9503,7 @@
         "excerpt": ""
       },
       "stale": false,
-      "bytes": 48205,
+      "bytes": 48224,
       "final_url": "https://fundf10.eastmoney.com/jjjl_019032.html",
       "manager": {
         "appointments": [
@@ -9617,7 +9545,7 @@
       "family": "manager_019032",
       "code": "019032",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:05.913762+08:00",
+      "checked_at": "2026-12-12T22:56:26.498372+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -9634,7 +9562,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_019032",
-        "checked_at": "2026-12-12T00:29:05.913762+08:00",
+        "checked_at": "2026-12-12T22:56:26.498372+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "9dfbbffda4d7a1a9ecc1e7d9a7ac1438321b9c028743ea5dcf0804b84292dd1c",
         "status": "collected",
@@ -9700,10 +9628,10 @@
       "family": "manager_017787",
       "code": "017787",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:06.122668+08:00",
+      "checked_at": "2026-12-12T22:56:26.617021+08:00",
       "publication_date": "2023-01-17",
       "date_candidates": [],
-      "content_sha256": "9dd34451816068796e4e26c4118a81867d0958f639ca835437992fb7481e6630",
+      "content_sha256": "67d24c374068e031742bf3ebf8c974247e7db25b27728f19216fbd9120e381f6",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -9711,9 +9639,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_017787",
-        "checked_at": "2026-12-12T00:29:06.122668+08:00",
+        "checked_at": "2026-12-12T22:56:26.617021+08:00",
         "publication_date": "2023-01-17",
-        "content_sha256": "9dd34451816068796e4e26c4118a81867d0958f639ca835437992fb7481e6630",
+        "content_sha256": "67d24c374068e031742bf3ebf8c974247e7db25b27728f19216fbd9120e381f6",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -9747,7 +9675,7 @@
         "excerpt": ""
       },
       "stale": false,
-      "bytes": 46291,
+      "bytes": 46293,
       "final_url": "https://fundf10.eastmoney.com/jjjl_017787.html",
       "manager": {
         "appointments": [
@@ -9778,7 +9706,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_017787",
@@ -9789,7 +9717,7 @@
       "family": "manager_017787",
       "code": "017787",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:06.253664+08:00",
+      "checked_at": "2026-12-12T22:56:26.737586+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -9821,7 +9749,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_017787",
-        "checked_at": "2026-12-12T00:29:06.253664+08:00",
+        "checked_at": "2026-12-12T22:56:26.737586+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "bfb0263af8639e3f59f546ae848edf84dc43ff31e822f40f457c3e8ec7880b45",
         "status": "collected",
@@ -9962,10 +9890,10 @@
       "family": "manager_020254",
       "code": "020254",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:06.490427+08:00",
+      "checked_at": "2026-12-12T22:56:26.985236+08:00",
       "publication_date": "2023-12-13",
       "date_candidates": [],
-      "content_sha256": "1a1ad62581fa4a918762ca6d63ada8e71d91a068037bc4fce83adb00f754f4cd",
+      "content_sha256": "1defad9e3e69424f7a742f22e5ddf89f9dde6a93a1a88afc6aca939a1dfed34e",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -9973,9 +9901,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_020254",
-        "checked_at": "2026-12-12T00:29:06.490427+08:00",
+        "checked_at": "2026-12-12T22:56:26.985236+08:00",
         "publication_date": "2023-12-13",
-        "content_sha256": "1a1ad62581fa4a918762ca6d63ada8e71d91a068037bc4fce83adb00f754f4cd",
+        "content_sha256": "1defad9e3e69424f7a742f22e5ddf89f9dde6a93a1a88afc6aca939a1dfed34e",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -10009,7 +9937,7 @@
         "excerpt": ""
       },
       "stale": false,
-      "bytes": 48126,
+      "bytes": 48120,
       "final_url": "https://fundf10.eastmoney.com/jjjl_020254.html",
       "manager": {
         "appointments": [
@@ -10040,7 +9968,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_020254",
@@ -10051,7 +9979,7 @@
       "family": "manager_020254",
       "code": "020254",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:06.719443+08:00",
+      "checked_at": "2026-12-12T22:56:27.347524+08:00",
       "publication_date": "2026-10-26",
       "date_candidates": [
         {
@@ -10078,7 +10006,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_020254",
-        "checked_at": "2026-12-12T00:29:06.719443+08:00",
+        "checked_at": "2026-12-12T22:56:27.347524+08:00",
         "publication_date": "2026-10-26",
         "content_sha256": "589e7c816eaaa86bb8890927e2073eff0a6da8735238a8ed10844097427d4fde",
         "status": "collected",
@@ -10194,10 +10122,10 @@
       "family": "manager_012817",
       "code": "012817",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:06.878211+08:00",
+      "checked_at": "2026-12-12T22:56:27.681057+08:00",
       "publication_date": "2022-01-21",
       "date_candidates": [],
-      "content_sha256": "e1abfd424dc2b175a6ba6e97a6933d74862b28a5bb9dbd9ee26b740660b913c2",
+      "content_sha256": "f5e98b9def619c1bdf25e88cdeeb4e417434331c78db3e87a88e2b838c4bec45",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -10205,9 +10133,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_012817",
-        "checked_at": "2026-12-12T00:29:06.878211+08:00",
+        "checked_at": "2026-12-12T22:56:27.681057+08:00",
         "publication_date": "2022-01-21",
-        "content_sha256": "e1abfd424dc2b175a6ba6e97a6933d74862b28a5bb9dbd9ee26b740660b913c2",
+        "content_sha256": "f5e98b9def619c1bdf25e88cdeeb4e417434331c78db3e87a88e2b838c4bec45",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -10272,7 +10200,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "first observation or unavailable"
+      "change_status": "changed"
     },
     {
       "id": "announcements_012817",
@@ -10283,7 +10211,7 @@
       "family": "manager_012817",
       "code": "012817",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:06.940824+08:00",
+      "checked_at": "2026-12-12T22:56:28.164894+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -10315,7 +10243,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_012817",
-        "checked_at": "2026-12-12T00:29:06.940824+08:00",
+        "checked_at": "2026-12-12T22:56:28.164894+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "406b99e96478708ac466a2d1fc6ec3b82ff28fc633b2519b93a7c298341f1461",
         "status": "collected",
@@ -10456,10 +10384,10 @@
       "family": "manager_011370",
       "code": "011370",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:07.305278+08:00",
+      "checked_at": "2026-12-12T22:56:28.574787+08:00",
       "publication_date": "2025-03-04",
       "date_candidates": [],
-      "content_sha256": "55797e255d00e09d91748c3c6af5848b8f652ddba5131bc4d14e440ac1961ef5",
+      "content_sha256": "1be8bfc206d9f616eb048e67158c8fe55d67a9ac3b63a3234dc0d131cf4fd506",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -10467,9 +10395,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_011370",
-        "checked_at": "2026-12-12T00:29:07.305278+08:00",
+        "checked_at": "2026-12-12T22:56:28.574787+08:00",
         "publication_date": "2025-03-04",
-        "content_sha256": "55797e255d00e09d91748c3c6af5848b8f652ddba5131bc4d14e440ac1961ef5",
+        "content_sha256": "1be8bfc206d9f616eb048e67158c8fe55d67a9ac3b63a3234dc0d131cf4fd506",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -10584,7 +10512,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_011370",
@@ -10595,7 +10523,7 @@
       "family": "manager_011370",
       "code": "011370",
       "status": "collected",
-      "checked_at": "2026-12-12T00:29:07.789818+08:00",
+      "checked_at": "2026-12-12T22:56:28.805713+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -10637,7 +10565,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_011370",
-        "checked_at": "2026-12-12T00:29:07.789818+08:00",
+        "checked_at": "2026-12-12T22:56:28.805713+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "b8b8049a463b58c9c4df127bfdf5c961d45f580ab981fcf00e01927f0a5eee6f",
         "status": "collected",
@@ -11831,7 +11759,7 @@
       "independent_review_complete": false,
       "is_new_manager": false,
       "new_manager_or_appointment": false,
-      "appointment_changed_since_previous_collection": null,
+      "appointment_changed_since_previous_collection": false,
       "appointment_signature": "141141e6135f7ab287a811dd89e49d2f24be8c12e37fa527a9cd3724d1ff21dd",
       "current_managers": [
         "冯汉杰"
@@ -11914,7 +11842,7 @@
       "independent_review_complete": false,
       "is_new_manager": false,
       "new_manager_or_appointment": false,
-      "appointment_changed_since_previous_collection": null,
+      "appointment_changed_since_previous_collection": false,
       "appointment_signature": "d92788258bb20eafc43986d687b0115c40adf80475f6a2791ddac9c60d31d9e2",
       "current_managers": [
         "刘旭"
@@ -12067,28 +11995,17 @@
       "status": "needs independent review",
       "last_independent_review": "2026-11-22",
       "independent_review_complete": false,
-      "is_new_manager": true,
-      "new_manager_or_appointment": false,
-      "appointment_changed_since_previous_collection": false,
-      "appointment_signature": "d802fe4b098f2f1af18cf8dc763dd2326d1336bb0573feeed58c22a92d2df529",
-      "current_managers": [
-        "黄蕴藉"
-      ],
-      "current_appointments": [
-        {
-          "start_date": "2026-05-29",
-          "end_date": null,
-          "managers": [
-            "黄蕴藉"
-          ],
-          "end_marker": "至今"
-        }
-      ],
+      "is_new_manager": null,
+      "new_manager_or_appointment": null,
+      "appointment_changed_since_previous_collection": null,
+      "appointment_signature": null,
+      "current_managers": null,
+      "current_appointments": [],
       "source_checks": [
         "manager_010390",
         "announcements_010390"
       ],
-      "evidence_status": "collected",
+      "evidence_status": "partial",
       "disclosure_ids": [
         "AN202610271830958903"
       ],
@@ -12202,7 +12119,7 @@
       "independent_review_complete": false,
       "is_new_manager": false,
       "new_manager_or_appointment": false,
-      "appointment_changed_since_previous_collection": null,
+      "appointment_changed_since_previous_collection": false,
       "appointment_signature": "db2ac5f9c17fcb2b21326313fb27444af85c32f97789bf280882f5ec337ba6ff",
       "current_managers": [
         "何帅"
@@ -12744,7 +12661,7 @@
       "independent_review_complete": false,
       "is_new_manager": false,
       "new_manager_or_appointment": false,
-      "appointment_changed_since_previous_collection": null,
+      "appointment_changed_since_previous_collection": false,
       "appointment_signature": "a8b6fae25b7d6ff8596b79f185a0eaf54e7067cb1de9483ec5e6a47364fcfad0",
       "current_managers": [
         "郑有为"
@@ -12975,7 +12892,6 @@
       "family": "manager_010390",
       "status": "historical; related family collected",
       "related_fresh_check_ids": [
-        "manager_010390",
         "announcements_010390"
       ],
       "historical": true,
@@ -13399,7 +13315,6 @@
       "family": "manager_010390",
       "status": "historical; related family collected",
       "related_fresh_check_ids": [
-        "manager_010390",
         "announcements_010390"
       ],
       "historical": true,
@@ -13972,13 +13887,13 @@
   ],
   "coverage": {
     "attempted": 82,
-    "success": 80,
-    "failed": 2,
+    "success": 78,
+    "failed": 4,
     "groups": {
       "macro_market": {
         "attempted": 15,
-        "success": 13,
-        "failed": 2,
+        "success": 12,
+        "failed": 3,
         "planned": 15,
         "not_attempted": 0
       },
@@ -13991,8 +13906,8 @@
       },
       "manager": {
         "attempted": 14,
-        "success": 14,
-        "failed": 0,
+        "success": 13,
+        "failed": 1,
         "planned": 14,
         "not_attempted": 0
       },
@@ -14016,14 +13931,8 @@
   },
   "changes": [
     {
-      "kind": "intel_schema_reference",
-      "status": "needs independent review",
-      "change": "changed",
-      "requires_independent_review": true
-    },
-    {
       "kind": "source",
-      "id": "fed_press",
+      "id": "sse_latest",
       "status": "needs independent review",
       "requires_independent_review": true
     },
@@ -14053,19 +13962,7 @@
     },
     {
       "kind": "source",
-      "id": "nav_001076",
-      "status": "needs independent review",
-      "requires_independent_review": true
-    },
-    {
-      "kind": "source",
-      "id": "nav_011437",
-      "status": "needs independent review",
-      "requires_independent_review": true
-    },
-    {
-      "kind": "source",
-      "id": "nav_021277",
+      "id": "nav_012940",
       "status": "needs independent review",
       "requires_independent_review": true
     },
@@ -14077,13 +13974,43 @@
     },
     {
       "kind": "source",
+      "id": "manager_022415",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_021902",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_011066",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
       "id": "manager_021180",
       "status": "needs independent review",
       "requires_independent_review": true
     },
     {
       "kind": "source",
-      "id": "manager_010390",
+      "id": "manager_022714",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_519697",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_027170",
       "status": "needs independent review",
       "requires_independent_review": true
     },
@@ -14098,10 +14025,40 @@
       "id": "manager_019032",
       "status": "needs independent review",
       "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_017787",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_020254",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_012817",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_011370",
+      "status": "needs independent review",
+      "requires_independent_review": true
     }
   ],
   "failures": [
     {
+      "id": "real_yield",
+      "status": "failed",
+      "error": "TimeoutError",
+      "http_status": null
+    },
+    {
       "id": "treasury_real",
       "status": "failed",
       "error": "HTTPError",
@@ -14112,10 +14069,22 @@
       "status": "failed",
       "error": "Short, empty, or access-challenge index",
       "http_status": 200
+    },
+    {
+      "id": "manager_010390",
+      "status": "failed",
+      "error": "URLError",
+      "http_status": null
     }
   ],
   "errors": [
     {
+      "id": "real_yield",
+      "status": "failed",
+      "error": "TimeoutError",
+      "http_status": null
+    },
+    {
       "id": "treasury_real",
       "status": "failed",
       "error": "HTTPError",
@@ -14126,6 +14095,12 @@
       "status": "failed",
       "error": "Short, empty, or access-challenge index",
       "http_status": 200
+    },
+    {
+      "id": "manager_010390",
+      "status": "failed",
+      "error": "URLError",
+      "http_status": null
     }
   ],
   "limitations": [

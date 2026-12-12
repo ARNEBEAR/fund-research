@@ -7,10 +7,10 @@
   "family": "manager_011370",
   "code": "011370",
   "status": "collected",
-  "checked_at": "2026-12-12T00:29:07.305278+08:00",
+  "checked_at": "2026-12-12T22:56:28.574787+08:00",
   "publication_date": "2025-03-04",
   "date_candidates": [],
-  "content_sha256": "55797e255d00e09d91748c3c6af5848b8f652ddba5131bc4d14e440ac1961ef5",
+  "content_sha256": "1be8bfc206d9f616eb048e67158c8fe55d67a9ac3b63a3234dc0d131cf4fd506",
   "excerpt": "",
   "http_status": 200,
   "error": null,
@@ -18,9 +18,9 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_011370",
-    "checked_at": "2026-12-12T00:29:07.305278+08:00",
+    "checked_at": "2026-12-12T22:56:28.574787+08:00",
     "publication_date": "2025-03-04",
-    "content_sha256": "55797e255d00e09d91748c3c6af5848b8f652ddba5131bc4d14e440ac1961ef5",
+    "content_sha256": "1be8bfc206d9f616eb048e67158c8fe55d67a9ac3b63a3234dc0d131cf4fd506",
     "status": "collected",
     "manager": {
       "appointments": [
@@ -135,5 +135,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "unchanged bytes; not reverified"
+  "change_status": "changed"
 }
