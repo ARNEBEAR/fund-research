@@ -1,0 +1,89 @@
+{
+  "id": "manager_017787",
+  "name": "黄海 appointment",
+  "url": "https://fundf10.eastmoney.com/jjjl_017787.html",
+  "kind": "manager",
+  "group": "manager",
+  "family": "manager_017787",
+  "code": "017787",
+  "status": "collected",
+  "checked_at": "2026-12-13T21:40:35.801512+08:00",
+  "publication_date": "2023-01-17",
+  "date_candidates": [],
+  "content_sha256": "5d80d38b3ef38081f6900f4fad2404a424040fd535a7325566d2c7f3e4981f4e",
+  "excerpt": "",
+  "http_status": 200,
+  "error": null,
+  "fact_reverified": false,
+  "requires_independent_review": true,
+  "last_success": {
+    "id": "manager_017787",
+    "checked_at": "2026-12-13T21:40:35.801512+08:00",
+    "publication_date": "2023-01-17",
+    "content_sha256": "5d80d38b3ef38081f6900f4fad2404a424040fd535a7325566d2c7f3e4981f4e",
+    "status": "collected",
+    "manager": {
+      "appointments": [
+        {
+          "start_date": "2023-01-17",
+          "end_date": null,
+          "managers": [
+            "黄海"
+          ],
+          "end_marker": "至今"
+        }
+      ],
+      "current_appointments": [
+        {
+          "start_date": "2023-01-17",
+          "end_date": null,
+          "managers": [
+            "黄海"
+          ],
+          "end_marker": "至今"
+        }
+      ],
+      "current_managers": [
+        "黄海"
+      ],
+      "appointment_signature": "b192264453178e69582079ed5268f6d3540feb968334fc6be3b1988b8f0ce941",
+      "excluded_future_count": 0,
+      "fact_reverified": false
+    },
+    "date_candidates": [],
+    "excerpt": ""
+  },
+  "stale": false,
+  "bytes": 46293,
+  "final_url": "https://fundf10.eastmoney.com/jjjl_017787.html",
+  "manager": {
+    "appointments": [
+      {
+        "start_date": "2023-01-17",
+        "end_date": null,
+        "managers": [
+          "黄海"
+        ],
+        "end_marker": "至今"
+      }
+    ],
+    "current_appointments": [
+      {
+        "start_date": "2023-01-17",
+        "end_date": null,
+        "managers": [
+          "黄海"
+        ],
+        "end_marker": "至今"
+      }
+    ],
+    "current_managers": [
+      "黄海"
+    ],
+    "appointment_signature": "b192264453178e69582079ed5268f6d3540feb968334fc6be3b1988b8f0ce941",
+    "excluded_future_count": 0,
+    "fact_reverified": false
+  },
+  "attempted": true,
+  "change_status": "changed"
+}
