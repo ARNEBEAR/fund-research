@@ -1,0 +1,89 @@
+{
+  "id": "manager_019032",
+  "name": "祁禾 appointment",
+  "url": "https://fundf10.eastmoney.com/jjjl_019032.html",
+  "kind": "manager",
+  "group": "manager",
+  "family": "manager_019032",
+  "code": "019032",
+  "status": "collected",
+  "checked_at": "2026-12-14T22:34:50.490791+08:00",
+  "publication_date": "2023-11-15",
+  "date_candidates": [],
+  "content_sha256": "71171dae4e760c8a1c3f42fddd822c57dc7fe822d4d96c41c6ac0cbe8078c2b1",
+  "excerpt": "",
+  "http_status": 200,
+  "error": null,
+  "fact_reverified": false,
+  "requires_independent_review": true,
+  "last_success": {
+    "id": "manager_019032",
+    "checked_at": "2026-12-14T22:34:50.490791+08:00",
+    "publication_date": "2023-11-15",
+    "content_sha256": "71171dae4e760c8a1c3f42fddd822c57dc7fe822d4d96c41c6ac0cbe8078c2b1",
+    "status": "collected",
+    "manager": {
+      "appointments": [
+        {
+          "start_date": "2023-11-15",
+          "end_date": null,
+          "managers": [
+            "祁禾"
+          ],
+          "end_marker": "至今"
+        }
+      ],
+      "current_appointments": [
+        {
+          "start_date": "2023-11-15",
+          "end_date": null,
+          "managers": [
+            "祁禾"
+          ],
+          "end_marker": "至今"
+        }
+      ],
+      "current_managers": [
+        "祁禾"
+      ],
+      "appointment_signature": "fbdf94603a5b28549665e7413c4a63c5bf944bd1dfd6c5e62651c4aca945f6d5",
+      "excluded_future_count": 0,
+      "fact_reverified": false
+    },
+    "date_candidates": [],
+    "excerpt": ""
+  },
+  "stale": false,
+  "bytes": 48257,
+  "final_url": "https://fundf10.eastmoney.com/jjjl_019032.html",
+  "manager": {
+    "appointments": [
+      {
+        "start_date": "2023-11-15",
+        "end_date": null,
+        "managers": [
+          "祁禾"
+        ],
+        "end_marker": "至今"
+      }
+    ],
+    "current_appointments": [
+      {
+        "start_date": "2023-11-15",
+        "end_date": null,
+        "managers": [
+          "祁禾"
+        ],
+        "end_marker": "至今"
+      }
+    ],
+    "current_managers": [
+      "祁禾"
+    ],
+    "appointment_signature": "fbdf94603a5b28549665e7413c4a63c5bf944bd1dfd6c5e62651c4aca945f6d5",
+    "excluded_future_count": 0,
+    "fact_reverified": false
+  },
+  "attempted": true,
+  "change_status": "changed"
+}
