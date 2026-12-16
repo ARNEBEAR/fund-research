@@ -8,10 +8,10 @@
   "code": "019484",
   "product_kind": "fund",
   "status": "collected",
-  "checked_at": "2026-12-16T04:21:58.962110+08:00",
+  "checked_at": "2026-12-16T19:49:59.615316+08:00",
   "publication_date": "2026-12-15",
   "date_candidates": [],
-  "content_sha256": "c726554db0075c0923c6a3e4a4d1429428a2f5ceab90db8347e781ff467af8ad",
+  "content_sha256": "4ebe8ef96cab833482ac3839fe41ed5f06915ca225b7a58de05859559ac9af66",
   "excerpt": "019484 unit NAV 4.879 on 2026-12-15",
   "http_status": 200,
   "error": null,
@@ -19,9 +19,9 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "nav_019484",
-    "checked_at": "2026-12-16T04:21:58.962110+08:00",
+    "checked_at": "2026-12-16T19:49:59.615316+08:00",
     "publication_date": "2026-12-15",
-    "content_sha256": "c726554db0075c0923c6a3e4a4d1429428a2f5ceab90db8347e781ff467af8ad",
+    "content_sha256": "4ebe8ef96cab833482ac3839fe41ed5f06915ca225b7a58de05859559ac9af66",
     "status": "collected",
     "nav": {
       "code": "019484",
@@ -58,5 +58,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "unchanged bytes; not reverified"
+  "change_status": "changed"
 }
