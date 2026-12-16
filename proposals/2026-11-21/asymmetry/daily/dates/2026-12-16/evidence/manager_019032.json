@@ -7,10 +7,10 @@
   "family": "manager_019032",
   "code": "019032",
   "status": "collected",
-  "checked_at": "2026-12-16T19:50:09.883372+08:00",
+  "checked_at": "2026-12-16T20:27:59.006368+08:00",
   "publication_date": "2023-11-15",
   "date_candidates": [],
-  "content_sha256": "a8efb502a5d27c8b479ffcf2a8bccf4668f0a039ee642c98cd3cff2bee685e78",
+  "content_sha256": "11046b96b1096b2f2c8aa518ba28b6271e9f2fd531ffed9e0dabd0799a529e34",
   "excerpt": "",
   "http_status": 200,
   "error": null,
@@ -18,9 +18,9 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_019032",
-    "checked_at": "2026-12-16T19:50:09.883372+08:00",
+    "checked_at": "2026-12-16T20:27:59.006368+08:00",
     "publication_date": "2023-11-15",
-    "content_sha256": "a8efb502a5d27c8b479ffcf2a8bccf4668f0a039ee642c98cd3cff2bee685e78",
+    "content_sha256": "11046b96b1096b2f2c8aa518ba28b6271e9f2fd531ffed9e0dabd0799a529e34",
     "status": "collected",
     "manager": {
       "appointments": [
@@ -54,7 +54,7 @@
     "excerpt": ""
   },
   "stale": false,
-  "bytes": 48134,
+  "bytes": 48114,
   "final_url": "https://fundf10.eastmoney.com/jjjl_019032.html",
   "manager": {
     "appointments": [

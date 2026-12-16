@@ -7,10 +7,10 @@
   "family": "manager_519697",
   "code": "519697",
   "status": "collected",
-  "checked_at": "2026-12-16T19:50:08.174684+08:00",
+  "checked_at": "2026-12-16T20:27:57.897588+08:00",
   "publication_date": "2015-07-11",
   "date_candidates": [],
-  "content_sha256": "28d12852ef4b37001597cc01104e500f33e23f32af08de30b3022b47fc26ae40",
+  "content_sha256": "2a439fba742d32b98d4f43ea8febc171f6db88f56deaf60512b7b224bb369d68",
   "excerpt": "",
   "http_status": 200,
   "error": null,
@@ -18,9 +18,9 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_519697",
-    "checked_at": "2026-12-16T19:50:08.174684+08:00",
+    "checked_at": "2026-12-16T20:27:57.897588+08:00",
     "publication_date": "2015-07-11",
-    "content_sha256": "28d12852ef4b37001597cc01104e500f33e23f32af08de30b3022b47fc26ae40",
+    "content_sha256": "2a439fba742d32b98d4f43ea8febc171f6db88f56deaf60512b7b224bb369d68",
     "status": "collected",
     "manager": {
       "appointments": [
@@ -71,7 +71,7 @@
     "excerpt": ""
   },
   "stale": false,
-  "bytes": 44953,
+  "bytes": 44963,
   "final_url": "https://fundf10.eastmoney.com/jjjl_519697.html",
   "manager": {
     "appointments": [
