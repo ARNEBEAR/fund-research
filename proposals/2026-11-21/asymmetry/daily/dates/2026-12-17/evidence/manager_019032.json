@@ -6,14 +6,14 @@
   "group": "manager",
   "family": "manager_019032",
   "code": "019032",
-  "status": "collected",
-  "checked_at": "2026-12-17T14:11:46.338101+08:00",
-  "publication_date": "2023-11-15",
+  "status": "failed",
+  "checked_at": "2026-12-17T15:20:57.843806+08:00",
+  "publication_date": null,
   "date_candidates": [],
-  "content_sha256": "39a6d959e5b3eb624d7626c801eddf8e7fd8c9d312292d1accb8222a9df92a4f",
+  "content_sha256": null,
   "excerpt": "",
-  "http_status": 200,
-  "error": null,
+  "http_status": null,
+  "error": "URLError",
   "fact_reverified": false,
   "requires_independent_review": true,
   "last_success": {
@@ -53,37 +53,7 @@
     "date_candidates": [],
     "excerpt": ""
   },
-  "stale": false,
-  "bytes": 48114,
-  "final_url": "https://fundf10.eastmoney.com/jjjl_019032.html",
-  "manager": {
-    "appointments": [
-      {
-        "start_date": "2023-11-15",
-        "end_date": null,
-        "managers": [
-          "祁禾"
-        ],
-        "end_marker": "至今"
-      }
-    ],
-    "current_appointments": [
-      {
-        "start_date": "2023-11-15",
-        "end_date": null,
-        "managers": [
-          "祁禾"
-        ],
-        "end_marker": "至今"
-      }
-    ],
-    "current_managers": [
-      "祁禾"
-    ],
-    "appointment_signature": "fbdf94603a5b28549665e7413c4a63c5bf944bd1dfd6c5e62651c4aca945f6d5",
-    "excluded_future_count": 0,
-    "fact_reverified": false
-  },
+  "stale": true,
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "first observation or unavailable"
 }
