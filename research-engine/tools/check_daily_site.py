@@ -28,7 +28,9 @@ with sync_playwright() as pw:
     for width in [1440,390]:
         page=browser.new_page(viewport={"width":width,"height":950 if width==1440 else 844})
         page.on("pageerror",lambda e:errors.append(str(e)))
-        page.goto(url,wait_until="networkidle")
+        page.goto(url,wait_until="domcontentloaded")
+        page.wait_for_url("**/proposals/2026-11-21/asymmetry/")
+        page.locator("#daily-report-link").click()
         page.wait_for_function("window.PORTFOLIO_READY && window.DATE_PICKER_READY")
         assert "/reports/"+latest+"/" in page.url
         assert page.locator("#date-picker").input_value()==latest
@@ -52,7 +54,7 @@ with sync_playwright() as pw:
         if len(registry)>1:
             previous=registry[1]["date"];page.select_option("#date-picker",previous)
             page.wait_for_url("**/reports/"+previous+"/")
-            page.goto(url,wait_until="networkidle")
+            page.goto(url+"?daily=1",wait_until="networkidle")
             page.wait_for_function("window.DATE_PICKER_READY")
         quarterly=page.locator("#quarter-review a")
         if quarterly.count():

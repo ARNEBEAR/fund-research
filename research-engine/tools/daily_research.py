@@ -3,6 +3,7 @@ import json,os,subprocess,sys,traceback
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from discussion_hub import install_root
 
 ROOT=Path(__file__).resolve().parents[1]
 PUBLIC=Path(os.environ.get("RESEARCH_PUBLIC_ROOT",ROOT/"publish/github-pages")).resolve()
@@ -69,6 +70,7 @@ def main():
             "attempted_at":datetime.now(ZoneInfo("Asia/Shanghai")).isoformat(),
             "last_success":prev.get("last_success"),"workflow":"https://github.com/ARNEBEAR/fund-research/actions/workflows/daily-research.yml"}
     if (PUBLIC/f"reports/{date}/manifest.json").exists():
+        install_root(PUBLIC)
         status.update(state="current_date_frozen",last_success=date)
         status_path.write_text(json.dumps(status,ensure_ascii=False,indent=2))
         print("Already published; unchanged",date);return
@@ -82,6 +84,7 @@ def main():
         run("verify_ideal.py");run("verify_forward.py")
         create_notes()
         run("build_ideal_site.py")
+        install_root(PUBLIC)
         status.update(state="generated_and_verified",last_success=date)
     except Exception as exc:
         status.update(state="failed_keep_previous",error=type(exc).__name__,detail=str(exc)[:300])
