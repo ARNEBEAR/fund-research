@@ -1,6 +1,6 @@
 {
   "date": "2026-11-21",
-  "revision": "V1.6",
+  "revision": "V1.7",
   "type": "independent_doc100_review",
   "status": "research_proposal_not_current_account_or_trades",
   "capital_basis_cny": 2300000,
@@ -8,8 +8,8 @@
   "nav_cutoff_qdii": "2026-11-19",
   "files": {
     "index.html": {
-      "bytes": 2591509,
-      "sha256": "e7881e80b32e9c83bf5cbc802ed0a98ecf5dd31fc62250a21215d895865750dc"
+      "bytes": 2596891,
+      "sha256": "86e89161065e918740f3b33718b29ec326449879d6ba01ccdc1f0280b3dfd807"
     },
     "evidence.zip": {
       "bytes": 24475081,
@@ -28,8 +28,8 @@
       "sha256": "233159ab322eef456bac4087f9d800cc07f8c384e2ea449b88cf3efacc950d97"
     },
     "research-data.json": {
-      "bytes": 5371238,
-      "sha256": "55b4efaf662e92935f639c75fabb1af2162c32eb7144055b2799d58a44b9a297"
+      "bytes": 5374156,
+      "sha256": "f36d9ef68755dc9ad06e1bd98a734f22a471e0a86f73148e9e9dd8484fa555d0"
     },
     "doc100/audit.json": {
       "bytes": 124951,
@@ -150,12 +150,24 @@
     "reviews/2026-11-22/assets/DMMono-OFL.txt": {
       "bytes": 4392,
       "sha256": "bfe7842fcb88323e2981e24710c25202677385a8c75fb6a87217b275a0247ae3"
+    },
+    "reviews/2026-12-19/2026-12-19.html": {
+      "bytes": 23392,
+      "sha256": "16856844f48f20b34a8ff1cc4353c8abf25602057448b2ef155380133406a79f"
+    },
+    "reviews/2026-12-19/evidence.zip": {
+      "bytes": 723385,
+      "sha256": "4d8c5248d22e4725e843a0536ed0ef95ebef2099d470138f8b5c02c10d424c33"
     }
   },
-  "current_review_date": "2026-11-22",
+  "current_review_date": "2026-12-19",
   "daily_automation": "source evidence plus GitHub Models semantic and counter-review; no automatic trading",
-  "current_preference": "L5 long-term candidate; new dated review challenges individual seats; D60 a dated short-term proposal",
+  "current_preference": "长期比例维持；组合曾从前高回落9.64%，对平滑程度的评价下调。交银趋势优先成为下一轮最值得复查的换入方案。",
   "doc100_private_account": "excluded; unrelated to user",
   "old_score": "not used",
-  "longterm_scope": "L5 candidate; equity growth, drawdown and recovery considered together; no verified account or multi-cycle proof"
+  "longterm_scope": "L5 candidate; equity growth, drawdown and recovery considered together; no verified account or multi-cycle proof",
+  "latest_discussion": "reviews/2026-12-19/2026-12-19.html",
+  "current_review_scope": "dated portfolio discussion; full-site semantic audit tracked separately",
+  "discussion_nav_common": "2026-12-17",
+  "discussion_nav_domestic": "2026-12-18"
 }
