@@ -1,0 +1,81 @@
+name: Evening material changes
+on:
+  schedule:
+    - cron: '0 13 * * *' # 21:00 Asia/Shanghai
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/evening-watch.yml'
+      - 'research-engine/tools/evening_watch.py'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: daily-research-publish
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install evidence parsers
+        run: python -m pip install beautifulsoup4==4.13.5 pypdf==5.9.0
+      - name: Scan current sources and verify material changes
+        id: watch
+        run: python research-engine/tools/evening_watch.py --receipt /tmp/evening-receipt.json
+      - name: Save coverage and evidence receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evening-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/evening-receipt.json
+          retention-days: 90
+      - name: Save checkpoints and any verified publication
+        run: |
+          git add research-engine/research/evening-state.json proposals/2026-11-21/asymmetry
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore: checkpoint evening evidence and verified changes'
+            git push origin HEAD:main
+          fi
+      - name: Assemble verified publication
+        if: steps.watch.outputs.publish == 'true'
+        run: |
+          mkdir -p /tmp/evening-site
+          rsync -a --exclude='.git' --exclude='.github' --exclude='research-engine' ./ /tmp/evening-site/
+      - uses: actions/configure-pages@v5
+        if: steps.watch.outputs.publish == 'true'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.watch.outputs.publish == 'true'
+        with:
+          path: /tmp/evening-site
+      - uses: actions/deploy-pages@v4
+        if: steps.watch.outputs.publish == 'true'
+        id: deployment
+      - name: Acknowledge successful Pages delivery
+        if: steps.deployment.outcome == 'success'
+        run: |
+          python - <<'PY'
+          import json,pathlib
+          p=pathlib.Path('research-engine/research/evening-state.json')
+          s=json.loads(p.read_text());s['pending_publish']=False
+          p.write_text(json.dumps(s,ensure_ascii=False,indent=2))
+          PY
+          git add research-engine/research/evening-state.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore: record successful evening Pages delivery'
+          git push origin HEAD:main
+      - name: Flag incomplete source coverage
+        if: steps.watch.outputs.coverage != 'complete'
+        run: |
+          echo '::warning::Some sources or comparisons require follow-up; see the coverage receipt.'
+          test '${{ steps.watch.outputs.coverage }}' != 'critical'
