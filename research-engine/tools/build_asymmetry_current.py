@@ -2,6 +2,7 @@
 import json,hashlib,os,re,shutil
 from pathlib import Path
 from bs4 import BeautifulSoup
+from discussion_hub import CSS, active_overrides, archive as discussion_archive, discussions, lead as discussion_lead
 ROOT=Path(__file__).resolve().parents[1]
 PUBLIC=Path(os.environ.get("RESEARCH_PUBLIC_ROOT",ROOT.parent)).resolve()
 SITE=PUBLIC/"proposals/2026-11-21/asymmetry"
@@ -112,6 +113,18 @@ def main():
     footer=str(soup.select_one("footer.footer"))
     oldscript=soup.select("#research-data + script")[0].string
     # Base chart/interactions still render retained archive elements. Do not seed status from old opinion scores.
+    entries=discussions(SITE)
+    if entries:
+        newest=entries[0]
+        data["marketReviews"]=sorted(entries+data["marketReviews"], key=lambda item:item["date"],reverse=True)
+        data["latestDiscussion"]=newest
+        data["revision"]="V1.7 / 日期讨论 / "+newest["date"]
+        active_overrides(data)
+        head=head.replace("</head>",CSS+"</head>")
+        daily_registry=json.loads((PUBLIC/"reports/index.json").read_text())
+        hero=discussion_lead(newest,daily_registry[0])
+        nav=nav.replace('href="#current"><span class="num">01</span>长期候选','href="#current">最近变化</a><a href="#mandates"><span class="num">01</span>长期配置')
+        nav=re.sub(r'<a href="reviews/2026-11-22/2026-11-22.html"[^>]*>.*?</a>', '<a class="dated-review-tab" href="'+newest["path"]+'">'+newest["date"].replace("-",".")+' 复核 ↗</a><a href="#discussion-archive">历次讨论</a>',nav,count=1)
     payload=json.dumps(data,ensure_ascii=False,separators=(",",":")).replace("</","<\\/")
     jsdoc=soup.select("script")[-1].string
     jsdoc=jsdoc.replace("DOC.claims.filter(c=>{","DOC.claims.filter(c=>{\n if(c.status==='excluded_unrelated_owner_account')return false;")
@@ -133,8 +146,19 @@ def main():
     for k,v in stage_words.items():stage=stage.replace(k,v)
     long_html=BeautifulSoup((ROOT/"report/asymmetry-longterm.html").read_text(),"html.parser")
     long_html.find(id="current").insert_after(BeautifulSoup((ROOT/"report/asymmetry-workbench.html").read_text(),"html.parser"))
+    if entries:
+        long_html.find(id="current")["id"]="mandates"
+        for ident,note in [("mandates","12月19日复核维持原五基金权重。下方为11月22日建立配置时的依据。"),("workbench","编辑器内置净值为11月快照；12月换入实验与最新共同净值请看本期复核。"),("comparison","本节按11月评测当时可得的样本计算；新窗口及延长后的回撤另见日期复核。"),("possibilities","开阳替高鑫仅保留为11月的历史对照。田瑀离任后，已撤下首选替代。")]:
+            mark=long_html.new_tag("p",attrs={"class":"scope-banner"});mark.string=note+" "
+            a=long_html.new_tag("a",href=newest["path"]);a.string="查看最近讨论 ↗";mark.append(a);long_html.find(id=ident).insert(0,mark)
+        for t in long_html.find_all(string=True):
+            txt=str(t).replace("开阳仍公开挑战这一席","开阳仅保留作旧窗对照，现任独管另起观察").replace("开阳替代高鑫检验质量竞争","开阳替高鑫保留作历史对照").replace("开阳替代高鑫：质量候选","开阳替高鑫：历史对照").replace("开阳替代高鑫","开阳替高鑫（历史）")
+            if txt!=str(t):t.replace_with(txt)
+        core=discussion_archive(data["marketReviews"])+core
     output='<!doctype html><html lang="zh-CN">'+head+'<body>'+hero+nav+'<div class="wrap">'+str(long_html)+core+stage+doc_score_section+daily_section+'<details id="history" class="archive-fold"><summary>历史研究与原A/B：仅供复盘，不作为今日默认配置</summary><p class="small">2026.11.21基线与旧输入审计，展开后可对照原假设、改变理由和方法代价。所有历史路径和情景均保留自己的日期。</p>'+archive+'</details>'+str(section_map["sources"])+footer+'</div>'+str(soup.select_one("#backtop"))+str(soup.select_one("#drawer-backdrop"))+str(soup.select_one("#source-drawer"))+helpers+'<script id="research-data" type="application/json">'+payload+'</script><script>'+oldscript+'</script><script>'+jsdoc+'</script><script>'+(ROOT/"report/asymmetry-decision.js").read_text()+'</script><script>'+(ROOT/"report/asymmetry-longterm.js").read_text()+'</script><script>'+(ROOT/"report/portfolio-engine.js").read_text()+'</script><script>'+(ROOT/"report/asymmetry-workbench.js").read_text()+'</script></body></html>'
     output=output.replace('本次人工配置基线仍按自己的日期使用','长期候选和旧阶段提案分别按自己的日期使用')
+    if entries:
+        output=output.replace("开阳替代高鑫：质量候选","开阳替高鑫：历史对照").replace("K5:'开阳替代高鑫'","K5:'开阳替高鑫（历史）'")
     (SITE/"index.html").write_text(output)
     (SITE/"research-data.json").write_text(json.dumps(data,ensure_ascii=False,indent=2))
     policy=SITE/"daily-policy";policy.mkdir(exist_ok=True)
@@ -146,9 +170,14 @@ def main():
     manifest=json.loads((SITE/"manifest.json").read_text())
     manifest.update(revision="V1.6",current_review_date="2026-11-22",current_preference="L5 long-term candidate; new dated review challenges individual seats; D60 a dated short-term proposal",
                     doc100_private_account="excluded; unrelated to user",old_score="not used")
+    if entries:
+        manifest.update(revision="V1.7",current_review_date=newest["date"],latest_discussion=newest["path"],discussion_nav_common=newest["latest_nav"],discussion_nav_domestic=newest["domestic_nav"],current_preference=newest["conclusion"],current_review_scope="dated portfolio discussion; full-site semantic audit tracked separately")
+        for r in entries:
+            for p in [SITE/r["path"],(SITE/r["path"]).parent/"evidence.zip"]:
+                manifest["files"][str(p.relative_to(SITE))]={"bytes":p.stat().st_size,"sha256":sha(p.read_bytes())}
     for f in [SITE/"index.html",SITE/"research-data.json",SITE/"doc100/audit.json",*policy.iterdir()]:
         manifest["files"][str(f.relative_to(SITE))]={"bytes":f.stat().st_size,"sha256":sha(f.read_bytes())}
     (SITE/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
-    print("Built V1.6 with a frozen dated market-review tab; baseline weights remain explicit.")
+    print("Built dated discussion desk:",manifest["current_review_date"])
 
 if __name__=="__main__":main()
