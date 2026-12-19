@@ -159,6 +159,9 @@ def main():
     output=output.replace('本次人工配置基线仍按自己的日期使用','长期候选和旧阶段提案分别按自己的日期使用')
     if entries:
         output=output.replace("开阳替代高鑫：质量候选","开阳替高鑫：历史对照").replace("K5:'开阳替代高鑫'","K5:'开阳替高鑫（历史）'")
+    if entries and (SITE/"evening/index.html").is_file():
+        from evening_watch import attach
+        output=attach(output,SITE)
     (SITE/"index.html").write_text(output)
     (SITE/"research-data.json").write_text(json.dumps(data,ensure_ascii=False,indent=2))
     policy=SITE/"daily-policy";policy.mkdir(exist_ok=True)
