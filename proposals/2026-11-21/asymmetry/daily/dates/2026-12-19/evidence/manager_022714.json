@@ -6,21 +6,21 @@
   "group": "manager",
   "family": "manager_022714",
   "code": "022714",
-  "status": "failed",
-  "checked_at": "2026-12-19T13:31:37.547017+08:00",
-  "publication_date": null,
+  "status": "collected",
+  "checked_at": "2026-12-19T14:15:27.035292+08:00",
+  "publication_date": "2024-11-27",
   "date_candidates": [],
-  "content_sha256": null,
+  "content_sha256": "bfe1ff6aa81a86c88e3cbd320bef1d7ce27ba12b40c8de35a0938682034500a7",
   "excerpt": "",
-  "http_status": null,
-  "error": "URLError",
+  "http_status": 200,
+  "error": null,
   "fact_reverified": false,
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_022714",
-    "checked_at": "2026-12-18T14:38:59.345603+08:00",
+    "checked_at": "2026-12-19T14:15:27.035292+08:00",
     "publication_date": "2024-11-27",
-    "content_sha256": "01b778e53b06c8ae0de5109c1a216e5e8720b9ead149f833d5e53d2639d48d23",
+    "content_sha256": "bfe1ff6aa81a86c88e3cbd320bef1d7ce27ba12b40c8de35a0938682034500a7",
     "status": "collected",
     "manager": {
       "appointments": [
@@ -53,7 +53,37 @@
     "date_candidates": [],
     "excerpt": ""
   },
-  "stale": true,
+  "stale": false,
+  "bytes": 50901,
+  "final_url": "https://fundf10.eastmoney.com/jjjl_022714.html",
+  "manager": {
+    "appointments": [
+      {
+        "start_date": "2024-11-27",
+        "end_date": null,
+        "managers": [
+          "莫海波"
+        ],
+        "end_marker": "至今"
+      }
+    ],
+    "current_appointments": [
+      {
+        "start_date": "2024-11-27",
+        "end_date": null,
+        "managers": [
+          "莫海波"
+        ],
+        "end_marker": "至今"
+      }
+    ],
+    "current_managers": [
+      "莫海波"
+    ],
+    "appointment_signature": "78d7e2a3e3ec23b87208b2857ea2572b8e2fca0fc25e61678b2fae0f6f212e9f",
+    "excluded_future_count": 0,
+    "fact_reverified": false
+  },
   "attempted": true,
   "change_status": "first observation or unavailable"
 }

@@ -6,21 +6,21 @@
   "group": "manager",
   "family": "manager_012817",
   "code": "012817",
-  "status": "failed",
-  "checked_at": "2026-12-19T13:31:41.674119+08:00",
-  "publication_date": null,
+  "status": "collected",
+  "checked_at": "2026-12-19T14:15:30.615191+08:00",
+  "publication_date": "2022-01-21",
   "date_candidates": [],
-  "content_sha256": null,
+  "content_sha256": "c10407e78ea7e9771bebc404aecc6ff99f3ac0de587f38a36acdc384d66403a3",
   "excerpt": "",
   "http_status": 200,
-  "error": "TimeoutError",
+  "error": null,
   "fact_reverified": false,
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_012817",
-    "checked_at": "2026-12-18T14:39:02.517145+08:00",
+    "checked_at": "2026-12-19T14:15:30.615191+08:00",
     "publication_date": "2022-01-21",
-    "content_sha256": "2bfb753ed417a9ac6c0c86330feb67d4403eebd369d68c6d8feca9cad792751f",
+    "content_sha256": "c10407e78ea7e9771bebc404aecc6ff99f3ac0de587f38a36acdc384d66403a3",
     "status": "collected",
     "manager": {
       "appointments": [
@@ -53,7 +53,37 @@
     "date_candidates": [],
     "excerpt": ""
   },
-  "stale": true,
+  "stale": false,
+  "bytes": 44607,
+  "final_url": "https://fundf10.eastmoney.com/jjjl_012817.html",
+  "manager": {
+    "appointments": [
+      {
+        "start_date": "2022-01-21",
+        "end_date": null,
+        "managers": [
+          "郑有为"
+        ],
+        "end_marker": "至今"
+      }
+    ],
+    "current_appointments": [
+      {
+        "start_date": "2022-01-21",
+        "end_date": null,
+        "managers": [
+          "郑有为"
+        ],
+        "end_marker": "至今"
+      }
+    ],
+    "current_managers": [
+      "郑有为"
+    ],
+    "appointment_signature": "a8b6fae25b7d6ff8596b79f185a0eaf54e7067cb1de9483ec5e6a47364fcfad0",
+    "excluded_future_count": 0,
+    "fact_reverified": false
+  },
   "attempted": true,
   "change_status": "first observation or unavailable"
 }
