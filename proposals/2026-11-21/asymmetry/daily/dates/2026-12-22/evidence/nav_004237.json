@@ -8,7 +8,7 @@
   "code": "004237",
   "product_kind": "fund",
   "status": "collected",
-  "checked_at": "2026-12-22T14:54:26.760170+08:00",
+  "checked_at": "2026-12-22T15:35:22.318685+08:00",
   "publication_date": "2026-12-21",
   "date_candidates": [],
   "content_sha256": "cb2767ac5c517d6ad988bb35bc0c1dc6fa079422ce57e22fee93388689b7d6be",
@@ -19,7 +19,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "nav_004237",
-    "checked_at": "2026-12-22T14:54:26.760170+08:00",
+    "checked_at": "2026-12-22T15:35:22.318685+08:00",
     "publication_date": "2026-12-21",
     "content_sha256": "cb2767ac5c517d6ad988bb35bc0c1dc6fa079422ce57e22fee93388689b7d6be",
     "status": "collected",
@@ -58,5 +58,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }
