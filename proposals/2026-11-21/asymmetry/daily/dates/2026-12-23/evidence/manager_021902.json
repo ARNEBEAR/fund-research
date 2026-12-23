@@ -6,14 +6,14 @@
   "group": "manager",
   "family": "manager_021902",
   "code": "021902",
-  "status": "collected",
-  "checked_at": "2026-12-23T14:19:12.020571+08:00",
-  "publication_date": "2024-07-25",
+  "status": "failed",
+  "checked_at": "2026-12-23T15:18:22.706793+08:00",
+  "publication_date": null,
   "date_candidates": [],
-  "content_sha256": "339e533b6260a3ef483084ebeac6a9f523f6fdfe5a860e46ecf2a555fe0afe7f",
+  "content_sha256": null,
   "excerpt": "",
-  "http_status": 200,
-  "error": null,
+  "http_status": null,
+  "error": "RemoteDisconnected",
   "fact_reverified": false,
   "requires_independent_review": true,
   "last_success": {
@@ -53,37 +53,7 @@
     "date_candidates": [],
     "excerpt": ""
   },
-  "stale": false,
-  "bytes": 55135,
-  "final_url": "https://fundf10.eastmoney.com/jjjl_021902.html",
-  "manager": {
-    "appointments": [
-      {
-        "start_date": "2024-07-25",
-        "end_date": null,
-        "managers": [
-          "冯汉杰"
-        ],
-        "end_marker": "至今"
-      }
-    ],
-    "current_appointments": [
-      {
-        "start_date": "2024-07-25",
-        "end_date": null,
-        "managers": [
-          "冯汉杰"
-        ],
-        "end_marker": "至今"
-      }
-    ],
-    "current_managers": [
-      "冯汉杰"
-    ],
-    "appointment_signature": "141141e6135f7ab287a811dd89e49d2f24be8c12e37fa527a9cd3724d1ff21dd",
-    "excluded_future_count": 0,
-    "fact_reverified": false
-  },
+  "stale": true,
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "first observation or unavailable"
 }
