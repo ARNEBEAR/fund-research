@@ -7,10 +7,10 @@
   "family": "manager_027170",
   "code": "027170",
   "status": "collected",
-  "checked_at": "2026-12-24T14:27:04.002302+08:00",
+  "checked_at": "2026-12-24T15:28:32.652988+08:00",
   "publication_date": "2026-10-29",
   "date_candidates": [],
-  "content_sha256": "5f4a6b4dbe847e9e87d3ba19ea377f1bd7ff8a16ed154dfd7fdb8f84521487bd",
+  "content_sha256": "e2abe7c281ef4e08e64e15aa97a9c9dea46370770cdf9a05c5b94bfa276a892c",
   "excerpt": "",
   "http_status": 200,
   "error": null,
@@ -18,9 +18,9 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_027170",
-    "checked_at": "2026-12-24T14:27:04.002302+08:00",
+    "checked_at": "2026-12-24T15:28:32.652988+08:00",
     "publication_date": "2026-10-29",
-    "content_sha256": "5f4a6b4dbe847e9e87d3ba19ea377f1bd7ff8a16ed154dfd7fdb8f84521487bd",
+    "content_sha256": "e2abe7c281ef4e08e64e15aa97a9c9dea46370770cdf9a05c5b94bfa276a892c",
     "status": "collected",
     "manager": {
       "appointments": [
@@ -63,7 +63,7 @@
     "excerpt": ""
   },
   "stale": false,
-  "bytes": 60475,
+  "bytes": 60302,
   "final_url": "https://fundf10.eastmoney.com/jjjl_027170.html",
   "manager": {
     "appointments": [
@@ -103,5 +103,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "first observation or unavailable"
+  "change_status": "changed"
 }
