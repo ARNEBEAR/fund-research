@@ -7,7 +7,7 @@
   "group": "macro_market",
   "scope": "current index or series; linked release bodies are not collected",
   "status": "collected",
-  "checked_at": "2026-12-25T14:33:01.265814+08:00",
+  "checked_at": "2026-12-25T15:41:40.004086+08:00",
   "publication_date": "2026-12-24",
   "date_candidates": [
     {
@@ -109,7 +109,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "pboc_latest",
-    "checked_at": "2026-12-25T14:33:01.265814+08:00",
+    "checked_at": "2026-12-25T15:41:40.004086+08:00",
     "publication_date": "2026-12-24",
     "content_sha256": "454ec3544bc85b8bdf2d5460f82bdeb6b514e048e7f46cb503132add186ed7b1",
     "status": "collected",
@@ -290,5 +290,5 @@
   "excerpt_scope": "freshly retrieved index visible text only; linked bodies not reviewed",
   "excluded_future_count": 0,
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }
