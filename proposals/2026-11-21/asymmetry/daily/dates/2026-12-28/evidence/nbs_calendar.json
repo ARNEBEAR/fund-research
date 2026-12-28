@@ -7,7 +7,7 @@
   "group": "macro_market",
   "scope": "current index or series; linked release bodies are not collected",
   "status": "collected",
-  "checked_at": "2026-12-28T15:00:16.075023+08:00",
+  "checked_at": "2026-12-28T16:11:11.599500+08:00",
   "publication_date": "2023-02-19",
   "date_candidates": [
     {
@@ -43,7 +43,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "nbs_calendar",
-    "checked_at": "2026-12-28T15:00:16.075023+08:00",
+    "checked_at": "2026-12-28T16:11:11.599500+08:00",
     "publication_date": "2023-02-19",
     "content_sha256": "4a264bbd0505e5530ea9decaf78657ccb4621a4be826817e0e16b3dacf9d1370",
     "status": "collected",
@@ -158,5 +158,5 @@
   "excerpt_scope": "freshly retrieved index visible text only; linked bodies not reviewed",
   "excluded_future_count": 0,
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }

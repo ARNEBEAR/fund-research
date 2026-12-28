@@ -8,10 +8,10 @@
   "code": "022415",
   "product_kind": "fund",
   "status": "collected",
-  "checked_at": "2026-12-28T15:00:25.874325+08:00",
+  "checked_at": "2026-12-28T16:11:22.802119+08:00",
   "publication_date": "2026-12-25",
   "date_candidates": [],
-  "content_sha256": "a42f33b1a7177bbd47caeb3d42d4e78b2555b9c2453b6167cad23bfa4a3fa1e8",
+  "content_sha256": "de49c835362af09134ecaed4d78cbbed361dc667d6c331a1352562beeccdbabc",
   "excerpt": "022415 unit NAV 1.537 on 2026-12-25",
   "http_status": 200,
   "error": null,
@@ -19,9 +19,9 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "nav_022415",
-    "checked_at": "2026-12-28T15:00:25.874325+08:00",
+    "checked_at": "2026-12-28T16:11:22.802119+08:00",
     "publication_date": "2026-12-25",
-    "content_sha256": "a42f33b1a7177bbd47caeb3d42d4e78b2555b9c2453b6167cad23bfa4a3fa1e8",
+    "content_sha256": "de49c835362af09134ecaed4d78cbbed361dc667d6c331a1352562beeccdbabc",
     "status": "collected",
     "nav": {
       "code": "022415",
@@ -58,5 +58,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "unchanged bytes; not reverified"
+  "change_status": "changed"
 }
