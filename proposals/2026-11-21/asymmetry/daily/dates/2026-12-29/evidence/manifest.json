@@ -3,7 +3,7 @@
     "id": "mof_latest",
     "file": "mof_latest.json",
     "url": "https://gks.mof.gov.cn/tongjishuju/",
-    "checked_at": "2026-12-29T15:29:08.170185+08:00",
+    "checked_at": "2026-12-29T16:22:19.386311+08:00",
     "content_sha256": "2e155a5d8b892acca12052e329ddca9e89b9d573c946055afe6b41f12686367a",
     "status": "collected"
   },
@@ -11,7 +11,7 @@
     "id": "nbs_latest",
     "file": "nbs_latest.json",
     "url": "https://www.stats.gov.cn/sj/zxfb/",
-    "checked_at": "2026-12-29T15:29:08.171161+08:00",
+    "checked_at": "2026-12-29T16:22:19.387379+08:00",
     "content_sha256": "07a5ade65f5e99a212889aab45e32a5c93113b62764e2bb5e015a7529344c3bf",
     "status": "collected"
   },
@@ -19,7 +19,7 @@
     "id": "pboc_latest",
     "file": "pboc_latest.json",
     "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/index.html",
-    "checked_at": "2026-12-29T15:29:08.171417+08:00",
+    "checked_at": "2026-12-29T16:22:19.387580+08:00",
     "content_sha256": "088baae5dfc52a853c7e25b6599b18eb750822afdc54e3ac50484b6c087da112",
     "status": "collected"
   },
@@ -27,7 +27,7 @@
     "id": "sse_latest",
     "file": "sse_latest.json",
     "url": "https://www.sse.com.cn/aboutus/mediacenter/conference/",
-    "checked_at": "2026-12-29T15:29:08.171679+08:00",
+    "checked_at": "2026-12-29T16:22:19.387764+08:00",
     "content_sha256": "dc49c823e4e11fff80a08134a92cdb0bba7807352deff4016c80524d305b49bf",
     "status": "collected"
   },
@@ -35,7 +35,7 @@
     "id": "fed_press",
     "file": "fed_press.json",
     "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-    "checked_at": "2026-12-29T15:29:08.172048+08:00",
+    "checked_at": "2026-12-29T16:22:19.387955+08:00",
     "content_sha256": "03d9767b44f826f3c4acda79854cba87ea297f564f4b44a51fd6948f7e4dadcd",
     "status": "collected"
   },
@@ -43,7 +43,7 @@
     "id": "priority_6108d826c324",
     "file": "priority_6108d826c324.json",
     "url": "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/showHistory?locale=cn_ZH",
-    "checked_at": "2026-12-29T15:29:08.172345+08:00",
+    "checked_at": "2026-12-29T16:22:19.388171+08:00",
     "content_sha256": "7224dfcf1b70c21b8a842edec250ec9f9c42ece5a20cc199a96e4ef3d9c15207",
     "status": "collected"
   },
@@ -51,7 +51,7 @@
     "id": "mof_current",
     "file": "mof_current.json",
     "url": "https://gks.mof.gov.cn/tongjishuju/202611/t20261119_4004986.htm",
-    "checked_at": "2026-12-29T15:29:08.217388+08:00",
+    "checked_at": "2026-12-29T16:22:19.469231+08:00",
     "content_sha256": "c436fe9bd6a7e38fe042caef85de95497d1d30b528f4d7f9d20f2f53e0e62790",
     "status": "collected"
   },
@@ -59,7 +59,7 @@
     "id": "nbs_interpretation",
     "file": "nbs_interpretation.json",
     "url": "https://www.stats.gov.cn/sj/zxfbhjd/",
-    "checked_at": "2026-12-29T15:29:09.454800+08:00",
+    "checked_at": "2026-12-29T16:22:20.602388+08:00",
     "content_sha256": "9db12f17d27e213eb2ed066e0b18b5bce4fb1973344c635aae6896d57f94a4df",
     "status": "collected"
   },
@@ -67,7 +67,7 @@
     "id": "nbs_calendar",
     "file": "nbs_calendar.json",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "checked_at": "2026-12-29T15:29:09.623301+08:00",
+    "checked_at": "2026-12-29T16:22:20.751009+08:00",
     "content_sha256": "4a264bbd0505e5530ea9decaf78657ccb4621a4be826817e0e16b3dacf9d1370",
     "status": "collected"
   },
@@ -75,23 +75,23 @@
     "id": "fed_calendar",
     "file": "fed_calendar.json",
     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "checked_at": "2026-12-29T15:29:09.707394+08:00",
-    "content_sha256": "38989cf1d014c1bd943fd40b415cb335ea059f603549083ce3c59a97904cce79",
+    "checked_at": "2026-12-29T16:22:21.112221+08:00",
+    "content_sha256": "4e2a9b3cd473095c5723b60567febe0c483a12cdb90d646fdb048ab44dc45244",
     "status": "collected"
   },
   {
     "id": "msft_ir",
     "file": "msft_ir.json",
     "url": "https://www.microsoft.com/en-us/investor/default",
-    "checked_at": "2026-12-29T15:29:09.851377+08:00",
-    "content_sha256": "b2c40c46a626161723ac8e5308408bd45ad4331fa4d31c82dbb34834a4e2ba7c",
+    "checked_at": "2026-12-29T16:22:21.252541+08:00",
+    "content_sha256": "4dc745822ad04a34abb35dd53a4a81bd40a40305fa8eb059c292b101f4a15c83",
     "status": "collected"
   },
   {
     "id": "real_yield",
     "file": "real_yield.json",
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
-    "checked_at": "2026-12-29T15:29:10.402082+08:00",
+    "checked_at": "2026-12-29T16:22:21.331564+08:00",
     "content_sha256": null,
     "status": "failed"
   },
@@ -99,7 +99,7 @@
     "id": "treasury_real",
     "file": "treasury_real.json",
     "url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
-    "checked_at": "2026-12-29T15:29:11.919112+08:00",
+    "checked_at": "2026-12-29T16:22:21.755905+08:00",
     "content_sha256": null,
     "status": "failed"
   },
@@ -107,23 +107,23 @@
     "id": "nvidia_ir",
     "file": "nvidia_ir.json",
     "url": "https://investor.nvidia.com/",
-    "checked_at": "2026-12-29T15:29:12.114191+08:00",
-    "content_sha256": "f91e3ad0c429f255324cb8c06964b65566cce2292086d0cd86eddcbbcaf47702",
+    "checked_at": "2026-12-29T16:22:21.995634+08:00",
+    "content_sha256": "eb39477d5558e3d1c7ff14015bfd29b1b764cc74e4f1bf6eaeffe6eb07c13dee",
     "status": "collected"
   },
   {
     "id": "wuxi_ir",
     "file": "wuxi_ir.json",
     "url": "https://www.wuxiapptec.cn/investors",
-    "checked_at": "2026-12-29T15:29:12.120686+08:00",
-    "content_sha256": "a59a75ce3ab4c26c32d562aa70c45a0e847be04744bd44ca84a6597af1ddac53",
+    "checked_at": "2026-12-29T16:22:22.222939+08:00",
+    "content_sha256": "1a45218aa4639c15d521f506421ce79f2dee4a84590a995f786db86c1e1a190d",
     "status": "failed"
   },
   {
     "id": "nav_001076",
     "file": "nav_001076.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=001076&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:12.155150+08:00",
+    "checked_at": "2026-12-29T16:22:22.307829+08:00",
     "content_sha256": "eac8a18520c9923e73ba2ad0dce1d5fe0124946c6bad38a6c37d4542ccf076de",
     "status": "collected"
   },
@@ -131,7 +131,7 @@
     "id": "nav_002051",
     "file": "nav_002051.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002051&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:12.464161+08:00",
+    "checked_at": "2026-12-29T16:22:23.191583+08:00",
     "content_sha256": "7855e5b4337fbdeb87ee7bdad36c8fbf6d350348771098d520fb1d1b2d67293a",
     "status": "collected"
   },
@@ -139,7 +139,7 @@
     "id": "nav_002244",
     "file": "nav_002244.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002244&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:12.765370+08:00",
+    "checked_at": "2026-12-29T16:22:23.240460+08:00",
     "content_sha256": "f1e421646663a2b3ebeb82e5637d37ad55de89b764f763672a8cddb0215994d5",
     "status": "collected"
   },
@@ -147,7 +147,7 @@
     "id": "nav_002943",
     "file": "nav_002943.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002943&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:12.980789+08:00",
+    "checked_at": "2026-12-29T16:22:23.716909+08:00",
     "content_sha256": "a74d99611ba17eff0276a9aaced9b71feb8f9976ea7487ef3cda0827e6dc90f0",
     "status": "collected"
   },
@@ -155,7 +155,7 @@
     "id": "nav_004237",
     "file": "nav_004237.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004237&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:13.112956+08:00",
+    "checked_at": "2026-12-29T16:22:23.998766+08:00",
     "content_sha256": "a7ecf26fb43d7e64b752524c73b40dab281639bea90bab5358f30ee0cd34fcbd",
     "status": "collected"
   },
@@ -163,7 +163,7 @@
     "id": "nav_004407",
     "file": "nav_004407.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004407&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:13.780521+08:00",
+    "checked_at": "2026-12-29T16:22:24.225455+08:00",
     "content_sha256": "73b47937ff71ff42eaef1d5d47e59c4959980d32ca7a4dcb99100e4e197fe9b8",
     "status": "collected"
   },
@@ -171,7 +171,7 @@
     "id": "nav_006038",
     "file": "nav_006038.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=006038&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:14.474910+08:00",
+    "checked_at": "2026-12-29T16:22:24.485936+08:00",
     "content_sha256": "2fdec43391d8c15b169691f8caf2a818f60f61c9095cc11cf982f3a0b78aec54",
     "status": "collected"
   },
@@ -179,7 +179,7 @@
     "id": "nav_008270",
     "file": "nav_008270.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=008270&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:15.495427+08:00",
+    "checked_at": "2026-12-29T16:22:24.732688+08:00",
     "content_sha256": "bd5d576bf270ca3a0fa94aeabb5ee8425ac46a4be4947a753922c7c9de751334",
     "status": "collected"
   },
@@ -187,7 +187,7 @@
     "id": "nav_010390",
     "file": "nav_010390.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=010390&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:15.831565+08:00",
+    "checked_at": "2026-12-29T16:22:24.798236+08:00",
     "content_sha256": "eda9189c2cddca989721ab5ee2667e7bcab926915cb4f8aa6133fe2af44cd4e2",
     "status": "collected"
   },
@@ -195,7 +195,7 @@
     "id": "nav_011066",
     "file": "nav_011066.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011066&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:16.018456+08:00",
+    "checked_at": "2026-12-29T16:22:25.616757+08:00",
     "content_sha256": "62741a343795ea64e6729a026a7c1f5c4fbdb01fcd91c35ea071cca9d811567e",
     "status": "collected"
   },
@@ -203,7 +203,7 @@
     "id": "nav_011370",
     "file": "nav_011370.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011370&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:16.488108+08:00",
+    "checked_at": "2026-12-29T16:22:26.542717+08:00",
     "content_sha256": "107d5588dd00ed0609affd79ca5d549e57f7fa7fdffa0f45fa79508eeb4951a1",
     "status": "collected"
   },
@@ -211,7 +211,7 @@
     "id": "nav_011437",
     "file": "nav_011437.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011437&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:16.802178+08:00",
+    "checked_at": "2026-12-29T16:22:27.365730+08:00",
     "content_sha256": "0277f70b31e576d977c70ebcf669bf9604adf2be38a11f4ccda50ce7bc78a1b7",
     "status": "collected"
   },
@@ -219,7 +219,7 @@
     "id": "nav_012449",
     "file": "nav_012449.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012449&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:17.387264+08:00",
+    "checked_at": "2026-12-29T16:22:28.141578+08:00",
     "content_sha256": "8809c5af7c9f25ecf93846fa09a6b39d291c11642c86ba6e57962f8071ea7c0c",
     "status": "collected"
   },
@@ -227,7 +227,7 @@
     "id": "nav_012817",
     "file": "nav_012817.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012817&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:17.636951+08:00",
+    "checked_at": "2026-12-29T16:22:28.177148+08:00",
     "content_sha256": "db98fcec37a57a1c30e80445a05cafa94ddf6a4cae98a02f4d2f23fd1e33912a",
     "status": "collected"
   },
@@ -235,7 +235,7 @@
     "id": "nav_012940",
     "file": "nav_012940.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012940&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:17.767766+08:00",
+    "checked_at": "2026-12-29T16:22:29.435449+08:00",
     "content_sha256": "555b0a2acd127a625f0d402563f1a584c9356bfadcf1c495008da177c7d0ce9b",
     "status": "collected"
   },
@@ -243,7 +243,7 @@
     "id": "nav_013620",
     "file": "nav_013620.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013620&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:18.008357+08:00",
+    "checked_at": "2026-12-29T16:22:29.454884+08:00",
     "content_sha256": "ca24915d004f2eb604b1bc90e4afa78c5c4edf22731483adfe1e3d058349962c",
     "status": "collected"
   },
@@ -251,7 +251,7 @@
     "id": "nav_013860",
     "file": "nav_013860.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013860&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:18.281403+08:00",
+    "checked_at": "2026-12-29T16:22:29.465452+08:00",
     "content_sha256": "61c120afa31985ab3fd0901cff7c72faaefe2a20d9567071b9d7dd2f5b332006",
     "status": "collected"
   },
@@ -259,7 +259,7 @@
     "id": "nav_017787",
     "file": "nav_017787.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=017787&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:18.536281+08:00",
+    "checked_at": "2026-12-29T16:22:30.213088+08:00",
     "content_sha256": "b7ad22cae9ce5a575964b6a9ccf2addc3dc9ee0636b76556f5cb92e8b6ae52ca",
     "status": "collected"
   },
@@ -267,7 +267,7 @@
     "id": "nav_019032",
     "file": "nav_019032.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019032&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:18.672802+08:00",
+    "checked_at": "2026-12-29T16:22:30.867518+08:00",
     "content_sha256": "a96b35592c1d3d79b5b3e85bcb68a63bbda31772222904723a6e35098e50bf2e",
     "status": "collected"
   },
@@ -275,7 +275,7 @@
     "id": "nav_019484",
     "file": "nav_019484.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019484&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:19.185306+08:00",
+    "checked_at": "2026-12-29T16:22:31.099533+08:00",
     "content_sha256": "696b8c0d5b5fa54ab2489f2117004bc3645fdd58d551266d2e060f007b19ce1a",
     "status": "collected"
   },
@@ -283,7 +283,7 @@
     "id": "nav_020254",
     "file": "nav_020254.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=020254&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:19.367506+08:00",
+    "checked_at": "2026-12-29T16:22:31.721865+08:00",
     "content_sha256": "73438629a516a91cd3f7b250b6c5ff85960a4eda1f8e653be4878c0e727a840d",
     "status": "collected"
   },
@@ -291,7 +291,7 @@
     "id": "nav_021180",
     "file": "nav_021180.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021180&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:19.550406+08:00",
+    "checked_at": "2026-12-29T16:22:32.628793+08:00",
     "content_sha256": "9c7ae8367d32d363f15437b5c3b536f7202093c810263b31908d88c8bc6df177",
     "status": "collected"
   },
@@ -299,7 +299,7 @@
     "id": "nav_021277",
     "file": "nav_021277.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021277&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:19.696022+08:00",
+    "checked_at": "2026-12-29T16:22:33.883098+08:00",
     "content_sha256": "afab94ea6a8aae85580410cec0adabc32abad6501b4051a6892c345b28bc8815",
     "status": "collected"
   },
@@ -307,7 +307,7 @@
     "id": "nav_021662",
     "file": "nav_021662.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021662&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:19.924232+08:00",
+    "checked_at": "2026-12-29T16:22:34.163758+08:00",
     "content_sha256": "09e06ea3ad46e801afaa5f28060ccd95892ba4783a7094e30d7b3251da45c2ca",
     "status": "collected"
   },
@@ -315,7 +315,7 @@
     "id": "nav_021902",
     "file": "nav_021902.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021902&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:20.344501+08:00",
+    "checked_at": "2026-12-29T16:22:34.167066+08:00",
     "content_sha256": "82ef4d88700d0ba2ed5ff5fbaaa2ce8c9e040f7fbf4c619bd622121d3f85dd2c",
     "status": "collected"
   },
@@ -323,7 +323,7 @@
     "id": "nav_022184",
     "file": "nav_022184.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022184&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:20.486955+08:00",
+    "checked_at": "2026-12-29T16:22:34.995527+08:00",
     "content_sha256": "4bf3b942bb935dd6159205430a71d753f423f26b99b051dea4b9c285711772f6",
     "status": "collected"
   },
@@ -331,7 +331,7 @@
     "id": "nav_022415",
     "file": "nav_022415.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022415&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:20.739948+08:00",
+    "checked_at": "2026-12-29T16:22:35.247044+08:00",
     "content_sha256": "63d66da6bba1024ce0ef9b9543c66716bdb6b2992a7d1cc51cb702287d3114e5",
     "status": "collected"
   },
@@ -339,7 +339,7 @@
     "id": "nav_022714",
     "file": "nav_022714.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022714&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:20.906049+08:00",
+    "checked_at": "2026-12-29T16:22:35.316852+08:00",
     "content_sha256": "953d3f3876d5e653a6b708752ab22ee0bdb1d12883095c607cba3316a74a38cc",
     "status": "collected"
   },
@@ -347,7 +347,7 @@
     "id": "nav_023875",
     "file": "nav_023875.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=023875&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:21.341131+08:00",
+    "checked_at": "2026-12-29T16:22:36.017432+08:00",
     "content_sha256": "9c23a8b4308a239fbf22763f3b0d083eca159ea356cd3d760bc3af0f4cd7187a",
     "status": "collected"
   },
@@ -355,7 +355,7 @@
     "id": "nav_027170",
     "file": "nav_027170.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=027170&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:21.491767+08:00",
+    "checked_at": "2026-12-29T16:22:36.189279+08:00",
     "content_sha256": "68e93439b2d9cc141bcc9a96ec1fcfd60ab18a00c88b3bf0872269e6df7eb70a",
     "status": "collected"
   },
@@ -363,7 +363,7 @@
     "id": "nav_519697",
     "file": "nav_519697.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=519697&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:22.380900+08:00",
+    "checked_at": "2026-12-29T16:22:36.476943+08:00",
     "content_sha256": "db8c71f21ecc2c7f2937131f6831f40b6f4a49e5223c8f167fbcdfe20014620e",
     "status": "collected"
   },
@@ -371,7 +371,7 @@
     "id": "nav_110020",
     "file": "nav_110020.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=110020&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:22.463545+08:00",
+    "checked_at": "2026-12-29T16:22:37.618846+08:00",
     "content_sha256": "d470faf12b9ec9ccce3a9b06eb11af45c17ad41fa813bc22e79a12f0b71eb7e1",
     "status": "collected"
   },
@@ -379,7 +379,7 @@
     "id": "nav_510300",
     "file": "nav_510300.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510300&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:22.521149+08:00",
+    "checked_at": "2026-12-29T16:22:37.717816+08:00",
     "content_sha256": "21a710f88a0029b394aab67113eff9c55023ad6e69c43016075324135fd9480a",
     "status": "collected"
   },
@@ -387,15 +387,15 @@
     "id": "nav_510880",
     "file": "nav_510880.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510880&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:22.548892+08:00",
-    "content_sha256": "54da13f25c88fff8079111d726bfc246bad37485232298e371b59bf8d6db4d14",
+    "checked_at": "2026-12-29T16:22:38.070221+08:00",
+    "content_sha256": "1b31304ad248c16ca73b97bf7255c9a88afc5f7e3785ffcab9dcbefddeb50f97",
     "status": "collected"
   },
   {
     "id": "nav_512010",
     "file": "nav_512010.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512010&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:22.806723+08:00",
+    "checked_at": "2026-12-29T16:22:39.132002+08:00",
     "content_sha256": "735922d2994a5be197c281f775bb1cec2b0330408813ad70d7c6c205baf29a85",
     "status": "collected"
   },
@@ -403,7 +403,7 @@
     "id": "nav_512400",
     "file": "nav_512400.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512400&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:23.498047+08:00",
+    "checked_at": "2026-12-29T16:22:39.402754+08:00",
     "content_sha256": "d6c1faceb58ded75d3cfc763ae60ca7bed57aaafe12d2d65b8089599a883e19e",
     "status": "collected"
   },
@@ -411,7 +411,7 @@
     "id": "nav_512480",
     "file": "nav_512480.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512480&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:24.051127+08:00",
+    "checked_at": "2026-12-29T16:22:39.911135+08:00",
     "content_sha256": "c3fd3bdbfefe583118aaf95ddeb741af7f0039dd7910ebc3bd14590f9b007b63",
     "status": "collected"
   },
@@ -419,7 +419,7 @@
     "id": "nav_513500",
     "file": "nav_513500.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=513500&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:24.206818+08:00",
+    "checked_at": "2026-12-29T16:22:40.290448+08:00",
     "content_sha256": "1b59f0d9320ea48882b14f1ee3b6d508f0b200c67dda57514c502455d1e7aa4f",
     "status": "collected"
   },
@@ -427,7 +427,7 @@
     "id": "nav_515880",
     "file": "nav_515880.json",
     "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=515880&pageIndex=1&pageSize=5&endDate=2026-12-29",
-    "checked_at": "2026-12-29T15:29:24.517404+08:00",
+    "checked_at": "2026-12-29T16:22:41.159757+08:00",
     "content_sha256": "ed68c472f3a72ffa8de8eec7b9897d7092f7a87db5490af9e25b9abf014c1458",
     "status": "collected"
   },
@@ -435,7 +435,7 @@
     "id": "manager_022415",
     "file": "manager_022415.json",
     "url": "https://fundf10.eastmoney.com/jjjl_022415.html",
-    "checked_at": "2026-12-29T15:29:24.603922+08:00",
+    "checked_at": "2026-12-29T16:22:41.421422+08:00",
     "content_sha256": "747d7c501f4f421dede53491d3b2975cd154b740a1c7e3f13d3f62c658186ee8",
     "status": "collected"
   },
@@ -443,7 +443,7 @@
     "id": "announcements_022415",
     "file": "announcements_022415.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=022415&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:25.011909+08:00",
+    "checked_at": "2026-12-29T16:22:41.440025+08:00",
     "content_sha256": "386d6fa695eeead76577ae05fc366fad70c024a52ac52d2c5208bff7be6a0ffc",
     "status": "collected"
   },
@@ -451,7 +451,7 @@
     "id": "manager_021902",
     "file": "manager_021902.json",
     "url": "https://fundf10.eastmoney.com/jjjl_021902.html",
-    "checked_at": "2026-12-29T15:29:25.082866+08:00",
+    "checked_at": "2026-12-29T16:22:41.463610+08:00",
     "content_sha256": "b564542c67ed629e9eeeaf7c783b26e6cd5649a1be9e74937475a77181e359ae",
     "status": "collected"
   },
@@ -459,7 +459,7 @@
     "id": "announcements_021902",
     "file": "announcements_021902.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=021902&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:25.111838+08:00",
+    "checked_at": "2026-12-29T16:22:42.283856+08:00",
     "content_sha256": "7eeffcfbde28c2f58e3f86e8ad520014d95927229013c88a5201d7b5182e368f",
     "status": "collected"
   },
@@ -467,7 +467,7 @@
     "id": "manager_011066",
     "file": "manager_011066.json",
     "url": "https://fundf10.eastmoney.com/jjjl_011066.html",
-    "checked_at": "2026-12-29T15:29:25.510315+08:00",
+    "checked_at": "2026-12-29T16:22:42.777292+08:00",
     "content_sha256": "c644e2ac328e00b84291c4388c0a2396a6f8b9891c819373d26b37e257a92999",
     "status": "collected"
   },
@@ -475,7 +475,7 @@
     "id": "announcements_011066",
     "file": "announcements_011066.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=011066&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:26.010787+08:00",
+    "checked_at": "2026-12-29T16:22:42.786019+08:00",
     "content_sha256": "95110dd1fdd8831ef086400a512a95380ff41499d40b70f77e5427ee3cfa36bb",
     "status": "collected"
   },
@@ -483,7 +483,7 @@
     "id": "manager_021180",
     "file": "manager_021180.json",
     "url": "https://fundf10.eastmoney.com/jjjl_021180.html",
-    "checked_at": "2026-12-29T15:29:26.132629+08:00",
+    "checked_at": "2026-12-29T16:22:42.982304+08:00",
     "content_sha256": "60a853b2a3ca802f6a97abee1d8e3f6d61def2597d10aab018554123292d5b2d",
     "status": "collected"
   },
@@ -491,7 +491,7 @@
     "id": "announcements_021180",
     "file": "announcements_021180.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=021180&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:26.563367+08:00",
+    "checked_at": "2026-12-29T16:22:43.186040+08:00",
     "content_sha256": "4fda2cea242e49139cd7fe0b31b467df8f4950c35249060531a20d2a72e5039d",
     "status": "collected"
   },
@@ -499,7 +499,7 @@
     "id": "manager_010390",
     "file": "manager_010390.json",
     "url": "https://fundf10.eastmoney.com/jjjl_010390.html",
-    "checked_at": "2026-12-29T15:29:26.653544+08:00",
+    "checked_at": "2026-12-29T16:22:43.669716+08:00",
     "content_sha256": "b0cce4d506ff167c005515a8a30feebcddde5d75208ba4ded7aca92484f44e62",
     "status": "collected"
   },
@@ -507,7 +507,7 @@
     "id": "announcements_010390",
     "file": "announcements_010390.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=010390&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:26.973547+08:00",
+    "checked_at": "2026-12-29T16:22:43.917512+08:00",
     "content_sha256": "0374ba1235472ec1702042b452df5d74ca770d6b54e59c17923b8932662f9d0a",
     "status": "collected"
   },
@@ -515,7 +515,7 @@
     "id": "manager_022714",
     "file": "manager_022714.json",
     "url": "https://fundf10.eastmoney.com/jjjl_022714.html",
-    "checked_at": "2026-12-29T15:29:27.494522+08:00",
+    "checked_at": "2026-12-29T16:22:44.128211+08:00",
     "content_sha256": "bc23cfeb1349883c8fdb543b12d43969a14bc6f1e39106395f162c49a4ca8b1b",
     "status": "collected"
   },
@@ -523,7 +523,7 @@
     "id": "announcements_022714",
     "file": "announcements_022714.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=022714&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:27.559551+08:00",
+    "checked_at": "2026-12-29T16:22:44.752611+08:00",
     "content_sha256": "384748217ed64cbcaeb4fd81edf7354e2004eb9efde88972760c7afb57dd7b79",
     "status": "collected"
   },
@@ -531,7 +531,7 @@
     "id": "manager_519697",
     "file": "manager_519697.json",
     "url": "https://fundf10.eastmoney.com/jjjl_519697.html",
-    "checked_at": "2026-12-29T15:29:27.798995+08:00",
+    "checked_at": "2026-12-29T16:22:45.040283+08:00",
     "content_sha256": "bef53df1e9124a5245f8c6757098608e0ec4e272672a2778adc28c546f85e039",
     "status": "collected"
   },
@@ -539,7 +539,7 @@
     "id": "announcements_519697",
     "file": "announcements_519697.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=519697&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:27.864619+08:00",
+    "checked_at": "2026-12-29T16:22:45.100406+08:00",
     "content_sha256": "28bcf4c5c69c35e5a82b5b4444836d3d2b1946e17880fc066a5f73f6bea1b7a7",
     "status": "collected"
   },
@@ -547,7 +547,7 @@
     "id": "manager_027170",
     "file": "manager_027170.json",
     "url": "https://fundf10.eastmoney.com/jjjl_027170.html",
-    "checked_at": "2026-12-29T15:29:28.462053+08:00",
+    "checked_at": "2026-12-29T16:22:45.923090+08:00",
     "content_sha256": "1f559a398a98c0086bfbc799aa984ed6cce4ccd2a9b2000df6147de646061d0d",
     "status": "collected"
   },
@@ -555,7 +555,7 @@
     "id": "announcements_027170",
     "file": "announcements_027170.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=027170&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:28.470552+08:00",
+    "checked_at": "2026-12-29T16:22:46.043420+08:00",
     "content_sha256": "ac3678938ec055ff37a0bc05a7554596fb47cadf99a6e6a49015db9eb7135bb2",
     "status": "collected"
   },
@@ -563,7 +563,7 @@
     "id": "manager_008270",
     "file": "manager_008270.json",
     "url": "https://fundf10.eastmoney.com/jjjl_008270.html",
-    "checked_at": "2026-12-29T15:29:28.588218+08:00",
+    "checked_at": "2026-12-29T16:22:46.901346+08:00",
     "content_sha256": "4dbfc7f1a471913aa875bf68a35f1fb92472ebd57818d68d4421ea76451d87ad",
     "status": "collected"
   },
@@ -571,7 +571,7 @@
     "id": "announcements_008270",
     "file": "announcements_008270.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=008270&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:28.887328+08:00",
+    "checked_at": "2026-12-29T16:22:47.346646+08:00",
     "content_sha256": "cde242a093861ba83750476c08ee73d482cd398e5c358e938bc4e99c32134a6c",
     "status": "collected"
   },
@@ -579,7 +579,7 @@
     "id": "manager_019032",
     "file": "manager_019032.json",
     "url": "https://fundf10.eastmoney.com/jjjl_019032.html",
-    "checked_at": "2026-12-29T15:29:28.888486+08:00",
+    "checked_at": "2026-12-29T16:22:47.784370+08:00",
     "content_sha256": "6f7d2124c61e4c2cb2b9459597b95d47ddf40ea86c61774447cc57f9b2d95634",
     "status": "collected"
   },
@@ -587,7 +587,7 @@
     "id": "announcements_019032",
     "file": "announcements_019032.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=019032&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:29.609082+08:00",
+    "checked_at": "2026-12-29T16:22:48.174398+08:00",
     "content_sha256": "150e0b6e8f20c18df55a92cd330b7579bd8d54f80ddd9428597a974466b4ee26",
     "status": "collected"
   },
@@ -595,7 +595,7 @@
     "id": "manager_017787",
     "file": "manager_017787.json",
     "url": "https://fundf10.eastmoney.com/jjjl_017787.html",
-    "checked_at": "2026-12-29T15:29:29.610063+08:00",
+    "checked_at": "2026-12-29T16:22:48.234937+08:00",
     "content_sha256": "d1bae4ef1b14974f63aa61c681f83ffea71bf7ba4daf9b2d7ba744648fd68e97",
     "status": "collected"
   },
@@ -603,7 +603,7 @@
     "id": "announcements_017787",
     "file": "announcements_017787.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=017787&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:29.704672+08:00",
+    "checked_at": "2026-12-29T16:22:48.706380+08:00",
     "content_sha256": "343a10067d193e21f35e0a1ac1bbf100278e84b87fc5afbe53327735aa071961",
     "status": "collected"
   },
@@ -611,7 +611,7 @@
     "id": "manager_020254",
     "file": "manager_020254.json",
     "url": "https://fundf10.eastmoney.com/jjjl_020254.html",
-    "checked_at": "2026-12-29T15:29:30.335093+08:00",
+    "checked_at": "2026-12-29T16:22:49.073195+08:00",
     "content_sha256": "3dc5a6d789725c8b83b14a687a1b7c73ac3a0ecabcf577e373ac433bcd246b49",
     "status": "collected"
   },
@@ -619,7 +619,7 @@
     "id": "announcements_020254",
     "file": "announcements_020254.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=020254&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:30.557155+08:00",
+    "checked_at": "2026-12-29T16:22:49.182344+08:00",
     "content_sha256": "42816d0832827dce8b41b87e2a473eff67eb446658739a5f32af166471557d69",
     "status": "collected"
   },
@@ -627,7 +627,7 @@
     "id": "manager_012817",
     "file": "manager_012817.json",
     "url": "https://fundf10.eastmoney.com/jjjl_012817.html",
-    "checked_at": "2026-12-29T15:29:30.648533+08:00",
+    "checked_at": "2026-12-29T16:22:49.594696+08:00",
     "content_sha256": "3ed309428adfaec748c9e6d27ed181c6487df9706c002fe4bdb3b70f4d85e499",
     "status": "collected"
   },
@@ -635,7 +635,7 @@
     "id": "announcements_012817",
     "file": "announcements_012817.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=012817&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:30.671257+08:00",
+    "checked_at": "2026-12-29T16:22:49.951826+08:00",
     "content_sha256": "cd705ebe706f8b057a9596eba19f74b98501400efdc4381dcc388cd3ba053cf4",
     "status": "collected"
   },
@@ -643,7 +643,7 @@
     "id": "manager_011370",
     "file": "manager_011370.json",
     "url": "https://fundf10.eastmoney.com/jjjl_011370.html",
-    "checked_at": "2026-12-29T15:29:30.674393+08:00",
+    "checked_at": "2026-12-29T16:22:50.043673+08:00",
     "content_sha256": "f0b720a1f89c13e26851c376eb3f4e427ef9d60a77e506be7032f938ec3a826c",
     "status": "collected"
   },
@@ -651,7 +651,7 @@
     "id": "announcements_011370",
     "file": "announcements_011370.json",
     "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=011370&pageIndex=1&pageSize=20&type=0",
-    "checked_at": "2026-12-29T15:29:31.321263+08:00",
+    "checked_at": "2026-12-29T16:22:50.432177+08:00",
     "content_sha256": "3b69e2009e9eb401a29faceaf1a07fabfb019f07e234530bd8321c3d51ad293a",
     "status": "collected"
   }

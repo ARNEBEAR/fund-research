@@ -8,7 +8,7 @@
   "code": "519697",
   "product_kind": "fund",
   "status": "collected",
-  "checked_at": "2026-12-29T15:29:22.380900+08:00",
+  "checked_at": "2026-12-29T16:22:36.476943+08:00",
   "publication_date": "2026-12-28",
   "date_candidates": [],
   "content_sha256": "db8c71f21ecc2c7f2937131f6831f40b6f4a49e5223c8f167fbcdfe20014620e",
@@ -19,7 +19,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "nav_519697",
-    "checked_at": "2026-12-29T15:29:22.380900+08:00",
+    "checked_at": "2026-12-29T16:22:36.476943+08:00",
     "publication_date": "2026-12-28",
     "content_sha256": "db8c71f21ecc2c7f2937131f6831f40b6f4a49e5223c8f167fbcdfe20014620e",
     "status": "collected",
@@ -58,5 +58,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }
