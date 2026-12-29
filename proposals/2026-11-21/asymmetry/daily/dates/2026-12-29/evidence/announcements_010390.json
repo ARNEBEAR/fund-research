@@ -1,0 +1,49 @@
+{
+  "id": "announcements_010390",
+  "name": "易方达科益C disclosures",
+  "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=010390&pageIndex=1&pageSize=20&type=0",
+  "kind": "announcements",
+  "group": "announcements",
+  "family": "manager_010390",
+  "code": "010390",
+  "status": "collected",
+  "checked_at": "2026-12-29T15:29:26.973547+08:00",
+  "publication_date": null,
+  "date_candidates": [],
+  "content_sha256": "0374ba1235472ec1702042b452df5d74ca770d6b54e59c17923b8932662f9d0a",
+  "excerpt": "",
+  "http_status": 200,
+  "error": null,
+  "fact_reverified": false,
+  "requires_independent_review": true,
+  "last_success": {
+    "id": "announcements_010390",
+    "checked_at": "2026-12-29T15:29:26.973547+08:00",
+    "publication_date": null,
+    "content_sha256": "0374ba1235472ec1702042b452df5d74ca770d6b54e59c17923b8932662f9d0a",
+    "status": "collected",
+    "announcements": {
+      "items": [],
+      "records_returned": 20,
+      "api_total_count": 507,
+      "window": "first 20 announcements only; older or omitted pages are not reviewed",
+      "excluded_future_count": 0,
+      "fact_reverified": false
+    },
+    "date_candidates": [],
+    "excerpt": ""
+  },
+  "stale": false,
+  "bytes": 5987,
+  "final_url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=010390&pageIndex=1&pageSize=20&type=0",
+  "announcements": {
+    "items": [],
+    "records_returned": 20,
+    "api_total_count": 507,
+    "window": "first 20 announcements only; older or omitted pages are not reviewed",
+    "excluded_future_count": 0,
+    "fact_reverified": false
+  },
+  "attempted": true,
+  "change_status": "changed"
+}
