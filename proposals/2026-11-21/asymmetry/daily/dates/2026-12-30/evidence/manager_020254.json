@@ -7,7 +7,7 @@
   "family": "manager_020254",
   "code": "020254",
   "status": "collected",
-  "checked_at": "2026-12-30T14:54:01.071201+08:00",
+  "checked_at": "2026-12-30T15:56:54.389121+08:00",
   "publication_date": "2023-12-13",
   "date_candidates": [],
   "content_sha256": "bd19161ce41407db00cbde3ffdf9a17366e89377ce68864296ababac6167e63b",
@@ -18,7 +18,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_020254",
-    "checked_at": "2026-12-30T14:54:01.071201+08:00",
+    "checked_at": "2026-12-30T15:56:54.389121+08:00",
     "publication_date": "2023-12-13",
     "content_sha256": "bd19161ce41407db00cbde3ffdf9a17366e89377ce68864296ababac6167e63b",
     "status": "collected",
@@ -85,5 +85,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }

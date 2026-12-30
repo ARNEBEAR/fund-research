@@ -7,10 +7,10 @@
   "family": "manager_012817",
   "code": "012817",
   "status": "collected",
-  "checked_at": "2026-12-30T14:54:01.496002+08:00",
+  "checked_at": "2026-12-30T15:56:55.609012+08:00",
   "publication_date": "2022-01-21",
   "date_candidates": [],
-  "content_sha256": "dcb73cabd0a90a1dc1a208f2da87337cf230d61ef27c60ab78d6cb5812a08d01",
+  "content_sha256": "1e34866ba2aff0d569103a74ec1bab56e17e5d4b4cf56fb59bc2d4c787b675ba",
   "excerpt": "",
   "http_status": 200,
   "error": null,
@@ -18,9 +18,9 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_012817",
-    "checked_at": "2026-12-30T14:54:01.496002+08:00",
+    "checked_at": "2026-12-30T15:56:55.609012+08:00",
     "publication_date": "2022-01-21",
-    "content_sha256": "dcb73cabd0a90a1dc1a208f2da87337cf230d61ef27c60ab78d6cb5812a08d01",
+    "content_sha256": "1e34866ba2aff0d569103a74ec1bab56e17e5d4b4cf56fb59bc2d4c787b675ba",
     "status": "collected",
     "manager": {
       "appointments": [

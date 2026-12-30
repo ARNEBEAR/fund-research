@@ -7,7 +7,7 @@
   "family": "manager_519697",
   "code": "519697",
   "status": "collected",
-  "checked_at": "2026-12-30T14:53:58.943434+08:00",
+  "checked_at": "2026-12-30T15:56:48.607241+08:00",
   "publication_date": "2026-10-27",
   "date_candidates": [
     {
@@ -39,14 +39,9 @@
       "title": "交银施罗德基金管理有限公司旗下部分基金2026年第二季度报告提示性公告",
       "url": "https://fund.eastmoney.com/gonggao/519697,AN202607201827126342.html",
       "publication_date": "2026-07-20"
-    },
-    {
-      "title": "交银施罗德优势行业灵活配置混合型证券投资基金2026年第1季度报告",
-      "url": "https://fund.eastmoney.com/gonggao/519697,AN202604211821365040.html",
-      "publication_date": "2026-04-21"
     }
   ],
-  "content_sha256": "28bcf4c5c69c35e5a82b5b4444836d3d2b1946e17880fc066a5f73f6bea1b7a7",
+  "content_sha256": "23af353a6a9650b054f5c638634c084b6c08111657db562b0e53584ca8b1529e",
   "excerpt": "",
   "http_status": 200,
   "error": null,
@@ -54,9 +49,9 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "announcements_519697",
-    "checked_at": "2026-12-30T14:53:58.943434+08:00",
+    "checked_at": "2026-12-30T15:56:48.607241+08:00",
     "publication_date": "2026-10-27",
-    "content_sha256": "28bcf4c5c69c35e5a82b5b4444836d3d2b1946e17880fc066a5f73f6bea1b7a7",
+    "content_sha256": "23af353a6a9650b054f5c638634c084b6c08111657db562b0e53584ca8b1529e",
     "status": "collected",
     "announcements": {
       "items": [
@@ -119,20 +114,10 @@
           "body_reviewed": false,
           "requires_independent_review": true,
           "new_since_independent_review": false
-        },
-        {
-          "id": "AN202604211821365040",
-          "title": "交银施罗德优势行业灵活配置混合型证券投资基金2026年第1季度报告",
-          "publication_date": "2026-04-21",
-          "kind": "periodic_report",
-          "url": "https://fund.eastmoney.com/gonggao/519697,AN202604211821365040.html",
-          "body_reviewed": false,
-          "requires_independent_review": true,
-          "new_since_independent_review": false
         }
       ],
       "records_returned": 20,
-      "api_total_count": 771,
+      "api_total_count": 772,
       "window": "first 20 announcements only; older or omitted pages are not reviewed",
       "excluded_future_count": 0,
       "fact_reverified": false
@@ -167,17 +152,12 @@
         "title": "交银施罗德基金管理有限公司旗下部分基金2026年第二季度报告提示性公告",
         "url": "https://fund.eastmoney.com/gonggao/519697,AN202607201827126342.html",
         "publication_date": "2026-07-20"
-      },
-      {
-        "title": "交银施罗德优势行业灵活配置混合型证券投资基金2026年第1季度报告",
-        "url": "https://fund.eastmoney.com/gonggao/519697,AN202604211821365040.html",
-        "publication_date": "2026-04-21"
       }
     ],
     "excerpt": ""
   },
   "stale": false,
-  "bytes": 5873,
+  "bytes": 5886,
   "final_url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=519697&pageIndex=1&pageSize=20&type=0",
   "announcements": {
     "items": [
@@ -240,24 +220,14 @@
         "body_reviewed": false,
         "requires_independent_review": true,
         "new_since_independent_review": false
-      },
-      {
-        "id": "AN202604211821365040",
-        "title": "交银施罗德优势行业灵活配置混合型证券投资基金2026年第1季度报告",
-        "publication_date": "2026-04-21",
-        "kind": "periodic_report",
-        "url": "https://fund.eastmoney.com/gonggao/519697,AN202604211821365040.html",
-        "body_reviewed": false,
-        "requires_independent_review": true,
-        "new_since_independent_review": false
       }
     ],
     "records_returned": 20,
-    "api_total_count": 771,
+    "api_total_count": 772,
     "window": "first 20 announcements only; older or omitted pages are not reviewed",
     "excluded_future_count": 0,
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "unchanged bytes; not reverified"
+  "change_status": "changed"
 }
