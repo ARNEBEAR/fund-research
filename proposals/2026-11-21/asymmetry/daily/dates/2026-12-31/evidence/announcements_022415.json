@@ -1,0 +1,113 @@
+{
+  "id": "announcements_022415",
+  "name": "前海开源国企精选C disclosures",
+  "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=022415&pageIndex=1&pageSize=20&type=0",
+  "kind": "announcements",
+  "group": "announcements",
+  "family": "manager_022415",
+  "code": "022415",
+  "status": "collected",
+  "checked_at": "2026-12-31T14:54:10.651186+08:00",
+  "publication_date": "2026-10-27",
+  "date_candidates": [
+    {
+      "title": "前海开源基金管理有限公司旗下部分基金2026年第三季度报告提示性公告",
+      "url": "https://fund.eastmoney.com/gonggao/022415,AN202610301831251690.html",
+      "publication_date": "2026-10-27"
+    },
+    {
+      "title": "前海开源国企精选混合型发起式证券投资基金2026年第3季度报告",
+      "url": "https://fund.eastmoney.com/gonggao/022415,AN202610271830981947.html",
+      "publication_date": "2026-10-27"
+    }
+  ],
+  "content_sha256": "1f2a102f81391bfefc4563175c12c78f2d31875239ab188a217a60983575e28b",
+  "excerpt": "",
+  "http_status": 200,
+  "error": null,
+  "fact_reverified": false,
+  "requires_independent_review": true,
+  "last_success": {
+    "id": "announcements_022415",
+    "checked_at": "2026-12-31T14:54:10.651186+08:00",
+    "publication_date": "2026-10-27",
+    "content_sha256": "1f2a102f81391bfefc4563175c12c78f2d31875239ab188a217a60983575e28b",
+    "status": "collected",
+    "announcements": {
+      "items": [
+        {
+          "id": "AN202610301831251690",
+          "title": "前海开源基金管理有限公司旗下部分基金2026年第三季度报告提示性公告",
+          "publication_date": "2026-10-27",
+          "kind": "periodic_report",
+          "url": "https://fund.eastmoney.com/gonggao/022415,AN202610301831251690.html",
+          "body_reviewed": false,
+          "requires_independent_review": true,
+          "new_since_independent_review": false
+        },
+        {
+          "id": "AN202610271830981947",
+          "title": "前海开源国企精选混合型发起式证券投资基金2026年第3季度报告",
+          "publication_date": "2026-10-27",
+          "kind": "periodic_report",
+          "url": "https://fund.eastmoney.com/gonggao/022415,AN202610271830981947.html",
+          "body_reviewed": false,
+          "requires_independent_review": true,
+          "new_since_independent_review": false
+        }
+      ],
+      "records_returned": 20,
+      "api_total_count": 117,
+      "window": "first 20 announcements only; older or omitted pages are not reviewed",
+      "excluded_future_count": 0,
+      "fact_reverified": false
+    },
+    "date_candidates": [
+      {
+        "title": "前海开源基金管理有限公司旗下部分基金2026年第三季度报告提示性公告",
+        "url": "https://fund.eastmoney.com/gonggao/022415,AN202610301831251690.html",
+        "publication_date": "2026-10-27"
+      },
+      {
+        "title": "前海开源国企精选混合型发起式证券投资基金2026年第3季度报告",
+        "url": "https://fund.eastmoney.com/gonggao/022415,AN202610271830981947.html",
+        "publication_date": "2026-10-27"
+      }
+    ],
+    "excerpt": ""
+  },
+  "stale": false,
+  "bytes": 6513,
+  "final_url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=022415&pageIndex=1&pageSize=20&type=0",
+  "announcements": {
+    "items": [
+      {
+        "id": "AN202610301831251690",
+        "title": "前海开源基金管理有限公司旗下部分基金2026年第三季度报告提示性公告",
+        "publication_date": "2026-10-27",
+        "kind": "periodic_report",
+        "url": "https://fund.eastmoney.com/gonggao/022415,AN202610301831251690.html",
+        "body_reviewed": false,
+        "requires_independent_review": true,
+        "new_since_independent_review": false
+      },
+      {
+        "id": "AN202610271830981947",
+        "title": "前海开源国企精选混合型发起式证券投资基金2026年第3季度报告",
+        "publication_date": "2026-10-27",
+        "kind": "periodic_report",
+        "url": "https://fund.eastmoney.com/gonggao/022415,AN202610271830981947.html",
+        "body_reviewed": false,
+        "requires_independent_review": true,
+        "new_since_independent_review": false
+      }
+    ],
+    "records_returned": 20,
+    "api_total_count": 117,
+    "window": "first 20 announcements only; older or omitted pages are not reviewed",
+    "excluded_future_count": 0,
+    "fact_reverified": false
+  },
+  "attempted": true,
+  "change_status": "changed"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "announcements_027170",
+  "name": "交银环球精选C disclosures",
+  "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=027170&pageIndex=1&pageSize=20&type=0",
+  "kind": "announcements",
+  "group": "announcements",
+  "family": "manager_027170",
+  "code": "027170",
+  "status": "collected",
+  "checked_at": "2026-12-31T14:54:13.688596+08:00",
+  "publication_date": null,
+  "date_candidates": [],
+  "content_sha256": "d637f0456d3efed8e391b44cd27fe2742aa529f8026a292516a223b8ccd00ff0",
+  "excerpt": "",
+  "http_status": 200,
+  "error": null,
+  "fact_reverified": false,
+  "requires_independent_review": true,
+  "last_success": {
+    "id": "announcements_027170",
+    "checked_at": "2026-12-31T14:54:13.688596+08:00",
+    "publication_date": null,
+    "content_sha256": "d637f0456d3efed8e391b44cd27fe2742aa529f8026a292516a223b8ccd00ff0",
+    "status": "collected",
+    "announcements": {
+      "items": [],
+      "records_returned": 20,
+      "api_total_count": 47,
+      "window": "first 20 announcements only; older or omitted pages are not reviewed",
+      "excluded_future_count": 0,
+      "fact_reverified": false
+    },
+    "date_candidates": [],
+    "excerpt": ""
+  },
+  "stale": false,
+  "bytes": 6177,
+  "final_url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=027170&pageIndex=1&pageSize=20&type=0",
+  "announcements": {
+    "items": [],
+    "records_returned": 20,
+    "api_total_count": 47,
+    "window": "first 20 announcements only; older or omitted pages are not reviewed",
+    "excluded_future_count": 0,
+    "fact_reverified": false
+  },
+  "attempted": true,
+  "change_status": "changed"
+}
