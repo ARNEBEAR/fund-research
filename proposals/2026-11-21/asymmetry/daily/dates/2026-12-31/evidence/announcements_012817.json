@@ -7,7 +7,7 @@
   "family": "manager_012817",
   "code": "012817",
   "status": "collected",
-  "checked_at": "2026-12-31T14:54:16.561809+08:00",
+  "checked_at": "2026-12-31T15:59:12.536515+08:00",
   "publication_date": "2026-10-27",
   "date_candidates": [
     {
@@ -34,7 +34,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "announcements_012817",
-    "checked_at": "2026-12-31T14:54:16.561809+08:00",
+    "checked_at": "2026-12-31T15:59:12.536515+08:00",
     "publication_date": "2026-10-27",
     "content_sha256": "80cc8b5328d35172502b6c1fa7edbc780d33d75ec70515ee9aedf2c3ec3e15c4",
     "status": "collected",
@@ -139,5 +139,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }

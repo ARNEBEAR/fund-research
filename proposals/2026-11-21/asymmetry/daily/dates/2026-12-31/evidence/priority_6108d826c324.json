@@ -7,7 +7,7 @@
   "group": "macro_market",
   "scope": "configured current public source",
   "status": "collected",
-  "checked_at": "2026-12-31T14:53:56.998441+08:00",
+  "checked_at": "2026-12-31T15:58:49.396321+08:00",
   "publication_date": null,
   "date_candidates": [],
   "content_sha256": "908a6fde4c45ed34b527240b3eeae96717b33d3e6409acf45f856ab0b7131961",
@@ -18,7 +18,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "priority_6108d826c324",
-    "checked_at": "2026-12-31T14:53:56.998441+08:00",
+    "checked_at": "2026-12-31T15:58:49.396321+08:00",
     "publication_date": null,
     "content_sha256": "908a6fde4c45ed34b527240b3eeae96717b33d3e6409acf45f856ab0b7131961",
     "status": "collected",
@@ -32,5 +32,5 @@
   "excerpt_scope": "freshly retrieved index visible text only; linked bodies not reviewed",
   "excluded_future_count": 0,
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }
