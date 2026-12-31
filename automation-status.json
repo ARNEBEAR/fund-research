@@ -1,8 +1,8 @@
 {
   "schedule": "每日08:20；09:20补偿重试，同日首次成功后冻结",
   "timezone": "Asia/Shanghai",
-  "attempted_at": "2026-12-30T15:55:47.324418+08:00",
-  "last_success": "2026-12-30",
+  "attempted_at": "2026-12-31T14:51:38.516312+08:00",
+  "last_success": "2026-12-31",
   "workflow": "https://github.com/ARNEBEAR/fund-research/actions/workflows/daily-research.yml",
-  "state": "current_date_frozen"
+  "state": "generated_and_verified"
 }
