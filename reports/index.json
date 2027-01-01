@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "path": "reports/2027-01-01/",
+    "title": "目标组合 · 最新判断与条件赔率",
+    "type": "target_portfolio_review",
+    "nav_cutoff": "2026-12-31",
+    "revision": 1,
+    "html_sha256": "c1f80fd3259069a946b796c3b79ab820f6ffc00ad3523719c9cb58f8d4d34d0d"
+  },
+  {
     "date": "2026-12-31",
     "path": "reports/2026-12-31/",
     "title": "目标组合 · 最新判断与条件赔率",
