@@ -6,21 +6,21 @@
   "group": "manager",
   "family": "manager_519697",
   "code": "519697",
-  "status": "failed",
-  "checked_at": "2027-01-01T15:20:25.382714+08:00",
-  "publication_date": null,
+  "status": "collected",
+  "checked_at": "2027-01-01T16:24:22.591660+08:00",
+  "publication_date": "2015-07-11",
   "date_candidates": [],
-  "content_sha256": null,
+  "content_sha256": "684e9e6e5fbd806aa355832183ecd7c37de4912638c220926c2b5af3855c0a9b",
   "excerpt": "",
-  "http_status": null,
-  "error": "URLError",
+  "http_status": 200,
+  "error": null,
   "fact_reverified": false,
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_519697",
-    "checked_at": "2026-12-31T15:59:07.915506+08:00",
+    "checked_at": "2027-01-01T16:24:22.591660+08:00",
     "publication_date": "2015-07-11",
-    "content_sha256": "c5547d7aff886b006ac950b0286eb9e1012b68a19fe5986d039e6a15a63df2d8",
+    "content_sha256": "684e9e6e5fbd806aa355832183ecd7c37de4912638c220926c2b5af3855c0a9b",
     "status": "collected",
     "manager": {
       "appointments": [
@@ -70,7 +70,54 @@
     "date_candidates": [],
     "excerpt": ""
   },
-  "stale": true,
+  "stale": false,
+  "bytes": 45110,
+  "final_url": "https://fundf10.eastmoney.com/jjjl_519697.html",
+  "manager": {
+    "appointments": [
+      {
+        "start_date": "2015-07-11",
+        "end_date": null,
+        "managers": [
+          "何帅"
+        ],
+        "end_marker": "至今"
+      },
+      {
+        "start_date": "2015-07-09",
+        "end_date": "2015-07-10",
+        "managers": [
+          "何帅",
+          "张迎军"
+        ],
+        "end_marker": "2015-07-10"
+      },
+      {
+        "start_date": "2009-01-21",
+        "end_date": "2015-07-08",
+        "managers": [
+          "张迎军"
+        ],
+        "end_marker": "2015-07-08"
+      }
+    ],
+    "current_appointments": [
+      {
+        "start_date": "2015-07-11",
+        "end_date": null,
+        "managers": [
+          "何帅"
+        ],
+        "end_marker": "至今"
+      }
+    ],
+    "current_managers": [
+      "何帅"
+    ],
+    "appointment_signature": "db2ac5f9c17fcb2b21326313fb27444af85c32f97789bf280882f5ec337ba6ff",
+    "excluded_future_count": 0,
+    "fact_reverified": false
+  },
   "attempted": true,
   "change_status": "first observation or unavailable"
 }
