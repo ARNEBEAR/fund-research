@@ -8,10 +8,10 @@
   "code": "021662",
   "product_kind": "fund",
   "status": "collected",
-  "checked_at": "2027-01-02T14:50:58.909211+08:00",
+  "checked_at": "2027-01-02T15:46:58.724953+08:00",
   "publication_date": "2026-12-30",
   "date_candidates": [],
-  "content_sha256": "72e84d38a6c3cbf7bf2e8fe1e9e5c292d2c5fb77769c468914fb040e339b9d6c",
+  "content_sha256": "5fd03c61b9a742e824ab8a03a1cf37764ce772d1b868513babefd0f59c162493",
   "excerpt": "021662 unit NAV 2.0451 on 2026-12-30",
   "http_status": 200,
   "error": null,
@@ -19,9 +19,9 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "nav_021662",
-    "checked_at": "2027-01-02T14:50:58.909211+08:00",
+    "checked_at": "2027-01-02T15:46:58.724953+08:00",
     "publication_date": "2026-12-30",
-    "content_sha256": "72e84d38a6c3cbf7bf2e8fe1e9e5c292d2c5fb77769c468914fb040e339b9d6c",
+    "content_sha256": "5fd03c61b9a742e824ab8a03a1cf37764ce772d1b868513babefd0f59c162493",
     "status": "collected",
     "nav": {
       "code": "021662",
@@ -58,5 +58,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "unchanged bytes; not reverified"
+  "change_status": "changed"
 }

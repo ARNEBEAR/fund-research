@@ -7,7 +7,7 @@
   "family": "manager_020254",
   "code": "020254",
   "status": "collected",
-  "checked_at": "2027-01-02T14:51:11.520690+08:00",
+  "checked_at": "2027-01-02T15:47:11.116688+08:00",
   "publication_date": "2026-10-26",
   "date_candidates": [
     {
@@ -29,7 +29,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "announcements_020254",
-    "checked_at": "2027-01-02T14:51:11.520690+08:00",
+    "checked_at": "2027-01-02T15:47:11.116688+08:00",
     "publication_date": "2026-10-26",
     "content_sha256": "2cb22fa07a04ee57fee4c2eb23c3d4386e779a17902b67d717a9df9d4cbf4d87",
     "status": "collected",

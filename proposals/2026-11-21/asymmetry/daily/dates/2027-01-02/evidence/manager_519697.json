@@ -7,7 +7,7 @@
   "family": "manager_519697",
   "code": "519697",
   "status": "collected",
-  "checked_at": "2027-01-02T14:51:09.176518+08:00",
+  "checked_at": "2027-01-02T15:47:07.549853+08:00",
   "publication_date": "2015-07-11",
   "date_candidates": [],
   "content_sha256": "d15dd62b6f98bbdce3fd08b5660fed151dead4ac51527b053dd5ccf917cb7293",
@@ -18,7 +18,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_519697",
-    "checked_at": "2027-01-02T14:51:09.176518+08:00",
+    "checked_at": "2027-01-02T15:47:07.549853+08:00",
     "publication_date": "2015-07-11",
     "content_sha256": "d15dd62b6f98bbdce3fd08b5660fed151dead4ac51527b053dd5ccf917cb7293",
     "status": "collected",
@@ -119,5 +119,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "changed"
+  "change_status": "unchanged bytes; not reverified"
 }

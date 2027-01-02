@@ -8,7 +8,7 @@
   "code": "001076",
   "product_kind": "fund",
   "status": "collected",
-  "checked_at": "2027-01-02T14:50:49.475861+08:00",
+  "checked_at": "2027-01-02T15:46:48.369937+08:00",
   "publication_date": "2026-12-31",
   "date_candidates": [],
   "content_sha256": "9f61e8cc854bb4c20c3ae6c67a17c1396e2e5ab16ab3ea8954a99aeba8dcabbc",
@@ -19,7 +19,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "nav_001076",
-    "checked_at": "2027-01-02T14:50:49.475861+08:00",
+    "checked_at": "2027-01-02T15:46:48.369937+08:00",
     "publication_date": "2026-12-31",
     "content_sha256": "9f61e8cc854bb4c20c3ae6c67a17c1396e2e5ab16ab3ea8954a99aeba8dcabbc",
     "status": "collected",

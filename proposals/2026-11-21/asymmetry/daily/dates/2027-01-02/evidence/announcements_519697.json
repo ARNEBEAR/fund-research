@@ -7,7 +7,7 @@
   "family": "manager_519697",
   "code": "519697",
   "status": "collected",
-  "checked_at": "2027-01-02T14:51:09.202554+08:00",
+  "checked_at": "2027-01-02T15:47:08.063646+08:00",
   "publication_date": "2026-10-27",
   "date_candidates": [
     {
@@ -49,7 +49,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "announcements_519697",
-    "checked_at": "2027-01-02T14:51:09.202554+08:00",
+    "checked_at": "2027-01-02T15:47:08.063646+08:00",
     "publication_date": "2026-10-27",
     "content_sha256": "e6912c7566881ad5b415d7b8fb4fb1e4494ea8d86bbe763db7a77e8a4ed78cef",
     "status": "collected",

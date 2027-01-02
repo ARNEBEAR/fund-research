@@ -7,7 +7,7 @@
   "family": "manager_022415",
   "code": "022415",
   "status": "collected",
-  "checked_at": "2027-01-02T14:51:05.130539+08:00",
+  "checked_at": "2027-01-02T15:47:04.020729+08:00",
   "publication_date": "2024-12-06",
   "date_candidates": [],
   "content_sha256": "59f3e19ec6f05d7ae762965e4e4e89e10d140a3c0ec2e371228b29c616b8fe01",
@@ -18,7 +18,7 @@
   "requires_independent_review": true,
   "last_success": {
     "id": "manager_022415",
-    "checked_at": "2027-01-02T14:51:05.130539+08:00",
+    "checked_at": "2027-01-02T15:47:04.020729+08:00",
     "publication_date": "2024-12-06",
     "content_sha256": "59f3e19ec6f05d7ae762965e4e4e89e10d140a3c0ec2e371228b29c616b8fe01",
     "status": "collected",
@@ -85,5 +85,5 @@
     "fact_reverified": false
   },
   "attempted": true,
-  "change_status": "first observation or unavailable"
+  "change_status": "unchanged bytes; not reverified"
 }
