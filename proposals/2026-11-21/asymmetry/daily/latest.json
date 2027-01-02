@@ -1,10 +1,11 @@
 {
   "schema_version": "asymmetry-daily-evidence/1",
-  "asof": "2027-01-01",
-  "checked_at": "2027-01-01T16:24:42.099412+08:00",
-  "verified_on": "2027-01-01",
+  "asof": "2027-01-02",
+  "checked_at": "2027-01-02T14:51:13.998371+08:00",
+  "verified_on": "2027-01-02",
   "source_dates": [
     "2015-07-11",
+    "2019-12-30",
     "2020-12-25",
     "2022-01-21",
     "2023-01-17",
@@ -14,7 +15,9 @@
     "2024-07-25",
     "2024-08-28",
     "2024-11-27",
+    "2024-12-06",
     "2025-03-04",
+    "2026-05-29",
     "2026-10-21",
     "2026-10-26",
     "2026-10-27",
@@ -35,14 +38,14 @@
   "independent_review_complete": false,
   "input_fingerprints": {
     "research_data": "f36d9ef68755dc9ad06e1bd98a734f22a471e0a86f73148e9e9dd8484fa555d0",
-    "site": "20ada18f4a10e78554fe7de25bef57323c7470c3ae541ad49591bbe815372d3f",
+    "site": "c3b61117fa8e4a3a7ebf66ffe48c0fe296c28b828eeb22593ef0530de81d9c48",
     "collector_code": "4445b2fcc01a45fef680a03e15cb9334a9da77aeec817ff5634a75688f6d713e",
     "verifier_code": "3ab676c24461c3f76ddea38e8630755e0db23736877f231f1837f04b529ab712",
-    "intel_schema_reference": "fbee723d4268a245cf913a50cabee8db040aeddbbb3fef3816575fba247f48fc",
+    "intel_schema_reference": "864450530dd4a28ee35e1b045a3eb84e26d6813f4685368c7902d380e67bef79",
     "daily_source_priority_config": "16121a2f8f2a860cd3feb617cf06518a52f8f49818f6cc82017b11550e08e8bb",
     "daily_review_policy": "ad7ed9e1d877f4d0330b4584b88653ca77639837adc2a7e88a18fa90d701ae47"
   },
-  "intel_schema_reference_date": "2027-01-01",
+  "intel_schema_reference_date": "2027-01-02",
   "original_report": "../../../index.html",
   "navLatest": [
     {
@@ -53,16 +56,16 @@
       "date": "2026-12-31",
       "unit_nav": 3.279,
       "cumulative_nav": 3.439,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:02.471724+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=001076&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:49.475861+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=001076&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_001076",
       "last_success": {
         "id": "nav_001076",
-        "checked_at": "2027-01-01T16:24:02.471724+08:00",
+        "checked_at": "2027-01-02T14:50:49.475861+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "9f61e8cc854bb4c20c3ae6c67a17c1396e2e5ab16ab3ea8954a99aeba8dcabbc",
         "status": "collected",
@@ -94,16 +97,16 @@
       "date": "2026-12-31",
       "unit_nav": 2.06,
       "cumulative_nav": 2.175,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:02.505126+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002051&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:49.934641+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002051&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_002051",
       "last_success": {
         "id": "nav_002051",
-        "checked_at": "2027-01-01T16:24:02.505126+08:00",
+        "checked_at": "2027-01-02T14:50:49.934641+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "ad444ccb687c2bf694fd27e3d0497818d658cad9807318adec0ad6be38c7e298",
         "status": "collected",
@@ -135,16 +138,16 @@
       "date": "2026-12-31",
       "unit_nav": 2.278,
       "cumulative_nav": 2.328,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:03.279393+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002244&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:50.710292+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002244&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_002244",
       "last_success": {
         "id": "nav_002244",
-        "checked_at": "2027-01-01T16:24:03.279393+08:00",
+        "checked_at": "2027-01-02T14:50:50.710292+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "58112de5567427c1d617b43c4dac625e36a6c4b25453f8421a83badc95601ae4",
         "status": "collected",
@@ -176,16 +179,16 @@
       "date": "2026-12-31",
       "unit_nav": 3.625,
       "cumulative_nav": 3.8653,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:03.545994+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002943&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:50.971961+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002943&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_002943",
       "last_success": {
         "id": "nav_002943",
-        "checked_at": "2027-01-01T16:24:03.545994+08:00",
+        "checked_at": "2027-01-02T14:50:50.971961+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "e8a62c6c67e6ef68628022a8a24ce4c86f387240bebd419c63b4f729d845b15b",
         "status": "collected",
@@ -217,16 +220,16 @@
       "date": "2026-12-31",
       "unit_nav": 2.5622,
       "cumulative_nav": 3.048,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:03.734781+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004237&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:51.654542+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004237&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_004237",
       "last_success": {
         "id": "nav_004237",
-        "checked_at": "2027-01-01T16:24:03.734781+08:00",
+        "checked_at": "2027-01-02T14:50:51.654542+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "4e1e968a4cf52f0455095d4b4646077952cf39679c8b025a90c8d44f0a805e83",
         "status": "collected",
@@ -258,16 +261,16 @@
       "date": "2026-12-31",
       "unit_nav": 1.8769,
       "cumulative_nav": 1.8769,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:04.179604+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004407&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:51.987785+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004407&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_004407",
       "last_success": {
         "id": "nav_004407",
-        "checked_at": "2027-01-01T16:24:04.179604+08:00",
+        "checked_at": "2027-01-02T14:50:51.987785+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "4e41a18c7a0cb215ed58a29d5ff62e52972a49df587c86bd39a2eb19c5989131",
         "status": "collected",
@@ -299,16 +302,16 @@
       "date": "2026-12-31",
       "unit_nav": 3.0307,
       "cumulative_nav": 3.0307,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:04.180431+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=006038&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:52.333304+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=006038&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_006038",
       "last_success": {
         "id": "nav_006038",
-        "checked_at": "2027-01-01T16:24:04.180431+08:00",
+        "checked_at": "2027-01-02T14:50:52.333304+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "0286b616882af2b9777019e3530c3f796bf35673abc2e7a15f1fe1ff37b7d163",
         "status": "collected",
@@ -340,18 +343,18 @@
       "date": "2026-12-31",
       "unit_nav": 1.7033,
       "cumulative_nav": 1.9155,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:04.429833+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=008270&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:52.401106+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=008270&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_008270",
       "last_success": {
         "id": "nav_008270",
-        "checked_at": "2027-01-01T16:24:04.429833+08:00",
+        "checked_at": "2027-01-02T14:50:52.401106+08:00",
         "publication_date": "2026-12-31",
-        "content_sha256": "d867e6d1d7015cc740b5204a414a11e84160d73bb1d2b340818f0d1382ffcc52",
+        "content_sha256": "75181ab9d173d45067718ebaf0d40e08ff1fd630c96962a7cae786b69b1adcab",
         "status": "collected",
         "nav": {
           "code": "008270",
@@ -381,16 +384,16 @@
       "date": "2026-12-31",
       "unit_nav": 1.4841,
       "cumulative_nav": 1.4841,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:04.677088+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=010390&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:52.419754+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=010390&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_010390",
       "last_success": {
         "id": "nav_010390",
-        "checked_at": "2027-01-01T16:24:04.677088+08:00",
+        "checked_at": "2027-01-02T14:50:52.419754+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "efc196f1f7fd9c78a73156888f31829fdaf3d0312cadbbb6fd89cf8429ffc74d",
         "status": "collected",
@@ -422,16 +425,16 @@
       "date": "2026-12-31",
       "unit_nav": 4.8326,
       "cumulative_nav": 4.8326,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:05.162976+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011066&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:52.961145+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011066&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_011066",
       "last_success": {
         "id": "nav_011066",
-        "checked_at": "2027-01-01T16:24:05.162976+08:00",
+        "checked_at": "2027-01-02T14:50:52.961145+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "b1a94fba3ca9850481b498ef6c2549cf3810e03c333dd046245a83c7f432fa6b",
         "status": "collected",
@@ -463,16 +466,16 @@
       "date": "2026-12-31",
       "unit_nav": 1.777,
       "cumulative_nav": 1.777,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:06.009260+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011370&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:53.321791+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011370&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_011370",
       "last_success": {
         "id": "nav_011370",
-        "checked_at": "2027-01-01T16:24:06.009260+08:00",
+        "checked_at": "2027-01-02T14:50:53.321791+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "e4e75d936051e7396ed928be75a627e02727b696ac0914a2b627fe7ae1d5ff8b",
         "status": "collected",
@@ -504,16 +507,16 @@
       "date": "2026-12-31",
       "unit_nav": 2.3514,
       "cumulative_nav": 2.3514,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:06.109390+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011437&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:53.729446+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011437&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_011437",
       "last_success": {
         "id": "nav_011437",
-        "checked_at": "2027-01-01T16:24:06.109390+08:00",
+        "checked_at": "2027-01-02T14:50:53.729446+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "38e337dee435f73a3c30309ff210f28357608443403b335c69f7d098dd39005b",
         "status": "collected",
@@ -545,16 +548,16 @@
       "date": "2026-12-31",
       "unit_nav": 1.9253,
       "cumulative_nav": 1.9253,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:06.402868+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012449&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:53.998362+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012449&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_012449",
       "last_success": {
         "id": "nav_012449",
-        "checked_at": "2027-01-01T16:24:06.402868+08:00",
+        "checked_at": "2027-01-02T14:50:53.998362+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "5d6f8740d2c8908fd047c992aba793dc45754c03a610e39c59a9301d49d70d1a",
         "status": "collected",
@@ -586,16 +589,16 @@
       "date": "2026-12-31",
       "unit_nav": 1.2352,
       "cumulative_nav": 1.2352,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:07.049941+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012817&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:54.178775+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012817&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_012817",
       "last_success": {
         "id": "nav_012817",
-        "checked_at": "2027-01-01T16:24:07.049941+08:00",
+        "checked_at": "2027-01-02T14:50:54.178775+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "d851cc7c0d2ebcc8dff6aa8e772215fe728368d102f52a780b34401b430ad5d2",
         "status": "collected",
@@ -627,16 +630,16 @@
       "date": "2026-12-31",
       "unit_nav": 2.93,
       "cumulative_nav": 2.93,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:07.332585+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012940&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:55.044062+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012940&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_012940",
       "last_success": {
         "id": "nav_012940",
-        "checked_at": "2027-01-01T16:24:07.332585+08:00",
+        "checked_at": "2027-01-02T14:50:55.044062+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "817298c6c761e147b5cddd6ca21df1a26fd48200c1ffafe381c10ad582c2e11d",
         "status": "collected",
@@ -668,16 +671,16 @@
       "date": "2026-12-31",
       "unit_nav": 3.494,
       "cumulative_nav": 3.494,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:07.870686+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013620&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:55.047910+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013620&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_013620",
       "last_success": {
         "id": "nav_013620",
-        "checked_at": "2027-01-01T16:24:07.870686+08:00",
+        "checked_at": "2027-01-02T14:50:55.047910+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "2bf5f348cac1a792867d4aa18a463f8298e8b50c260639f39ca8c2026fe5d147",
         "status": "collected",
@@ -709,16 +712,16 @@
       "date": "2026-12-31",
       "unit_nav": 1.0433,
       "cumulative_nav": 1.0433,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:08.319790+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013860&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:55.445743+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013860&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_013860",
       "last_success": {
         "id": "nav_013860",
-        "checked_at": "2027-01-01T16:24:08.319790+08:00",
+        "checked_at": "2027-01-02T14:50:55.445743+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "6134ce5078ef02a791a5fdd3842b44a85d1f622f72a9706d9a8300ed73a12f8c",
         "status": "collected",
@@ -750,16 +753,16 @@
       "date": "2026-12-31",
       "unit_nav": 3.0265,
       "cumulative_nav": 3.0265,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:08.838600+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=017787&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:56.041903+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=017787&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_017787",
       "last_success": {
         "id": "nav_017787",
-        "checked_at": "2027-01-01T16:24:08.838600+08:00",
+        "checked_at": "2027-01-02T14:50:56.041903+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "01b9b00e142611cb7331721cbe6e3624bf98f2463db48bcab2323b8037884ecc",
         "status": "collected",
@@ -791,16 +794,16 @@
       "date": "2026-12-31",
       "unit_nav": 6.171,
       "cumulative_nav": 6.171,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:09.708830+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019032&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:56.397582+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019032&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_019032",
       "last_success": {
         "id": "nav_019032",
-        "checked_at": "2027-01-01T16:24:09.708830+08:00",
+        "checked_at": "2027-01-02T14:50:56.397582+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "2e771d86c8a7eb6c401b44fbd97a2d2f8dbad93927b66d880ddc52d42eb7d765",
         "status": "collected",
@@ -832,18 +835,18 @@
       "date": "2026-12-31",
       "unit_nav": 4.968,
       "cumulative_nav": 4.968,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:09.927208+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019484&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:57.072609+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019484&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_019484",
       "last_success": {
         "id": "nav_019484",
-        "checked_at": "2027-01-01T16:24:09.927208+08:00",
+        "checked_at": "2027-01-02T14:50:57.072609+08:00",
         "publication_date": "2026-12-31",
-        "content_sha256": "21ec93287ffc65f4a3a8564c111362fb067a35b5a34d3b12dadde36c25fe49c7",
+        "content_sha256": "046dd209ff27e32c4009e6be1c9080de727891cc741ddf91cde5dbaba4fbf7b8",
         "status": "collected",
         "nav": {
           "code": "019484",
@@ -873,16 +876,16 @@
       "date": "2026-12-31",
       "unit_nav": 1.5163,
       "cumulative_nav": 1.5958,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:10.589640+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=020254&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:57.891172+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=020254&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_020254",
       "last_success": {
         "id": "nav_020254",
-        "checked_at": "2027-01-01T16:24:10.589640+08:00",
+        "checked_at": "2027-01-02T14:50:57.891172+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "681368901cc2e3b6275a030e876f6a34fb001b20d66fbabf1690b943609e8058",
         "status": "collected",
@@ -914,16 +917,16 @@
       "date": "2026-12-31",
       "unit_nav": 2.6924,
       "cumulative_nav": 2.6924,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:11.007305+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021180&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:58.105180+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021180&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_021180",
       "last_success": {
         "id": "nav_021180",
-        "checked_at": "2027-01-01T16:24:11.007305+08:00",
+        "checked_at": "2027-01-02T14:50:58.105180+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "3536d5fd3ce6c9e516a577824d466d07c19fe8ffbfab01e86fdd7e3a681ff5ea",
         "status": "collected",
@@ -955,16 +958,16 @@
       "date": "2026-12-30",
       "unit_nav": 5.0377,
       "cumulative_nav": 5.0377,
-      "age_calendar_days": 2,
+      "age_calendar_days": 3,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:11.215586+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021277&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:58.151552+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021277&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_021277",
       "last_success": {
         "id": "nav_021277",
-        "checked_at": "2027-01-01T16:24:11.215586+08:00",
+        "checked_at": "2027-01-02T14:50:58.151552+08:00",
         "publication_date": "2026-12-30",
         "content_sha256": "d7adcc784877f365ea6ab3bb36c642820e229028ba7c3eb31bb9174c61acfbb1",
         "status": "collected",
@@ -996,16 +999,16 @@
       "date": "2026-12-30",
       "unit_nav": 2.0451,
       "cumulative_nav": 2.0451,
-      "age_calendar_days": 2,
+      "age_calendar_days": 3,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:11.520774+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021662&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:58.909211+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021662&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_021662",
       "last_success": {
         "id": "nav_021662",
-        "checked_at": "2027-01-01T16:24:11.520774+08:00",
+        "checked_at": "2027-01-02T14:50:58.909211+08:00",
         "publication_date": "2026-12-30",
         "content_sha256": "72e84d38a6c3cbf7bf2e8fe1e9e5c292d2c5fb77769c468914fb040e339b9d6c",
         "status": "collected",
@@ -1037,16 +1040,16 @@
       "date": "2026-12-31",
       "unit_nav": 2.2399,
       "cumulative_nav": 2.2399,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:11.556059+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021902&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:59.054596+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021902&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_021902",
       "last_success": {
         "id": "nav_021902",
-        "checked_at": "2027-01-01T16:24:11.556059+08:00",
+        "checked_at": "2027-01-02T14:50:59.054596+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "5679c036146aa6e409d932bef6cd060272ab31a768555b7ecb87ba316adb97b3",
         "status": "collected",
@@ -1078,16 +1081,16 @@
       "date": "2026-12-30",
       "unit_nav": 3.7131,
       "cumulative_nav": 3.7131,
-      "age_calendar_days": 2,
+      "age_calendar_days": 3,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:11.845599+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022184&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:59.152294+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022184&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_022184",
       "last_success": {
         "id": "nav_022184",
-        "checked_at": "2027-01-01T16:24:11.845599+08:00",
+        "checked_at": "2027-01-02T14:50:59.152294+08:00",
         "publication_date": "2026-12-30",
         "content_sha256": "65329d8098b63b5d697d5c63b65318e059ce71b78ac786979917f73235852333",
         "status": "collected",
@@ -1119,16 +1122,16 @@
       "date": "2026-12-31",
       "unit_nav": 1.5557,
       "cumulative_nav": 1.5557,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:11.931502+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022415&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:50:59.897927+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022415&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_022415",
       "last_success": {
         "id": "nav_022415",
-        "checked_at": "2027-01-01T16:24:11.931502+08:00",
+        "checked_at": "2027-01-02T14:50:59.897927+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "16de20b37a8fe485d23c1a3b417035cfd398487f80a832f8fe2878371ded6565",
         "status": "collected",
@@ -1160,16 +1163,16 @@
       "date": "2026-12-31",
       "unit_nav": 4.13,
       "cumulative_nav": 4.13,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:12.169352+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022714&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:51:00.175654+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022714&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_022714",
       "last_success": {
         "id": "nav_022714",
-        "checked_at": "2027-01-01T16:24:12.169352+08:00",
+        "checked_at": "2027-01-02T14:51:00.175654+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "425fc0b645e569fb6ca8f3b3fa5ecd5570d8b127947b9d8a7e2a2f81c775706c",
         "status": "collected",
@@ -1201,16 +1204,16 @@
       "date": "2026-12-31",
       "unit_nav": 1.9054,
       "cumulative_nav": 7.2463,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:12.453359+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=023875&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:51:00.840119+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=023875&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_023875",
       "last_success": {
         "id": "nav_023875",
-        "checked_at": "2027-01-01T16:24:12.453359+08:00",
+        "checked_at": "2027-01-02T14:51:00.840119+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "8d7b3e0be1b8a7bd25876fbaa44ee74158cc47e387cfe3cfa16238e2a7cc0c9e",
         "status": "collected",
@@ -1242,16 +1245,16 @@
       "date": "2026-12-30",
       "unit_nav": 2.8466,
       "cumulative_nav": 2.8466,
-      "age_calendar_days": 2,
+      "age_calendar_days": 3,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:13.388103+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=027170&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:51:00.897463+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=027170&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_027170",
       "last_success": {
         "id": "nav_027170",
-        "checked_at": "2027-01-01T16:24:13.388103+08:00",
+        "checked_at": "2027-01-02T14:51:00.897463+08:00",
         "publication_date": "2026-12-30",
         "content_sha256": "b6c912e58e142e2613aa679a0d754eeed4edd460301e44d7f8d369e793bc83fb",
         "status": "collected",
@@ -1283,16 +1286,16 @@
       "date": "2026-12-31",
       "unit_nav": 5.579,
       "cumulative_nav": 6.956,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:13.393252+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=519697&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:51:01.119211+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=519697&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_519697",
       "last_success": {
         "id": "nav_519697",
-        "checked_at": "2027-01-01T16:24:13.393252+08:00",
+        "checked_at": "2027-01-02T14:51:01.119211+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "b72f92f79950eb4e3cf56571b2c99d85ebcc23b22517b3addff6a02e478a1b90",
         "status": "collected",
@@ -1324,16 +1327,16 @@
       "date": "2026-12-31",
       "unit_nav": 1.6563,
       "cumulative_nav": 1.6563,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:13.929986+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=110020&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:51:01.818923+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=110020&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_110020",
       "last_success": {
         "id": "nav_110020",
-        "checked_at": "2027-01-01T16:24:13.929986+08:00",
+        "checked_at": "2027-01-02T14:51:01.818923+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "cf4c13aab53174b55bb91936acd777366da5947e594d7438084fb3d88c5ef71f",
         "status": "collected",
@@ -1365,16 +1368,16 @@
       "date": "2026-12-31",
       "unit_nav": 4.0647,
       "cumulative_nav": 1.8342,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:14.146557+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510300&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:51:01.939523+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510300&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_510300",
       "last_success": {
         "id": "nav_510300",
-        "checked_at": "2027-01-01T16:24:14.146557+08:00",
+        "checked_at": "2027-01-02T14:51:01.939523+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "4ea0fb9b15b31f3e1964ab08cc360f914ee2e08f164e03b1e3b39f6f0886a0e5",
         "status": "collected",
@@ -1406,16 +1409,16 @@
       "date": "2026-12-31",
       "unit_nav": 3.5143,
       "cumulative_nav": 3.3356,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:14.812523+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510880&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:51:02.252037+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510880&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_510880",
       "last_success": {
         "id": "nav_510880",
-        "checked_at": "2027-01-01T16:24:14.812523+08:00",
+        "checked_at": "2027-01-02T14:51:02.252037+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "614840fc314874b3891ea1cb8e3109c910b3b6fcff91df1746751f359e64715e",
         "status": "collected",
@@ -1447,16 +1450,16 @@
       "date": "2026-12-31",
       "unit_nav": 0.3921,
       "cumulative_nav": 1.5684,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:14.915580+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512010&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:51:02.620347+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512010&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_512010",
       "last_success": {
         "id": "nav_512010",
-        "checked_at": "2027-01-01T16:24:14.915580+08:00",
+        "checked_at": "2027-01-02T14:51:02.620347+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "1633658829b3e2d42d4e71661ff501ef9eb928397ceb39753a2fbce1d06878fc",
         "status": "collected",
@@ -1488,16 +1491,16 @@
       "date": "2026-12-31",
       "unit_nav": 1.3491,
       "cumulative_nav": 1.4541,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:15.065006+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512400&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:51:02.833855+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512400&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_512400",
       "last_success": {
         "id": "nav_512400",
-        "checked_at": "2027-01-01T16:24:15.065006+08:00",
+        "checked_at": "2027-01-02T14:51:02.833855+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "7957d4057a67aa9ee355fc31903193f24f6bb35ff60aec408c86115f9bb28614",
         "status": "collected",
@@ -1529,16 +1532,16 @@
       "date": "2026-12-31",
       "unit_nav": 0.7352,
       "cumulative_nav": 2.9408,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:15.071784+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512480&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:51:02.918634+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512480&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_512480",
       "last_success": {
         "id": "nav_512480",
-        "checked_at": "2027-01-01T16:24:15.071784+08:00",
+        "checked_at": "2027-01-02T14:51:02.918634+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "3d4704eaf27ed420ad8039a30d42e4966a0fb1a7fc4ef7ab94eada5944b64f08",
         "status": "collected",
@@ -1570,16 +1573,16 @@
       "date": "2026-12-30",
       "unit_nav": 2.3223,
       "cumulative_nav": 4.6446,
-      "age_calendar_days": 2,
+      "age_calendar_days": 3,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:16.386265+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=513500&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:51:04.043733+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=513500&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_513500",
       "last_success": {
         "id": "nav_513500",
-        "checked_at": "2027-01-01T16:24:16.386265+08:00",
+        "checked_at": "2027-01-02T14:51:04.043733+08:00",
         "publication_date": "2026-12-30",
         "content_sha256": "201b8642197879716cd520c5a95ba04b1824fa01d41e3a883d7ea142f9e2dab7",
         "status": "collected",
@@ -1611,16 +1614,16 @@
       "date": "2026-12-31",
       "unit_nav": 0.3712,
       "cumulative_nav": 2.2272,
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "stale": false,
       "error": null,
-      "checked_at": "2027-01-01T16:24:16.696041+08:00",
-      "verified_on": "2027-01-01",
-      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=515880&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "checked_at": "2027-01-02T14:51:04.554868+08:00",
+      "verified_on": "2027-01-02",
+      "source_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=515880&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "source_check_id": "nav_515880",
       "last_success": {
         "id": "nav_515880",
-        "checked_at": "2027-01-01T16:24:16.696041+08:00",
+        "checked_at": "2027-01-02T14:51:04.554868+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "c519278504f8e8659e9cc47d163f07365d324f3644e7fb2c0659d606d2f24b6b",
         "status": "collected",
@@ -1655,7 +1658,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2027-01-01T16:23:58.474565+08:00",
+      "checked_at": "2027-01-02T14:50:47.184089+08:00",
       "publication_date": "2026-12-25",
       "date_candidates": [
         {
@@ -1727,7 +1730,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "mof_latest",
-        "checked_at": "2027-01-01T16:23:58.474565+08:00",
+        "checked_at": "2027-01-02T14:50:47.184089+08:00",
         "publication_date": "2026-12-25",
         "content_sha256": "2e155a5d8b892acca12052e329ddca9e89b9d573c946055afe6b41f12686367a",
         "status": "collected",
@@ -1864,7 +1867,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2027-01-01T16:23:58.475378+08:00",
+      "checked_at": "2027-01-02T14:50:47.185042+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [
         {
@@ -1990,7 +1993,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nbs_latest",
-        "checked_at": "2027-01-01T16:23:58.475378+08:00",
+        "checked_at": "2027-01-02T14:50:47.185042+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "5ae6364aad12589c559fa7d7fe06068398ba02469e3d3ba79e856adbdf19996f",
         "status": "collected",
@@ -2206,7 +2209,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2027-01-01T16:23:58.475607+08:00",
+      "checked_at": "2027-01-02T14:50:47.185364+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [
         {
@@ -2308,7 +2311,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "pboc_latest",
-        "checked_at": "2027-01-01T16:23:58.475607+08:00",
+        "checked_at": "2027-01-02T14:50:47.185364+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "d67b69383606abbf1fce662158a8c9f441d6943f0b42cc4cd77a8ddaea35a7a6",
         "status": "collected",
@@ -2500,7 +2503,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2027-01-01T16:23:58.475905+08:00",
+      "checked_at": "2027-01-02T14:50:47.185725+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [
         {
@@ -2602,7 +2605,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "sse_latest",
-        "checked_at": "2027-01-01T16:23:58.475905+08:00",
+        "checked_at": "2027-01-02T14:50:47.185725+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "d76890df1ce6d72bba7385bc8b744b13b870ff7ba620bc055d024c7b2a995040",
         "status": "collected",
@@ -2794,7 +2797,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2027-01-01T16:23:58.476128+08:00",
+      "checked_at": "2027-01-02T14:50:47.186037+08:00",
       "publication_date": "2026-12-30",
       "date_candidates": [
         {
@@ -2926,7 +2929,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "fed_press",
-        "checked_at": "2027-01-01T16:23:58.476128+08:00",
+        "checked_at": "2027-01-02T14:50:47.186037+08:00",
         "publication_date": "2026-12-30",
         "content_sha256": "ec82b489cc4bc8fe3869da5b250d1466d3a9ac8e95e851fdc8b8e808ba04bf32",
         "status": "collected",
@@ -3071,7 +3074,7 @@
       "group": "macro_market",
       "scope": "configured current public source",
       "status": "collected",
-      "checked_at": "2027-01-01T16:23:58.476333+08:00",
+      "checked_at": "2027-01-02T14:50:47.186275+08:00",
       "publication_date": null,
       "date_candidates": [],
       "content_sha256": "44481aa5ae0330a958d1d1705eddee6b7189652632b2689de7878a8969e00da4",
@@ -3082,7 +3085,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "priority_6108d826c324",
-        "checked_at": "2027-01-01T16:23:58.476333+08:00",
+        "checked_at": "2027-01-02T14:50:47.186275+08:00",
         "publication_date": null,
         "content_sha256": "44481aa5ae0330a958d1d1705eddee6b7189652632b2689de7878a8969e00da4",
         "status": "collected",
@@ -3107,7 +3110,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2027-01-01T16:23:58.611547+08:00",
+      "checked_at": "2027-01-02T14:50:47.242286+08:00",
       "publication_date": "2026-11-20",
       "date_candidates": [],
       "content_sha256": "c436fe9bd6a7e38fe042caef85de95497d1d30b528f4d7f9d20f2f53e0e62790",
@@ -3118,7 +3121,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "mof_current",
-        "checked_at": "2027-01-01T16:23:58.611547+08:00",
+        "checked_at": "2027-01-02T14:50:47.242286+08:00",
         "publication_date": "2026-11-20",
         "content_sha256": "c436fe9bd6a7e38fe042caef85de95497d1d30b528f4d7f9d20f2f53e0e62790",
         "status": "collected",
@@ -3179,7 +3182,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:00.151169+08:00",
+      "checked_at": "2027-01-02T14:50:48.769658+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [
         {
@@ -3305,7 +3308,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nbs_interpretation",
-        "checked_at": "2027-01-01T16:24:00.151169+08:00",
+        "checked_at": "2027-01-02T14:50:48.769658+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "b28d1adb940d58681ff945cd1f519df50628f274fde53903a0c41f8af1f7d5d9",
         "status": "collected",
@@ -3521,7 +3524,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:00.173894+08:00",
+      "checked_at": "2027-01-02T14:50:48.778914+08:00",
       "publication_date": "2023-02-19",
       "date_candidates": [
         {
@@ -3557,7 +3560,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nbs_calendar",
-        "checked_at": "2027-01-01T16:24:00.173894+08:00",
+        "checked_at": "2027-01-02T14:50:48.778914+08:00",
         "publication_date": "2023-02-19",
         "content_sha256": "4a264bbd0505e5530ea9decaf78657ccb4621a4be826817e0e16b3dacf9d1370",
         "status": "collected",
@@ -3683,7 +3686,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:01.262475+08:00",
+      "checked_at": "2027-01-02T14:50:48.819143+08:00",
       "publication_date": "2026-12-09",
       "date_candidates": [
         {
@@ -3867,7 +3870,7 @@
           "date_basis": "link title or URL"
         }
       ],
-      "content_sha256": "14a66909e8ca4e499a9217e9249c0e943ce87ac30b52069c16e4f1949dd463a2",
+      "content_sha256": "2c9a7019253af95fad71495ababcb93a5c271b8ebe634636fe8d6996e1dfbb5b",
       "excerpt": "﻿ The Fed - Meeting calendars and information Skip to main content An official website of the United States Government Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Back to Home Board of Governors of the Federal Reserve System Stay Connected Federal Reserve Facebook Page Federal Reserve Instagram Page Federal Reserve YouTube Page Federal Reserve Flickr Page Federal Reserve LinkedIn Page Federal Reserve Threads Page Federal Reserve X Page Federal Reserve Bluesky Page Subscribe to RSS Subscribe to Email Recent Postings Calendar Publications Site Map A-Z index Careers FAQs Videos Contact Search Submit Search Button Advanced Toggle Dropdown Menu Main Menu Toggle Button Sections Search Toggle Button Search Search Submit Button Submit Home Monetary Policy Federal Open Market Committee Federal Open Market Committee About the FOMC Meeting calendars and information Transcripts and other historical materials FAQs Meeti",
       "http_status": 200,
       "error": null,
@@ -3875,9 +3878,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "fed_calendar",
-        "checked_at": "2027-01-01T16:24:01.262475+08:00",
+        "checked_at": "2027-01-02T14:50:48.819143+08:00",
         "publication_date": "2026-12-09",
-        "content_sha256": "14a66909e8ca4e499a9217e9249c0e943ce87ac30b52069c16e4f1949dd463a2",
+        "content_sha256": "2c9a7019253af95fad71495ababcb93a5c271b8ebe634636fe8d6996e1dfbb5b",
         "status": "collected",
         "date_candidates": [
           {
@@ -4157,7 +4160,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:01.431613+08:00",
+      "checked_at": "2027-01-02T14:50:48.961079+08:00",
       "publication_date": "2026-10-21",
       "date_candidates": [
         {
@@ -4179,17 +4182,17 @@
           "date_basis": "link title or URL"
         }
       ],
-      "content_sha256": "66102fa1972fb09a0aef3d6bd56503df25b669083923bf289670a0b116134fcb",
-      "excerpt": "Home page This is the Trace Id: f401182bb1d9b44664dc533dcc093f61 Skip to main content Investor Relations Press Release & Webcast Metrics Overview Overview Board of Directors Board Committees Policies and Guidelines Environment Overview Responsible AI Privacy & Cybersecurity Workplace & Culture Diversity & Inclusion Human Rights Responsible Sourcing ESG Reports Hub Awards & Recognition Annual Reports SEC Filings Information for Investors Annual Meeting Dividends & Stock History Investment History Acquisition History FAQ All Events Past Events Upcoming Events Contacts Microsoft 365 Azure Copilot Windows Surface XBOX Deals Small Business Support Windows Apps Outlook OneDrive Microsoft Teams OneNote Microsoft Edge Moving from Skype to Teams Computers Shop XBOX Accessories VR & mixed reality Certified Refurbished Trade-in for cash XBOX Game Pass Ultimate PC Game Pass XBOX games PC games Microsoft AI Microsoft Security Dynamics 365 Microsoft 365 for business Microsoft Power Platform Windows 365 Small Business Digital Sovereignty Azure Microsoft Developer Microsoft Learn Support for AI marketplace apps Microsoft Tech Community Microsoft Marketplace Software companies Visual Studio Microso",
+      "content_sha256": "3e8339d199af75bd4e51710543a2b7aad7423c412f65a1a4353a6ab176fdf35a",
+      "excerpt": "Home page This is the Trace Id: 64416b6b3efb0c74b26996ff55fc246d Skip to main content Investor Relations Press Release & Webcast Metrics Overview Overview Board of Directors Board Committees Policies and Guidelines Environment Overview Responsible AI Privacy & Cybersecurity Workplace & Culture Diversity & Inclusion Human Rights Responsible Sourcing ESG Reports Hub Awards & Recognition Annual Reports SEC Filings Information for Investors Annual Meeting Dividends & Stock History Investment History Acquisition History FAQ All Events Past Events Upcoming Events Contacts Microsoft 365 Azure Copilot Windows Surface XBOX Deals Small Business Support Windows Apps Outlook OneDrive Microsoft Teams OneNote Microsoft Edge Moving from Skype to Teams Computers Shop XBOX Accessories VR & mixed reality Certified Refurbished Trade-in for cash XBOX Game Pass Ultimate PC Game Pass XBOX games PC games Microsoft AI Microsoft Security Dynamics 365 Microsoft 365 for business Microsoft Power Platform Windows 365 Small Business Digital Sovereignty Azure Microsoft Developer Microsoft Learn Support for AI marketplace apps Microsoft Tech Community Microsoft Marketplace Software companies Visual Studio Microso",
       "http_status": 200,
       "error": null,
       "fact_reverified": false,
       "requires_independent_review": true,
       "last_success": {
         "id": "msft_ir",
-        "checked_at": "2027-01-01T16:24:01.431613+08:00",
+        "checked_at": "2027-01-02T14:50:48.961079+08:00",
         "publication_date": "2026-10-21",
-        "content_sha256": "66102fa1972fb09a0aef3d6bd56503df25b669083923bf289670a0b116134fcb",
+        "content_sha256": "3e8339d199af75bd4e51710543a2b7aad7423c412f65a1a4353a6ab176fdf35a",
         "status": "collected",
         "date_candidates": [
           {
@@ -4211,10 +4214,10 @@
             "date_basis": "link title or URL"
           }
         ],
-        "excerpt": "Home page This is the Trace Id: f401182bb1d9b44664dc533dcc093f61 Skip to main content Investor Relations Press Release & Webcast Metrics Overview Overview Board of Directors Board Committees Policies and Guidelines Environment Overview Responsible AI Privacy & Cybersecurity Workplace & Culture Diversity & Inclusion Human Rights Responsible Sourcing ESG Reports Hub Awards & Recognition Annual Reports SEC Filings Information for Investors Annual Meeting Dividends & Stock History Investment History Acquisition History FAQ All Events Past Events Upcoming Events Contacts Microsoft 365 Azure Copilot Windows Surface XBOX Deals Small Business Support Windows Apps Outlook OneDrive Microsoft Teams OneNote Microsoft Edge Moving from Skype to Teams Computers Shop XBOX Accessories VR & mixed reality Certified Refurbished Trade-in for cash XBOX Game Pass Ultimate PC Game Pass XBOX games PC games Microsoft AI Microsoft Security Dynamics 365 Microsoft 365 for business Microsoft Power Platform Windows 365 Small Business Digital Sovereignty Azure Microsoft Developer Microsoft Learn Support for AI marketplace apps Microsoft Tech Community Microsoft Marketplace Software companies Visual Studio Microso"
+        "excerpt": "Home page This is the Trace Id: 64416b6b3efb0c74b26996ff55fc246d Skip to main content Investor Relations Press Release & Webcast Metrics Overview Overview Board of Directors Board Committees Policies and Guidelines Environment Overview Responsible AI Privacy & Cybersecurity Workplace & Culture Diversity & Inclusion Human Rights Responsible Sourcing ESG Reports Hub Awards & Recognition Annual Reports SEC Filings Information for Investors Annual Meeting Dividends & Stock History Investment History Acquisition History FAQ All Events Past Events Upcoming Events Contacts Microsoft 365 Azure Copilot Windows Surface XBOX Deals Small Business Support Windows Apps Outlook OneDrive Microsoft Teams OneNote Microsoft Edge Moving from Skype to Teams Computers Shop XBOX Accessories VR & mixed reality Certified Refurbished Trade-in for cash XBOX Game Pass Ultimate PC Game Pass XBOX games PC games Microsoft AI Microsoft Security Dynamics 365 Microsoft 365 for business Microsoft Power Platform Windows 365 Small Business Digital Sovereignty Azure Microsoft Developer Microsoft Learn Support for AI marketplace apps Microsoft Tech Community Microsoft Marketplace Software companies Visual Studio Microso"
       },
       "stale": false,
-      "bytes": 320792,
+      "bytes": 321014,
       "final_url": "https://www.microsoft.com/en-us/investor/default",
       "undated_links": [
         {
@@ -4307,7 +4310,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "failed",
-      "checked_at": "2027-01-01T16:24:01.684663+08:00",
+      "checked_at": "2027-01-02T14:50:48.981577+08:00",
       "publication_date": null,
       "date_candidates": [],
       "content_sha256": null,
@@ -4342,7 +4345,7 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "failed",
-      "checked_at": "2027-01-01T16:24:02.014086+08:00",
+      "checked_at": "2027-01-02T14:50:48.985333+08:00",
       "publication_date": null,
       "date_candidates": [],
       "content_sha256": null,
@@ -4365,10 +4368,10 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:02.105096+08:00",
+      "checked_at": "2027-01-02T14:50:49.124221+08:00",
       "publication_date": null,
       "date_candidates": [],
-      "content_sha256": "b06cf4cfe90d67f23915f26f520c63b352e71aac5c482c96460c181ff5de4783",
+      "content_sha256": "c92335e9673449f3eed600351dde5da16642003fc66c4f818809edf54ed0bb4d",
       "excerpt": "NVIDIA Corporation - Home Skip to main content Home Corporate Profile NVIDIA is the pioneer of GPU-accelerated computing. We specialize in products and platforms for the large, growing markets of gaming, professional visualization, data center, and automotive. Our creations are loved by the most demanding computer users in the world – gamers, designers, and scientists. And our work is at the center of the most consequential mega-trends in technology. Learn More Quarterly Results All Results Latest News All News Events All Events Featured Presentation Quick Links Email Alerts RSS Request Printed Materials Download Library Email Alerts To receive notifications via email, enter your email address and select at least one subscription below. After submitting your information, you will receive an email. You must click the link in the email to activate your subscription. You can sign up for additional subscriptions at any time. * Required Email Address * Investor Alert Options Mailing Lists * SEC Filing Presentation Event End of Day Stock Quote Enter the code shown above. * Email Alert Sign Up Confirmation Investor Contact 2788 San Tomas Expressway Santa Clara, CA 95051 Contact Investor R",
       "http_status": 200,
       "error": null,
@@ -4376,15 +4379,15 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nvidia_ir",
-        "checked_at": "2027-01-01T16:24:02.105096+08:00",
+        "checked_at": "2027-01-02T14:50:49.124221+08:00",
         "publication_date": null,
-        "content_sha256": "b06cf4cfe90d67f23915f26f520c63b352e71aac5c482c96460c181ff5de4783",
+        "content_sha256": "c92335e9673449f3eed600351dde5da16642003fc66c4f818809edf54ed0bb4d",
         "status": "collected",
         "date_candidates": [],
         "excerpt": "NVIDIA Corporation - Home Skip to main content Home Corporate Profile NVIDIA is the pioneer of GPU-accelerated computing. We specialize in products and platforms for the large, growing markets of gaming, professional visualization, data center, and automotive. Our creations are loved by the most demanding computer users in the world – gamers, designers, and scientists. And our work is at the center of the most consequential mega-trends in technology. Learn More Quarterly Results All Results Latest News All News Events All Events Featured Presentation Quick Links Email Alerts RSS Request Printed Materials Download Library Email Alerts To receive notifications via email, enter your email address and select at least one subscription below. After submitting your information, you will receive an email. You must click the link in the email to activate your subscription. You can sign up for additional subscriptions at any time. * Required Email Address * Investor Alert Options Mailing Lists * SEC Filing Presentation Event End of Day Stock Quote Enter the code shown above. * Email Alert Sign Up Confirmation Investor Contact 2788 San Tomas Expressway Santa Clara, CA 95051 Contact Investor R"
       },
       "stale": false,
-      "bytes": 122251,
+      "bytes": 123726,
       "final_url": "https://investor.nvidia.com/home/default.aspx",
       "undated_links": [
         {
@@ -4477,10 +4480,10 @@
       "group": "macro_market",
       "scope": "current index or series; linked release bodies are not collected",
       "status": "failed",
-      "checked_at": "2027-01-01T16:24:02.205938+08:00",
+      "checked_at": "2027-01-02T14:50:49.125344+08:00",
       "publication_date": null,
       "date_candidates": [],
-      "content_sha256": "843f3462684d417f326082baedc19262941819e395cf6924e669e8e126a220b7",
+      "content_sha256": "c820b649650ed52697246d127bc78687125f379608b37d9fd3763f97fd7b3081",
       "excerpt": "",
       "http_status": 200,
       "error": "Short, empty, or access-challenge index",
@@ -4488,7 +4491,7 @@
       "requires_independent_review": true,
       "last_success": null,
       "stale": true,
-      "bytes": 57840,
+      "bytes": 57802,
       "final_url": "https://www.wuxiapptec.cn/investors",
       "attempted": true,
       "change_status": "changed"
@@ -4496,14 +4499,14 @@
     {
       "id": "nav_001076",
       "name": "易方达改革红利",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=001076&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=001076&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "001076",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:02.471724+08:00",
+      "checked_at": "2027-01-02T14:50:49.475861+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "9f61e8cc854bb4c20c3ae6c67a17c1396e2e5ab16ab3ea8954a99aeba8dcabbc",
@@ -4514,7 +4517,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_001076",
-        "checked_at": "2027-01-01T16:24:02.471724+08:00",
+        "checked_at": "2027-01-02T14:50:49.475861+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "9f61e8cc854bb4c20c3ae6c67a17c1396e2e5ab16ab3ea8954a99aeba8dcabbc",
         "status": "collected",
@@ -4537,7 +4540,7 @@
       },
       "stale": false,
       "bytes": 1278,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=001076&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=001076&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "001076",
         "date": "2026-12-31",
@@ -4558,14 +4561,14 @@
     {
       "id": "nav_002051",
       "name": "诺安创新驱动C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002051&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002051&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "002051",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:02.505126+08:00",
+      "checked_at": "2027-01-02T14:50:49.934641+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "ad444ccb687c2bf694fd27e3d0497818d658cad9807318adec0ad6be38c7e298",
@@ -4576,7 +4579,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_002051",
-        "checked_at": "2027-01-01T16:24:02.505126+08:00",
+        "checked_at": "2027-01-02T14:50:49.934641+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "ad444ccb687c2bf694fd27e3d0497818d658cad9807318adec0ad6be38c7e298",
         "status": "collected",
@@ -4599,7 +4602,7 @@
       },
       "stale": false,
       "bytes": 1249,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002051&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002051&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "002051",
         "date": "2026-12-31",
@@ -4620,14 +4623,14 @@
     {
       "id": "nav_002244",
       "name": "景顺长城低碳科技",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002244&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002244&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "002244",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:03.279393+08:00",
+      "checked_at": "2027-01-02T14:50:50.710292+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "58112de5567427c1d617b43c4dac625e36a6c4b25453f8421a83badc95601ae4",
@@ -4638,7 +4641,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_002244",
-        "checked_at": "2027-01-01T16:24:03.279393+08:00",
+        "checked_at": "2027-01-02T14:50:50.710292+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "58112de5567427c1d617b43c4dac625e36a6c4b25453f8421a83badc95601ae4",
         "status": "collected",
@@ -4661,7 +4664,7 @@
       },
       "stale": false,
       "bytes": 1249,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002244&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002244&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "002244",
         "date": "2026-12-31",
@@ -4682,14 +4685,14 @@
     {
       "id": "nav_002943",
       "name": "广发多因子",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002943&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002943&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "002943",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:03.545994+08:00",
+      "checked_at": "2027-01-02T14:50:50.971961+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "e8a62c6c67e6ef68628022a8a24ce4c86f387240bebd419c63b4f729d845b15b",
@@ -4700,7 +4703,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_002943",
-        "checked_at": "2027-01-01T16:24:03.545994+08:00",
+        "checked_at": "2027-01-02T14:50:50.971961+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "e8a62c6c67e6ef68628022a8a24ce4c86f387240bebd419c63b4f729d845b15b",
         "status": "collected",
@@ -4723,7 +4726,7 @@
       },
       "stale": false,
       "bytes": 1249,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002943&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=002943&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "002943",
         "date": "2026-12-31",
@@ -4744,14 +4747,14 @@
     {
       "id": "nav_004237",
       "name": "中欧新蓝筹C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004237&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004237&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "004237",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:03.734781+08:00",
+      "checked_at": "2027-01-02T14:50:51.654542+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "4e1e968a4cf52f0455095d4b4646077952cf39679c8b025a90c8d44f0a805e83",
@@ -4762,7 +4765,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_004237",
-        "checked_at": "2027-01-01T16:24:03.734781+08:00",
+        "checked_at": "2027-01-02T14:50:51.654542+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "4e1e968a4cf52f0455095d4b4646077952cf39679c8b025a90c8d44f0a805e83",
         "status": "collected",
@@ -4785,7 +4788,7 @@
       },
       "stale": false,
       "bytes": 1249,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004237&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004237&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "004237",
         "date": "2026-12-31",
@@ -4806,14 +4809,14 @@
     {
       "id": "nav_004407",
       "name": "招商上证消费80ETF联接C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004407&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004407&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "004407",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:04.179604+08:00",
+      "checked_at": "2027-01-02T14:50:51.987785+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "4e41a18c7a0cb215ed58a29d5ff62e52972a49df587c86bd39a2eb19c5989131",
@@ -4824,7 +4827,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_004407",
-        "checked_at": "2027-01-01T16:24:04.179604+08:00",
+        "checked_at": "2027-01-02T14:50:51.987785+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "4e41a18c7a0cb215ed58a29d5ff62e52972a49df587c86bd39a2eb19c5989131",
         "status": "collected",
@@ -4847,7 +4850,7 @@
       },
       "stale": false,
       "bytes": 1264,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004407&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=004407&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "004407",
         "date": "2026-12-31",
@@ -4868,14 +4871,14 @@
     {
       "id": "nav_006038",
       "name": "大成景恒C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=006038&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=006038&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "006038",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:04.180431+08:00",
+      "checked_at": "2027-01-02T14:50:52.333304+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "0286b616882af2b9777019e3530c3f796bf35673abc2e7a15f1fe1ff37b7d163",
@@ -4886,7 +4889,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_006038",
-        "checked_at": "2027-01-01T16:24:04.180431+08:00",
+        "checked_at": "2027-01-02T14:50:52.333304+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "0286b616882af2b9777019e3530c3f796bf35673abc2e7a15f1fe1ff37b7d163",
         "status": "collected",
@@ -4909,7 +4912,7 @@
       },
       "stale": false,
       "bytes": 1279,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=006038&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=006038&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "006038",
         "date": "2026-12-31",
@@ -4925,22 +4928,22 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "changed"
+      "change_status": "unchanged bytes; not reverified"
     },
     {
       "id": "nav_008270",
       "name": "大成睿享C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=008270&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=008270&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "008270",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:04.429833+08:00",
+      "checked_at": "2027-01-02T14:50:52.401106+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
-      "content_sha256": "d867e6d1d7015cc740b5204a414a11e84160d73bb1d2b340818f0d1382ffcc52",
+      "content_sha256": "75181ab9d173d45067718ebaf0d40e08ff1fd630c96962a7cae786b69b1adcab",
       "excerpt": "008270 unit NAV 1.7033 on 2026-12-31",
       "http_status": 200,
       "error": null,
@@ -4948,9 +4951,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_008270",
-        "checked_at": "2027-01-01T16:24:04.429833+08:00",
+        "checked_at": "2027-01-02T14:50:52.401106+08:00",
         "publication_date": "2026-12-31",
-        "content_sha256": "d867e6d1d7015cc740b5204a414a11e84160d73bb1d2b340818f0d1382ffcc52",
+        "content_sha256": "75181ab9d173d45067718ebaf0d40e08ff1fd630c96962a7cae786b69b1adcab",
         "status": "collected",
         "nav": {
           "code": "008270",
@@ -4971,7 +4974,7 @@
       },
       "stale": false,
       "bytes": 1252,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=008270&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=008270&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "008270",
         "date": "2026-12-31",
@@ -4987,19 +4990,19 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "nav_010390",
       "name": "易方达科益C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=010390&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=010390&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "010390",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:04.677088+08:00",
+      "checked_at": "2027-01-02T14:50:52.419754+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "efc196f1f7fd9c78a73156888f31829fdaf3d0312cadbbb6fd89cf8429ffc74d",
@@ -5010,7 +5013,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_010390",
-        "checked_at": "2027-01-01T16:24:04.677088+08:00",
+        "checked_at": "2027-01-02T14:50:52.419754+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "efc196f1f7fd9c78a73156888f31829fdaf3d0312cadbbb6fd89cf8429ffc74d",
         "status": "collected",
@@ -5033,7 +5036,7 @@
       },
       "stale": false,
       "bytes": 1253,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=010390&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=010390&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "010390",
         "date": "2026-12-31",
@@ -5054,14 +5057,14 @@
     {
       "id": "nav_011066",
       "name": "大成高鑫C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011066&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011066&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "011066",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:05.162976+08:00",
+      "checked_at": "2027-01-02T14:50:52.961145+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "b1a94fba3ca9850481b498ef6c2549cf3810e03c333dd046245a83c7f432fa6b",
@@ -5072,7 +5075,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_011066",
-        "checked_at": "2027-01-01T16:24:05.162976+08:00",
+        "checked_at": "2027-01-02T14:50:52.961145+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "b1a94fba3ca9850481b498ef6c2549cf3810e03c333dd046245a83c7f432fa6b",
         "status": "collected",
@@ -5095,7 +5098,7 @@
       },
       "stale": false,
       "bytes": 1248,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011066&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011066&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "011066",
         "date": "2026-12-31",
@@ -5116,14 +5119,14 @@
     {
       "id": "nav_011370",
       "name": "华商均衡成长C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011370&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011370&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "011370",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:06.009260+08:00",
+      "checked_at": "2027-01-02T14:50:53.321791+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "e4e75d936051e7396ed928be75a627e02727b696ac0914a2b627fe7ae1d5ff8b",
@@ -5134,7 +5137,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_011370",
-        "checked_at": "2027-01-01T16:24:06.009260+08:00",
+        "checked_at": "2027-01-02T14:50:53.321791+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "e4e75d936051e7396ed928be75a627e02727b696ac0914a2b627fe7ae1d5ff8b",
         "status": "collected",
@@ -5157,7 +5160,7 @@
       },
       "stale": false,
       "bytes": 1248,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011370&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011370&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "011370",
         "date": "2026-12-31",
@@ -5178,14 +5181,14 @@
     {
       "id": "nav_011437",
       "name": "中泰开阳价值优选C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011437&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011437&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "011437",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:06.109390+08:00",
+      "checked_at": "2027-01-02T14:50:53.729446+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "38e337dee435f73a3c30309ff210f28357608443403b335c69f7d098dd39005b",
@@ -5196,7 +5199,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_011437",
-        "checked_at": "2027-01-01T16:24:06.109390+08:00",
+        "checked_at": "2027-01-02T14:50:53.729446+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "38e337dee435f73a3c30309ff210f28357608443403b335c69f7d098dd39005b",
         "status": "collected",
@@ -5219,7 +5222,7 @@
       },
       "stale": false,
       "bytes": 1247,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011437&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=011437&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "011437",
         "date": "2026-12-31",
@@ -5240,14 +5243,14 @@
     {
       "id": "nav_012449",
       "name": "广发睿毅领先C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012449&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012449&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "012449",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:06.402868+08:00",
+      "checked_at": "2027-01-02T14:50:53.998362+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "5d6f8740d2c8908fd047c992aba793dc45754c03a610e39c59a9301d49d70d1a",
@@ -5258,7 +5261,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_012449",
-        "checked_at": "2027-01-01T16:24:06.402868+08:00",
+        "checked_at": "2027-01-02T14:50:53.998362+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "5d6f8740d2c8908fd047c992aba793dc45754c03a610e39c59a9301d49d70d1a",
         "status": "collected",
@@ -5281,7 +5284,7 @@
       },
       "stale": false,
       "bytes": 1250,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012449&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012449&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "012449",
         "date": "2026-12-31",
@@ -5302,14 +5305,14 @@
     {
       "id": "nav_012817",
       "name": "国泰致和C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012817&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012817&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "012817",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:07.049941+08:00",
+      "checked_at": "2027-01-02T14:50:54.178775+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "d851cc7c0d2ebcc8dff6aa8e772215fe728368d102f52a780b34401b430ad5d2",
@@ -5320,7 +5323,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_012817",
-        "checked_at": "2027-01-01T16:24:07.049941+08:00",
+        "checked_at": "2027-01-02T14:50:54.178775+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "d851cc7c0d2ebcc8dff6aa8e772215fe728368d102f52a780b34401b430ad5d2",
         "status": "collected",
@@ -5343,7 +5346,7 @@
       },
       "stale": false,
       "bytes": 1250,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012817&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012817&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "012817",
         "date": "2026-12-31",
@@ -5364,14 +5367,14 @@
     {
       "id": "nav_012940",
       "name": "中泰星元C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012940&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012940&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "012940",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:07.332585+08:00",
+      "checked_at": "2027-01-02T14:50:55.044062+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "817298c6c761e147b5cddd6ca21df1a26fd48200c1ffafe381c10ad582c2e11d",
@@ -5382,7 +5385,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_012940",
-        "checked_at": "2027-01-01T16:24:07.332585+08:00",
+        "checked_at": "2027-01-02T14:50:55.044062+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "817298c6c761e147b5cddd6ca21df1a26fd48200c1ffafe381c10ad582c2e11d",
         "status": "collected",
@@ -5405,7 +5408,7 @@
       },
       "stale": false,
       "bytes": 1247,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012940&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012940&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "012940",
         "date": "2026-12-31",
@@ -5426,14 +5429,14 @@
     {
       "id": "nav_013620",
       "name": "华安媒体互联网C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013620&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013620&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "013620",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:07.870686+08:00",
+      "checked_at": "2027-01-02T14:50:55.047910+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "2bf5f348cac1a792867d4aa18a463f8298e8b50c260639f39ca8c2026fe5d147",
@@ -5444,7 +5447,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_013620",
-        "checked_at": "2027-01-01T16:24:07.870686+08:00",
+        "checked_at": "2027-01-02T14:50:55.047910+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "2bf5f348cac1a792867d4aa18a463f8298e8b50c260639f39ca8c2026fe5d147",
         "status": "collected",
@@ -5467,7 +5470,7 @@
       },
       "stale": false,
       "bytes": 1249,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013620&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013620&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "013620",
         "date": "2026-12-31",
@@ -5488,14 +5491,14 @@
     {
       "id": "nav_013860",
       "name": "宝盈品质甄选C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013860&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013860&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "013860",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:08.319790+08:00",
+      "checked_at": "2027-01-02T14:50:55.445743+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "6134ce5078ef02a791a5fdd3842b44a85d1f622f72a9706d9a8300ed73a12f8c",
@@ -5506,7 +5509,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_013860",
-        "checked_at": "2027-01-01T16:24:08.319790+08:00",
+        "checked_at": "2027-01-02T14:50:55.445743+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "6134ce5078ef02a791a5fdd3842b44a85d1f622f72a9706d9a8300ed73a12f8c",
         "status": "collected",
@@ -5529,7 +5532,7 @@
       },
       "stale": false,
       "bytes": 1251,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013860&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=013860&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "013860",
         "date": "2026-12-31",
@@ -5550,14 +5553,14 @@
     {
       "id": "nav_017787",
       "name": "万家宏观择时多策略C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=017787&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=017787&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "017787",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:08.838600+08:00",
+      "checked_at": "2027-01-02T14:50:56.041903+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "01b9b00e142611cb7331721cbe6e3624bf98f2463db48bcab2323b8037884ecc",
@@ -5568,7 +5571,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_017787",
-        "checked_at": "2027-01-01T16:24:08.838600+08:00",
+        "checked_at": "2027-01-02T14:50:56.041903+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "01b9b00e142611cb7331721cbe6e3624bf98f2463db48bcab2323b8037884ecc",
         "status": "collected",
@@ -5591,7 +5594,7 @@
       },
       "stale": false,
       "bytes": 1277,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=017787&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=017787&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "017787",
         "date": "2026-12-31",
@@ -5612,14 +5615,14 @@
     {
       "id": "nav_019032",
       "name": "易方达环保主题C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019032&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019032&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "019032",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:09.708830+08:00",
+      "checked_at": "2027-01-02T14:50:56.397582+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "2e771d86c8a7eb6c401b44fbd97a2d2f8dbad93927b66d880ddc52d42eb7d765",
@@ -5630,7 +5633,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_019032",
-        "checked_at": "2027-01-01T16:24:09.708830+08:00",
+        "checked_at": "2027-01-02T14:50:56.397582+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "2e771d86c8a7eb6c401b44fbd97a2d2f8dbad93927b66d880ddc52d42eb7d765",
         "status": "collected",
@@ -5653,7 +5656,7 @@
       },
       "stale": false,
       "bytes": 1247,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019032&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019032&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "019032",
         "date": "2026-12-31",
@@ -5674,17 +5677,17 @@
     {
       "id": "nav_019484",
       "name": "大摩品质生活C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019484&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019484&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "019484",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:09.927208+08:00",
+      "checked_at": "2027-01-02T14:50:57.072609+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
-      "content_sha256": "21ec93287ffc65f4a3a8564c111362fb067a35b5a34d3b12dadde36c25fe49c7",
+      "content_sha256": "046dd209ff27e32c4009e6be1c9080de727891cc741ddf91cde5dbaba4fbf7b8",
       "excerpt": "019484 unit NAV 4.968 on 2026-12-31",
       "http_status": 200,
       "error": null,
@@ -5692,9 +5695,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_019484",
-        "checked_at": "2027-01-01T16:24:09.927208+08:00",
+        "checked_at": "2027-01-02T14:50:57.072609+08:00",
         "publication_date": "2026-12-31",
-        "content_sha256": "21ec93287ffc65f4a3a8564c111362fb067a35b5a34d3b12dadde36c25fe49c7",
+        "content_sha256": "046dd209ff27e32c4009e6be1c9080de727891cc741ddf91cde5dbaba4fbf7b8",
         "status": "collected",
         "nav": {
           "code": "019484",
@@ -5715,7 +5718,7 @@
       },
       "stale": false,
       "bytes": 1246,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019484&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019484&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "019484",
         "date": "2026-12-31",
@@ -5731,19 +5734,19 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "nav_020254",
       "name": "鹏华盛世创新LOF C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=020254&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=020254&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "020254",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:10.589640+08:00",
+      "checked_at": "2027-01-02T14:50:57.891172+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "681368901cc2e3b6275a030e876f6a34fb001b20d66fbabf1690b943609e8058",
@@ -5754,7 +5757,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_020254",
-        "checked_at": "2027-01-01T16:24:10.589640+08:00",
+        "checked_at": "2027-01-02T14:50:57.891172+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "681368901cc2e3b6275a030e876f6a34fb001b20d66fbabf1690b943609e8058",
         "status": "collected",
@@ -5777,7 +5780,7 @@
       },
       "stale": false,
       "bytes": 1245,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=020254&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=020254&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "020254",
         "date": "2026-12-31",
@@ -5798,14 +5801,14 @@
     {
       "id": "nav_021180",
       "name": "易方达产业机遇C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021180&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021180&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "021180",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:11.007305+08:00",
+      "checked_at": "2027-01-02T14:50:58.105180+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "3536d5fd3ce6c9e516a577824d466d07c19fe8ffbfab01e86fdd7e3a681ff5ea",
@@ -5816,7 +5819,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_021180",
-        "checked_at": "2027-01-01T16:24:11.007305+08:00",
+        "checked_at": "2027-01-02T14:50:58.105180+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "3536d5fd3ce6c9e516a577824d466d07c19fe8ffbfab01e86fdd7e3a681ff5ea",
         "status": "collected",
@@ -5839,7 +5842,7 @@
       },
       "stale": false,
       "bytes": 1269,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021180&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021180&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "021180",
         "date": "2026-12-31",
@@ -5860,14 +5863,14 @@
     {
       "id": "nav_021277",
       "name": "广发全球精选人民币C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021277&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021277&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "021277",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:11.215586+08:00",
+      "checked_at": "2027-01-02T14:50:58.151552+08:00",
       "publication_date": "2026-12-30",
       "date_candidates": [],
       "content_sha256": "d7adcc784877f365ea6ab3bb36c642820e229028ba7c3eb31bb9174c61acfbb1",
@@ -5878,7 +5881,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_021277",
-        "checked_at": "2027-01-01T16:24:11.215586+08:00",
+        "checked_at": "2027-01-02T14:50:58.151552+08:00",
         "publication_date": "2026-12-30",
         "content_sha256": "d7adcc784877f365ea6ab3bb36c642820e229028ba7c3eb31bb9174c61acfbb1",
         "status": "collected",
@@ -5901,7 +5904,7 @@
       },
       "stale": false,
       "bytes": 1273,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021277&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021277&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "021277",
         "date": "2026-12-30",
@@ -5922,14 +5925,14 @@
     {
       "id": "nav_021662",
       "name": "国富亚洲机会C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021662&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021662&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "021662",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:11.520774+08:00",
+      "checked_at": "2027-01-02T14:50:58.909211+08:00",
       "publication_date": "2026-12-30",
       "date_candidates": [],
       "content_sha256": "72e84d38a6c3cbf7bf2e8fe1e9e5c292d2c5fb77769c468914fb040e339b9d6c",
@@ -5940,7 +5943,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_021662",
-        "checked_at": "2027-01-01T16:24:11.520774+08:00",
+        "checked_at": "2027-01-02T14:50:58.909211+08:00",
         "publication_date": "2026-12-30",
         "content_sha256": "72e84d38a6c3cbf7bf2e8fe1e9e5c292d2c5fb77769c468914fb040e339b9d6c",
         "status": "collected",
@@ -5963,7 +5966,7 @@
       },
       "stale": false,
       "bytes": 1271,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021662&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021662&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "021662",
         "date": "2026-12-30",
@@ -5984,14 +5987,14 @@
     {
       "id": "nav_021902",
       "name": "广发主题领先C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021902&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021902&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "021902",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:11.556059+08:00",
+      "checked_at": "2027-01-02T14:50:59.054596+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "5679c036146aa6e409d932bef6cd060272ab31a768555b7ecb87ba316adb97b3",
@@ -6002,7 +6005,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_021902",
-        "checked_at": "2027-01-01T16:24:11.556059+08:00",
+        "checked_at": "2027-01-02T14:50:59.054596+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "5679c036146aa6e409d932bef6cd060272ab31a768555b7ecb87ba316adb97b3",
         "status": "collected",
@@ -6025,7 +6028,7 @@
       },
       "stale": false,
       "bytes": 1248,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021902&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021902&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "021902",
         "date": "2026-12-31",
@@ -6046,14 +6049,14 @@
     {
       "id": "nav_022184",
       "name": "富国全球科技互联网C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022184&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022184&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "022184",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:11.845599+08:00",
+      "checked_at": "2027-01-02T14:50:59.152294+08:00",
       "publication_date": "2026-12-30",
       "date_candidates": [],
       "content_sha256": "65329d8098b63b5d697d5c63b65318e059ce71b78ac786979917f73235852333",
@@ -6064,7 +6067,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_022184",
-        "checked_at": "2027-01-01T16:24:11.845599+08:00",
+        "checked_at": "2027-01-02T14:50:59.152294+08:00",
         "publication_date": "2026-12-30",
         "content_sha256": "65329d8098b63b5d697d5c63b65318e059ce71b78ac786979917f73235852333",
         "status": "collected",
@@ -6087,7 +6090,7 @@
       },
       "stale": false,
       "bytes": 1273,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022184&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022184&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "022184",
         "date": "2026-12-30",
@@ -6108,14 +6111,14 @@
     {
       "id": "nav_022415",
       "name": "前海开源国企精选C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022415&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022415&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "022415",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:11.931502+08:00",
+      "checked_at": "2027-01-02T14:50:59.897927+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "16de20b37a8fe485d23c1a3b417035cfd398487f80a832f8fe2878371ded6565",
@@ -6126,7 +6129,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_022415",
-        "checked_at": "2027-01-01T16:24:11.931502+08:00",
+        "checked_at": "2027-01-02T14:50:59.897927+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "16de20b37a8fe485d23c1a3b417035cfd398487f80a832f8fe2878371ded6565",
         "status": "collected",
@@ -6149,7 +6152,7 @@
       },
       "stale": false,
       "bytes": 1255,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022415&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022415&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "022415",
         "date": "2026-12-31",
@@ -6170,14 +6173,14 @@
     {
       "id": "nav_022714",
       "name": "万家新兴蓝筹C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022714&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022714&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "022714",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:12.169352+08:00",
+      "checked_at": "2027-01-02T14:51:00.175654+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "425fc0b645e569fb6ca8f3b3fa5ecd5570d8b127947b9d8a7e2a2f81c775706c",
@@ -6188,7 +6191,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_022714",
-        "checked_at": "2027-01-01T16:24:12.169352+08:00",
+        "checked_at": "2027-01-02T14:51:00.175654+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "425fc0b645e569fb6ca8f3b3fa5ecd5570d8b127947b9d8a7e2a2f81c775706c",
         "status": "collected",
@@ -6211,7 +6214,7 @@
       },
       "stale": false,
       "bytes": 1277,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022714&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022714&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "022714",
         "date": "2026-12-31",
@@ -6232,14 +6235,14 @@
     {
       "id": "nav_023875",
       "name": "兴全合润C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=023875&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=023875&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "023875",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:12.453359+08:00",
+      "checked_at": "2027-01-02T14:51:00.840119+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "8d7b3e0be1b8a7bd25876fbaa44ee74158cc47e387cfe3cfa16238e2a7cc0c9e",
@@ -6250,7 +6253,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_023875",
-        "checked_at": "2027-01-01T16:24:12.453359+08:00",
+        "checked_at": "2027-01-02T14:51:00.840119+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "8d7b3e0be1b8a7bd25876fbaa44ee74158cc47e387cfe3cfa16238e2a7cc0c9e",
         "status": "collected",
@@ -6273,7 +6276,7 @@
       },
       "stale": false,
       "bytes": 1248,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=023875&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=023875&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "023875",
         "date": "2026-12-31",
@@ -6294,14 +6297,14 @@
     {
       "id": "nav_027170",
       "name": "交银环球精选C",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=027170&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=027170&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "027170",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:13.388103+08:00",
+      "checked_at": "2027-01-02T14:51:00.897463+08:00",
       "publication_date": "2026-12-30",
       "date_candidates": [],
       "content_sha256": "b6c912e58e142e2613aa679a0d754eeed4edd460301e44d7f8d369e793bc83fb",
@@ -6312,7 +6315,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_027170",
-        "checked_at": "2027-01-01T16:24:13.388103+08:00",
+        "checked_at": "2027-01-02T14:51:00.897463+08:00",
         "publication_date": "2026-12-30",
         "content_sha256": "b6c912e58e142e2613aa679a0d754eeed4edd460301e44d7f8d369e793bc83fb",
         "status": "collected",
@@ -6335,7 +6338,7 @@
       },
       "stale": false,
       "bytes": 1249,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=027170&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=027170&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "027170",
         "date": "2026-12-30",
@@ -6356,14 +6359,14 @@
     {
       "id": "nav_519697",
       "name": "交银优势行业",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=519697&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=519697&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "519697",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:13.393252+08:00",
+      "checked_at": "2027-01-02T14:51:01.119211+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "b72f92f79950eb4e3cf56571b2c99d85ebcc23b22517b3addff6a02e478a1b90",
@@ -6374,7 +6377,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_519697",
-        "checked_at": "2027-01-01T16:24:13.393252+08:00",
+        "checked_at": "2027-01-02T14:51:01.119211+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "b72f92f79950eb4e3cf56571b2c99d85ebcc23b22517b3addff6a02e478a1b90",
         "status": "collected",
@@ -6397,7 +6400,7 @@
       },
       "stale": false,
       "bytes": 1248,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=519697&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=519697&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "519697",
         "date": "2026-12-31",
@@ -6418,14 +6421,14 @@
     {
       "id": "nav_110020",
       "name": "易方达沪深300ETF联接A",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=110020&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=110020&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "110020",
       "product_kind": "fund",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:13.929986+08:00",
+      "checked_at": "2027-01-02T14:51:01.818923+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "cf4c13aab53174b55bb91936acd777366da5947e594d7438084fb3d88c5ef71f",
@@ -6436,7 +6439,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_110020",
-        "checked_at": "2027-01-01T16:24:13.929986+08:00",
+        "checked_at": "2027-01-02T14:51:01.818923+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "cf4c13aab53174b55bb91936acd777366da5947e594d7438084fb3d88c5ef71f",
         "status": "collected",
@@ -6459,7 +6462,7 @@
       },
       "stale": false,
       "bytes": 1268,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=110020&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=110020&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "110020",
         "date": "2026-12-31",
@@ -6480,14 +6483,14 @@
     {
       "id": "nav_510300",
       "name": "ETF 510300",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510300&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510300&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "510300",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:14.146557+08:00",
+      "checked_at": "2027-01-02T14:51:01.939523+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "4ea0fb9b15b31f3e1964ab08cc360f914ee2e08f164e03b1e3b39f6f0886a0e5",
@@ -6498,7 +6501,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_510300",
-        "checked_at": "2027-01-01T16:24:14.146557+08:00",
+        "checked_at": "2027-01-02T14:51:01.939523+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "4ea0fb9b15b31f3e1964ab08cc360f914ee2e08f164e03b1e3b39f6f0886a0e5",
         "status": "collected",
@@ -6521,7 +6524,7 @@
       },
       "stale": false,
       "bytes": 1260,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510300&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510300&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "510300",
         "date": "2026-12-31",
@@ -6542,14 +6545,14 @@
     {
       "id": "nav_510880",
       "name": "ETF 510880",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510880&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510880&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "510880",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:14.812523+08:00",
+      "checked_at": "2027-01-02T14:51:02.252037+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "614840fc314874b3891ea1cb8e3109c910b3b6fcff91df1746751f359e64715e",
@@ -6560,7 +6563,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_510880",
-        "checked_at": "2027-01-01T16:24:14.812523+08:00",
+        "checked_at": "2027-01-02T14:51:02.252037+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "614840fc314874b3891ea1cb8e3109c910b3b6fcff91df1746751f359e64715e",
         "status": "collected",
@@ -6583,7 +6586,7 @@
       },
       "stale": false,
       "bytes": 1260,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510880&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510880&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "510880",
         "date": "2026-12-31",
@@ -6604,14 +6607,14 @@
     {
       "id": "nav_512010",
       "name": "ETF 512010",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512010&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512010&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "512010",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:14.915580+08:00",
+      "checked_at": "2027-01-02T14:51:02.620347+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "1633658829b3e2d42d4e71661ff501ef9eb928397ceb39753a2fbce1d06878fc",
@@ -6622,7 +6625,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_512010",
-        "checked_at": "2027-01-01T16:24:14.915580+08:00",
+        "checked_at": "2027-01-02T14:51:02.620347+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "1633658829b3e2d42d4e71661ff501ef9eb928397ceb39753a2fbce1d06878fc",
         "status": "collected",
@@ -6645,7 +6648,7 @@
       },
       "stale": false,
       "bytes": 1260,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512010&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512010&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "512010",
         "date": "2026-12-31",
@@ -6666,14 +6669,14 @@
     {
       "id": "nav_512400",
       "name": "ETF 512400",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512400&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512400&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "512400",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:15.065006+08:00",
+      "checked_at": "2027-01-02T14:51:02.833855+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "7957d4057a67aa9ee355fc31903193f24f6bb35ff60aec408c86115f9bb28614",
@@ -6684,7 +6687,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_512400",
-        "checked_at": "2027-01-01T16:24:15.065006+08:00",
+        "checked_at": "2027-01-02T14:51:02.833855+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "7957d4057a67aa9ee355fc31903193f24f6bb35ff60aec408c86115f9bb28614",
         "status": "collected",
@@ -6707,7 +6710,7 @@
       },
       "stale": false,
       "bytes": 1261,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512400&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512400&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "512400",
         "date": "2026-12-31",
@@ -6728,14 +6731,14 @@
     {
       "id": "nav_512480",
       "name": "ETF 512480",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512480&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512480&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "512480",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:15.071784+08:00",
+      "checked_at": "2027-01-02T14:51:02.918634+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "3d4704eaf27ed420ad8039a30d42e4966a0fb1a7fc4ef7ab94eada5944b64f08",
@@ -6746,7 +6749,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_512480",
-        "checked_at": "2027-01-01T16:24:15.071784+08:00",
+        "checked_at": "2027-01-02T14:51:02.918634+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "3d4704eaf27ed420ad8039a30d42e4966a0fb1a7fc4ef7ab94eada5944b64f08",
         "status": "collected",
@@ -6769,7 +6772,7 @@
       },
       "stale": false,
       "bytes": 1260,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512480&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512480&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "512480",
         "date": "2026-12-31",
@@ -6790,14 +6793,14 @@
     {
       "id": "nav_513500",
       "name": "博时标普500ETF",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=513500&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=513500&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "513500",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:16.386265+08:00",
+      "checked_at": "2027-01-02T14:51:04.043733+08:00",
       "publication_date": "2026-12-30",
       "date_candidates": [],
       "content_sha256": "201b8642197879716cd520c5a95ba04b1824fa01d41e3a883d7ea142f9e2dab7",
@@ -6808,7 +6811,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_513500",
-        "checked_at": "2027-01-01T16:24:16.386265+08:00",
+        "checked_at": "2027-01-02T14:51:04.043733+08:00",
         "publication_date": "2026-12-30",
         "content_sha256": "201b8642197879716cd520c5a95ba04b1824fa01d41e3a883d7ea142f9e2dab7",
         "status": "collected",
@@ -6831,7 +6834,7 @@
       },
       "stale": false,
       "bytes": 1262,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=513500&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=513500&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "513500",
         "date": "2026-12-30",
@@ -6852,14 +6855,14 @@
     {
       "id": "nav_515880",
       "name": "ETF 515880",
-      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=515880&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=515880&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "kind": "nav",
       "group": "nav",
       "family": "eastmoney_nav",
       "code": "515880",
       "product_kind": "etf",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:16.696041+08:00",
+      "checked_at": "2027-01-02T14:51:04.554868+08:00",
       "publication_date": "2026-12-31",
       "date_candidates": [],
       "content_sha256": "c519278504f8e8659e9cc47d163f07365d324f3644e7fb2c0659d606d2f24b6b",
@@ -6870,7 +6873,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "nav_515880",
-        "checked_at": "2027-01-01T16:24:16.696041+08:00",
+        "checked_at": "2027-01-02T14:51:04.554868+08:00",
         "publication_date": "2026-12-31",
         "content_sha256": "c519278504f8e8659e9cc47d163f07365d324f3644e7fb2c0659d606d2f24b6b",
         "status": "collected",
@@ -6893,7 +6896,7 @@
       },
       "stale": false,
       "bytes": 1260,
-      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=515880&pageIndex=1&pageSize=5&endDate=2027-01-01",
+      "final_url": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=515880&pageIndex=1&pageSize=5&endDate=2027-01-02",
       "nav": {
         "code": "515880",
         "date": "2026-12-31",
@@ -6919,21 +6922,21 @@
       "group": "manager",
       "family": "manager_022415",
       "code": "022415",
-      "status": "failed",
-      "checked_at": "2027-01-01T16:24:17.319591+08:00",
-      "publication_date": null,
+      "status": "collected",
+      "checked_at": "2027-01-02T14:51:05.130539+08:00",
+      "publication_date": "2024-12-06",
       "date_candidates": [],
-      "content_sha256": null,
+      "content_sha256": "59f3e19ec6f05d7ae762965e4e4e89e10d140a3c0ec2e371228b29c616b8fe01",
       "excerpt": "",
-      "http_status": null,
-      "error": "URLError",
+      "http_status": 200,
+      "error": null,
       "fact_reverified": false,
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_022415",
-        "checked_at": "2026-12-31T15:59:05.119440+08:00",
+        "checked_at": "2027-01-02T14:51:05.130539+08:00",
         "publication_date": "2024-12-06",
-        "content_sha256": "34681cf9e7c6692282df4f8e6aed98d8552fe1d85d8d009fc6b6fda772d74a0c",
+        "content_sha256": "59f3e19ec6f05d7ae762965e4e4e89e10d140a3c0ec2e371228b29c616b8fe01",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -6966,7 +6969,37 @@
         "date_candidates": [],
         "excerpt": ""
       },
-      "stale": true,
+      "stale": false,
+      "bytes": 51924,
+      "final_url": "https://fundf10.eastmoney.com/jjjl_022415.html",
+      "manager": {
+        "appointments": [
+          {
+            "start_date": "2024-12-06",
+            "end_date": null,
+            "managers": [
+              "田维"
+            ],
+            "end_marker": "至今"
+          }
+        ],
+        "current_appointments": [
+          {
+            "start_date": "2024-12-06",
+            "end_date": null,
+            "managers": [
+              "田维"
+            ],
+            "end_marker": "至今"
+          }
+        ],
+        "current_managers": [
+          "田维"
+        ],
+        "appointment_signature": "402e35284587169fcea7abf407439b5570b331aed2f9cc64fb7ecb027a6d25ab",
+        "excluded_future_count": 0,
+        "fact_reverified": false
+      },
       "attempted": true,
       "change_status": "first observation or unavailable"
     },
@@ -6979,7 +7012,7 @@
       "family": "manager_022415",
       "code": "022415",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:18.301310+08:00",
+      "checked_at": "2027-01-02T14:51:05.494601+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -7001,7 +7034,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_022415",
-        "checked_at": "2027-01-01T16:24:18.301310+08:00",
+        "checked_at": "2027-01-02T14:51:05.494601+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "7ff2cfb980eafb3a596be1e76ce97d3d7f5a34f05125e1f4df9844468129830c",
         "status": "collected",
@@ -7092,10 +7125,10 @@
       "family": "manager_021902",
       "code": "021902",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:18.348361+08:00",
+      "checked_at": "2027-01-02T14:51:05.603485+08:00",
       "publication_date": "2024-07-25",
       "date_candidates": [],
-      "content_sha256": "114acbb79f62d348494aa0e174e35ff13a461f27905853b4043b6dc48cebad0d",
+      "content_sha256": "78806b963e0826b3a9d16b91c6cd28b27714cfa7b6f8a66da6c466bc6fcd271f",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -7103,9 +7136,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_021902",
-        "checked_at": "2027-01-01T16:24:18.348361+08:00",
+        "checked_at": "2027-01-02T14:51:05.603485+08:00",
         "publication_date": "2024-07-25",
-        "content_sha256": "114acbb79f62d348494aa0e174e35ff13a461f27905853b4043b6dc48cebad0d",
+        "content_sha256": "78806b963e0826b3a9d16b91c6cd28b27714cfa7b6f8a66da6c466bc6fcd271f",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -7170,7 +7203,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_021902",
@@ -7181,7 +7214,7 @@
       "family": "manager_021902",
       "code": "021902",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:18.904656+08:00",
+      "checked_at": "2027-01-02T14:51:05.899899+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -7198,7 +7231,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_021902",
-        "checked_at": "2027-01-01T16:24:18.904656+08:00",
+        "checked_at": "2027-01-02T14:51:05.899899+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "fc5a758ee4a9cd705c15cf1f346c6a5147749d2f05b2cf8f2e1e0591629fdc3e",
         "status": "collected",
@@ -7264,10 +7297,10 @@
       "family": "manager_011066",
       "code": "011066",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:19.402200+08:00",
+      "checked_at": "2027-01-02T14:51:06.803790+08:00",
       "publication_date": "2020-12-25",
       "date_candidates": [],
-      "content_sha256": "835240b313b72014bb2b527dc99eb9f75d38a9f7b3bd315c351b5c904beb67ad",
+      "content_sha256": "7c6b6f58699e812b723f59a891e3e7ffbb5af15e4bfe0b47e9fc6a72beb1e53e",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -7275,9 +7308,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_011066",
-        "checked_at": "2027-01-01T16:24:19.402200+08:00",
+        "checked_at": "2027-01-02T14:51:06.803790+08:00",
         "publication_date": "2020-12-25",
-        "content_sha256": "835240b313b72014bb2b527dc99eb9f75d38a9f7b3bd315c351b5c904beb67ad",
+        "content_sha256": "7c6b6f58699e812b723f59a891e3e7ffbb5af15e4bfe0b47e9fc6a72beb1e53e",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -7342,7 +7375,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_011066",
@@ -7353,7 +7386,7 @@
       "family": "manager_011066",
       "code": "011066",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:19.506106+08:00",
+      "checked_at": "2027-01-02T14:51:07.024845+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -7380,7 +7413,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_011066",
-        "checked_at": "2027-01-01T16:24:19.506106+08:00",
+        "checked_at": "2027-01-02T14:51:07.024845+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "f825a5aeb36acdccaed4f9cc59cd422fbd99fc4f265c9888c1e6e4a4508793fe",
         "status": "collected",
@@ -7496,10 +7529,10 @@
       "family": "manager_021180",
       "code": "021180",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:19.798407+08:00",
+      "checked_at": "2027-01-02T14:51:07.063055+08:00",
       "publication_date": "2024-08-28",
       "date_candidates": [],
-      "content_sha256": "bddc833d614e97101e91801dab8bbe6d7ff796579880d68a08c57abebc8b5f3d",
+      "content_sha256": "1dadf209416cec81bd6c95eeae9e4e8bade8205e3019f505b3daff1084303034",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -7507,9 +7540,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_021180",
-        "checked_at": "2027-01-01T16:24:19.798407+08:00",
+        "checked_at": "2027-01-02T14:51:07.063055+08:00",
         "publication_date": "2024-08-28",
-        "content_sha256": "bddc833d614e97101e91801dab8bbe6d7ff796579880d68a08c57abebc8b5f3d",
+        "content_sha256": "1dadf209416cec81bd6c95eeae9e4e8bade8205e3019f505b3daff1084303034",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -7574,7 +7607,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_021180",
@@ -7585,7 +7618,7 @@
       "family": "manager_021180",
       "code": "021180",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:20.464037+08:00",
+      "checked_at": "2027-01-02T14:51:07.112166+08:00",
       "publication_date": null,
       "date_candidates": [],
       "content_sha256": "8ec2cb0d0965ca9fc152d0dd7244c5efd45f9b0826a58fd3f2a71073c306003b",
@@ -7596,7 +7629,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_021180",
-        "checked_at": "2027-01-01T16:24:20.464037+08:00",
+        "checked_at": "2027-01-02T14:51:07.112166+08:00",
         "publication_date": null,
         "content_sha256": "8ec2cb0d0965ca9fc152d0dd7244c5efd45f9b0826a58fd3f2a71073c306003b",
         "status": "collected",
@@ -7633,21 +7666,21 @@
       "group": "manager",
       "family": "manager_010390",
       "code": "010390",
-      "status": "failed",
-      "checked_at": "2027-01-01T16:24:20.465903+08:00",
-      "publication_date": null,
+      "status": "collected",
+      "checked_at": "2027-01-02T14:51:08.068227+08:00",
+      "publication_date": "2026-05-29",
       "date_candidates": [],
-      "content_sha256": null,
+      "content_sha256": "b6c83eb78f384a5edeccdccc5b8b821eca897096b6f7fe916711840a2d8a10a3",
       "excerpt": "",
-      "http_status": null,
-      "error": "URLError",
+      "http_status": 200,
+      "error": null,
       "fact_reverified": false,
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_010390",
-        "checked_at": "2027-01-01T15:20:24.230979+08:00",
+        "checked_at": "2027-01-02T14:51:08.068227+08:00",
         "publication_date": "2026-05-29",
-        "content_sha256": "ea4f25ea4b7731134649bfc54b87c6f22ba449caea08187ceb5d554f567e521f",
+        "content_sha256": "b6c83eb78f384a5edeccdccc5b8b821eca897096b6f7fe916711840a2d8a10a3",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -7714,7 +7747,71 @@
         "date_candidates": [],
         "excerpt": ""
       },
-      "stale": true,
+      "stale": false,
+      "bytes": 43202,
+      "final_url": "https://fundf10.eastmoney.com/jjjl_010390.html",
+      "manager": {
+        "appointments": [
+          {
+            "start_date": "2026-05-29",
+            "end_date": null,
+            "managers": [
+              "黄蕴藉"
+            ],
+            "end_marker": "至今"
+          },
+          {
+            "start_date": "2025-09-17",
+            "end_date": "2026-05-28",
+            "managers": [
+              "彭珂",
+              "黄蕴藉"
+            ],
+            "end_marker": "2026-05-28"
+          },
+          {
+            "start_date": "2024-09-28",
+            "end_date": "2025-09-16",
+            "managers": [
+              "彭珂"
+            ],
+            "end_marker": "2025-09-16"
+          },
+          {
+            "start_date": "2023-10-14",
+            "end_date": "2024-09-27",
+            "managers": [
+              "彭珂",
+              "杨嘉文"
+            ],
+            "end_marker": "2024-09-27"
+          },
+          {
+            "start_date": "2020-11-02",
+            "end_date": "2023-10-13",
+            "managers": [
+              "杨嘉文"
+            ],
+            "end_marker": "2023-10-13"
+          }
+        ],
+        "current_appointments": [
+          {
+            "start_date": "2026-05-29",
+            "end_date": null,
+            "managers": [
+              "黄蕴藉"
+            ],
+            "end_marker": "至今"
+          }
+        ],
+        "current_managers": [
+          "黄蕴藉"
+        ],
+        "appointment_signature": "d802fe4b098f2f1af18cf8dc763dd2326d1336bb0573feeed58c22a92d2df529",
+        "excluded_future_count": 0,
+        "fact_reverified": false
+      },
       "attempted": true,
       "change_status": "first observation or unavailable"
     },
@@ -7727,7 +7824,7 @@
       "family": "manager_010390",
       "code": "010390",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:21.103077+08:00",
+      "checked_at": "2027-01-02T14:51:08.172800+08:00",
       "publication_date": null,
       "date_candidates": [],
       "content_sha256": "ea57f57818e1a5eaae526cbcc8005e1d450585f47c6ac0f51d182a05ea421a74",
@@ -7738,7 +7835,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_010390",
-        "checked_at": "2027-01-01T16:24:21.103077+08:00",
+        "checked_at": "2027-01-02T14:51:08.172800+08:00",
         "publication_date": null,
         "content_sha256": "ea57f57818e1a5eaae526cbcc8005e1d450585f47c6ac0f51d182a05ea421a74",
         "status": "collected",
@@ -7776,10 +7873,10 @@
       "family": "manager_022714",
       "code": "022714",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:21.176241+08:00",
+      "checked_at": "2027-01-02T14:51:08.225429+08:00",
       "publication_date": "2024-11-27",
       "date_candidates": [],
-      "content_sha256": "b2fbb38a1e8eff994f625531e5767cd31bebd3535ef11795da90f497f311ca00",
+      "content_sha256": "46c87142ec402140bfc3649157b5ad827bd5de9ed817b11f0a6e77e6fa68ca56",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -7787,9 +7884,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_022714",
-        "checked_at": "2027-01-01T16:24:21.176241+08:00",
+        "checked_at": "2027-01-02T14:51:08.225429+08:00",
         "publication_date": "2024-11-27",
-        "content_sha256": "b2fbb38a1e8eff994f625531e5767cd31bebd3535ef11795da90f497f311ca00",
+        "content_sha256": "46c87142ec402140bfc3649157b5ad827bd5de9ed817b11f0a6e77e6fa68ca56",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -7854,7 +7951,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "first observation or unavailable"
+      "change_status": "changed"
     },
     {
       "id": "announcements_022714",
@@ -7865,7 +7962,7 @@
       "family": "manager_022714",
       "code": "022714",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:22.243079+08:00",
+      "checked_at": "2027-01-02T14:51:08.962513+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -7879,7 +7976,7 @@
           "publication_date": "2026-10-27"
         }
       ],
-      "content_sha256": "6bd05d17ba04dd013ab5b86c77b051a713bdb516d20c50118715a3db76145fa6",
+      "content_sha256": "8e76cfb34a20a4e5523e2bb5ddfc0933d88084091d35c2003038a169d69b275e",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -7887,9 +7984,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_022714",
-        "checked_at": "2027-01-01T16:24:22.243079+08:00",
+        "checked_at": "2027-01-02T14:51:08.962513+08:00",
         "publication_date": "2026-10-27",
-        "content_sha256": "6bd05d17ba04dd013ab5b86c77b051a713bdb516d20c50118715a3db76145fa6",
+        "content_sha256": "8e76cfb34a20a4e5523e2bb5ddfc0933d88084091d35c2003038a169d69b275e",
         "status": "collected",
         "announcements": {
           "items": [
@@ -7935,7 +8032,7 @@
         "excerpt": ""
       },
       "stale": false,
-      "bytes": 6201,
+      "bytes": 6069,
       "final_url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=022714&pageIndex=1&pageSize=20&type=0",
       "announcements": {
         "items": [
@@ -7967,7 +8064,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "manager_519697",
@@ -7978,10 +8075,10 @@
       "family": "manager_519697",
       "code": "519697",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:22.591660+08:00",
+      "checked_at": "2027-01-02T14:51:09.176518+08:00",
       "publication_date": "2015-07-11",
       "date_candidates": [],
-      "content_sha256": "684e9e6e5fbd806aa355832183ecd7c37de4912638c220926c2b5af3855c0a9b",
+      "content_sha256": "d15dd62b6f98bbdce3fd08b5660fed151dead4ac51527b053dd5ccf917cb7293",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -7989,9 +8086,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_519697",
-        "checked_at": "2027-01-01T16:24:22.591660+08:00",
+        "checked_at": "2027-01-02T14:51:09.176518+08:00",
         "publication_date": "2015-07-11",
-        "content_sha256": "684e9e6e5fbd806aa355832183ecd7c37de4912638c220926c2b5af3855c0a9b",
+        "content_sha256": "d15dd62b6f98bbdce3fd08b5660fed151dead4ac51527b053dd5ccf917cb7293",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -8090,7 +8187,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "first observation or unavailable"
+      "change_status": "changed"
     },
     {
       "id": "announcements_519697",
@@ -8101,7 +8198,7 @@
       "family": "manager_519697",
       "code": "519697",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:23.209522+08:00",
+      "checked_at": "2027-01-02T14:51:09.202554+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -8143,7 +8240,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_519697",
-        "checked_at": "2027-01-01T16:24:23.209522+08:00",
+        "checked_at": "2027-01-02T14:51:09.202554+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "e6912c7566881ad5b415d7b8fb4fb1e4494ea8d86bbe763db7a77e8a4ed78cef",
         "status": "collected",
@@ -8334,10 +8431,10 @@
       "family": "manager_027170",
       "code": "027170",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:23.408176+08:00",
+      "checked_at": "2027-01-02T14:51:09.347255+08:00",
       "publication_date": "2026-10-29",
       "date_candidates": [],
-      "content_sha256": "4264f72afcf203ba72998f72d8a8059ada9ebb53e9e7315838cc172a94c5461f",
+      "content_sha256": "97e176be7c7cac361c911282abc4e8c8b5e9ce9497979ee84dddbb004cb12256",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -8345,9 +8442,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_027170",
-        "checked_at": "2027-01-01T16:24:23.408176+08:00",
+        "checked_at": "2027-01-02T14:51:09.347255+08:00",
         "publication_date": "2026-10-29",
-        "content_sha256": "4264f72afcf203ba72998f72d8a8059ada9ebb53e9e7315838cc172a94c5461f",
+        "content_sha256": "97e176be7c7cac361c911282abc4e8c8b5e9ce9497979ee84dddbb004cb12256",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -8430,7 +8527,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_027170",
@@ -8441,7 +8538,7 @@
       "family": "manager_027170",
       "code": "027170",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:23.716089+08:00",
+      "checked_at": "2027-01-02T14:51:09.451853+08:00",
       "publication_date": null,
       "date_candidates": [],
       "content_sha256": "bdef998114bee624e57c9ea71fb87dde22d8ca7710f622d737f785b114c7aa50",
@@ -8452,7 +8549,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_027170",
-        "checked_at": "2027-01-01T16:24:23.716089+08:00",
+        "checked_at": "2027-01-02T14:51:09.451853+08:00",
         "publication_date": null,
         "content_sha256": "bdef998114bee624e57c9ea71fb87dde22d8ca7710f622d737f785b114c7aa50",
         "status": "collected",
@@ -8489,21 +8586,21 @@
       "group": "manager",
       "family": "manager_008270",
       "code": "008270",
-      "status": "failed",
-      "checked_at": "2027-01-01T16:24:23.801240+08:00",
-      "publication_date": null,
+      "status": "collected",
+      "checked_at": "2027-01-02T14:51:09.644628+08:00",
+      "publication_date": "2019-12-30",
       "date_candidates": [],
-      "content_sha256": null,
+      "content_sha256": "aa59727c1fcf293b9fb7727125b6db9a5df392733f00796ce28dc1aff77978f1",
       "excerpt": "",
-      "http_status": null,
-      "error": "URLError",
+      "http_status": 200,
+      "error": null,
       "fact_reverified": false,
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_008270",
-        "checked_at": "2027-01-01T15:20:27.314442+08:00",
+        "checked_at": "2027-01-02T14:51:09.644628+08:00",
         "publication_date": "2019-12-30",
-        "content_sha256": "22785de7a3798acf31d44cceeaafc4bb4508ce2bad7722d290fd1e16728ec356",
+        "content_sha256": "aa59727c1fcf293b9fb7727125b6db9a5df392733f00796ce28dc1aff77978f1",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -8536,7 +8633,37 @@
         "date_candidates": [],
         "excerpt": ""
       },
-      "stale": true,
+      "stale": false,
+      "bytes": 52700,
+      "final_url": "https://fundf10.eastmoney.com/jjjl_008270.html",
+      "manager": {
+        "appointments": [
+          {
+            "start_date": "2019-12-30",
+            "end_date": null,
+            "managers": [
+              "徐彦"
+            ],
+            "end_marker": "至今"
+          }
+        ],
+        "current_appointments": [
+          {
+            "start_date": "2019-12-30",
+            "end_date": null,
+            "managers": [
+              "徐彦"
+            ],
+            "end_marker": "至今"
+          }
+        ],
+        "current_managers": [
+          "徐彦"
+        ],
+        "appointment_signature": "e72f4acececf183875336430dc8d49ec929456e0c76aae10e7232bad1533966c",
+        "excluded_future_count": 0,
+        "fact_reverified": false
+      },
       "attempted": true,
       "change_status": "first observation or unavailable"
     },
@@ -8549,7 +8676,7 @@
       "family": "manager_008270",
       "code": "008270",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:24.632544+08:00",
+      "checked_at": "2027-01-02T14:51:10.178796+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -8576,7 +8703,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_008270",
-        "checked_at": "2027-01-01T16:24:24.632544+08:00",
+        "checked_at": "2027-01-02T14:51:10.178796+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "c8bd349ddfc3ce2004d98b565b416dcb852477de315c3bdd98077c01b88eb000",
         "status": "collected",
@@ -8692,10 +8819,10 @@
       "family": "manager_019032",
       "code": "019032",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:24.702589+08:00",
+      "checked_at": "2027-01-02T14:51:10.294330+08:00",
       "publication_date": "2023-11-15",
       "date_candidates": [],
-      "content_sha256": "8d52cde2c4d9d7951ee3022f505f0107929435cde5f93f52821153a8fbf2a24f",
+      "content_sha256": "8e9d654347a09ec7ceff8abe4bf419b768974148d8279a995bb711ac3766a3dd",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -8703,9 +8830,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_019032",
-        "checked_at": "2027-01-01T16:24:24.702589+08:00",
+        "checked_at": "2027-01-02T14:51:10.294330+08:00",
         "publication_date": "2023-11-15",
-        "content_sha256": "8d52cde2c4d9d7951ee3022f505f0107929435cde5f93f52821153a8fbf2a24f",
+        "content_sha256": "8e9d654347a09ec7ceff8abe4bf419b768974148d8279a995bb711ac3766a3dd",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -8770,7 +8897,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_019032",
@@ -8781,7 +8908,7 @@
       "family": "manager_019032",
       "code": "019032",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:25.500151+08:00",
+      "checked_at": "2027-01-02T14:51:10.473638+08:00",
       "publication_date": null,
       "date_candidates": [],
       "content_sha256": "65b1775062ccd17068e3b1033ca1b9204e1aad45e5821516d4ebc53c0ce12f5f",
@@ -8792,7 +8919,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_019032",
-        "checked_at": "2027-01-01T16:24:25.500151+08:00",
+        "checked_at": "2027-01-02T14:51:10.473638+08:00",
         "publication_date": null,
         "content_sha256": "65b1775062ccd17068e3b1033ca1b9204e1aad45e5821516d4ebc53c0ce12f5f",
         "status": "collected",
@@ -8830,10 +8957,10 @@
       "family": "manager_017787",
       "code": "017787",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:25.760810+08:00",
+      "checked_at": "2027-01-02T14:51:10.674876+08:00",
       "publication_date": "2023-01-17",
       "date_candidates": [],
-      "content_sha256": "02de693113bab135a4878dbe0a570c8d7ca2d8ea980692c502d3ba45b977131d",
+      "content_sha256": "18cc7d4ca3195b2faa36ffc3337c6db1a8f8213884473fef085316c93875e6f2",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -8841,9 +8968,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_017787",
-        "checked_at": "2027-01-01T16:24:25.760810+08:00",
+        "checked_at": "2027-01-02T14:51:10.674876+08:00",
         "publication_date": "2023-01-17",
-        "content_sha256": "02de693113bab135a4878dbe0a570c8d7ca2d8ea980692c502d3ba45b977131d",
+        "content_sha256": "18cc7d4ca3195b2faa36ffc3337c6db1a8f8213884473fef085316c93875e6f2",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -8908,7 +9035,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_017787",
@@ -8919,7 +9046,7 @@
       "family": "manager_017787",
       "code": "017787",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:26.453365+08:00",
+      "checked_at": "2027-01-02T14:51:10.890794+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -8941,7 +9068,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_017787",
-        "checked_at": "2027-01-01T16:24:26.453365+08:00",
+        "checked_at": "2027-01-02T14:51:10.890794+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "0e97cf1cdf51b56d5807eca053bfd448382e09f8814cd16aa6994f2c42fab219",
         "status": "collected",
@@ -9032,10 +9159,10 @@
       "family": "manager_020254",
       "code": "020254",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:27.130322+08:00",
+      "checked_at": "2027-01-02T14:51:11.019315+08:00",
       "publication_date": "2023-12-13",
       "date_candidates": [],
-      "content_sha256": "492bf6aa28b03ed756ef56884bba2495b0fa5d6c349ef5609fbb8a00e6cd3f34",
+      "content_sha256": "b78965589f9ee5e8774beb7e07272a3dbbfe2f961f058deae65ca22ee7cec250",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -9043,9 +9170,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_020254",
-        "checked_at": "2027-01-01T16:24:27.130322+08:00",
+        "checked_at": "2027-01-02T14:51:11.019315+08:00",
         "publication_date": "2023-12-13",
-        "content_sha256": "492bf6aa28b03ed756ef56884bba2495b0fa5d6c349ef5609fbb8a00e6cd3f34",
+        "content_sha256": "b78965589f9ee5e8774beb7e07272a3dbbfe2f961f058deae65ca22ee7cec250",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -9110,7 +9237,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_020254",
@@ -9121,7 +9248,7 @@
       "family": "manager_020254",
       "code": "020254",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:28.563217+08:00",
+      "checked_at": "2027-01-02T14:51:11.520690+08:00",
       "publication_date": "2026-10-26",
       "date_candidates": [
         {
@@ -9143,7 +9270,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_020254",
-        "checked_at": "2027-01-01T16:24:28.563217+08:00",
+        "checked_at": "2027-01-02T14:51:11.520690+08:00",
         "publication_date": "2026-10-26",
         "content_sha256": "2cb22fa07a04ee57fee4c2eb23c3d4386e779a17902b67d717a9df9d4cbf4d87",
         "status": "collected",
@@ -9234,10 +9361,10 @@
       "family": "manager_012817",
       "code": "012817",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:28.951933+08:00",
+      "checked_at": "2027-01-02T14:51:11.786221+08:00",
       "publication_date": "2022-01-21",
       "date_candidates": [],
-      "content_sha256": "6e1fe179750df5f0bf4a4eafb573d134fbd50f332e3793021c05d2c41da1a454",
+      "content_sha256": "01243b82cee7d5c8794ddd274b1345af4976ceaa78d51fb882b274a29044d5e9",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -9245,9 +9372,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_012817",
-        "checked_at": "2027-01-01T16:24:28.951933+08:00",
+        "checked_at": "2027-01-02T14:51:11.786221+08:00",
         "publication_date": "2022-01-21",
-        "content_sha256": "6e1fe179750df5f0bf4a4eafb573d134fbd50f332e3793021c05d2c41da1a454",
+        "content_sha256": "01243b82cee7d5c8794ddd274b1345af4976ceaa78d51fb882b274a29044d5e9",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -9281,7 +9408,7 @@
         "excerpt": ""
       },
       "stale": false,
-      "bytes": 44707,
+      "bytes": 45043,
       "final_url": "https://fundf10.eastmoney.com/jjjl_012817.html",
       "manager": {
         "appointments": [
@@ -9312,7 +9439,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_012817",
@@ -9323,7 +9450,7 @@
       "family": "manager_012817",
       "code": "012817",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:29.016502+08:00",
+      "checked_at": "2027-01-02T14:51:11.858561+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -9337,7 +9464,7 @@
           "publication_date": "2026-10-27"
         }
       ],
-      "content_sha256": "354ef1936d4a6171090966bac159ac0d593ab2c4fb4b70aabf25407d2438bc70",
+      "content_sha256": "293cb594d3618c4eb4a3c0eed2806822a2c73890b562b6b5c6fac01a0ceacc31",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -9345,9 +9472,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_012817",
-        "checked_at": "2027-01-01T16:24:29.016502+08:00",
+        "checked_at": "2027-01-02T14:51:11.858561+08:00",
         "publication_date": "2026-10-27",
-        "content_sha256": "354ef1936d4a6171090966bac159ac0d593ab2c4fb4b70aabf25407d2438bc70",
+        "content_sha256": "293cb594d3618c4eb4a3c0eed2806822a2c73890b562b6b5c6fac01a0ceacc31",
         "status": "collected",
         "announcements": {
           "items": [
@@ -9373,7 +9500,7 @@
             }
           ],
           "records_returned": 20,
-          "api_total_count": 260,
+          "api_total_count": 259,
           "window": "first 20 announcements only; older or omitted pages are not reviewed",
           "excluded_future_count": 0,
           "fact_reverified": false
@@ -9419,13 +9546,13 @@
           }
         ],
         "records_returned": 20,
-        "api_total_count": 260,
+        "api_total_count": 259,
         "window": "first 20 announcements only; older or omitted pages are not reviewed",
         "excluded_future_count": 0,
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "manager_011370",
@@ -9436,10 +9563,10 @@
       "family": "manager_011370",
       "code": "011370",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:29.427183+08:00",
+      "checked_at": "2027-01-02T14:51:11.909274+08:00",
       "publication_date": "2025-03-04",
       "date_candidates": [],
-      "content_sha256": "63c167809ca71b6b694b193fdd6dd791902cbe150f5c9f19bec5c950d8bced84",
+      "content_sha256": "379bbf0c37c83f643645694ae29c86f04d9a7d110cbe76e0b6cbb372f06545d4",
       "excerpt": "",
       "http_status": 200,
       "error": null,
@@ -9447,9 +9574,9 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "manager_011370",
-        "checked_at": "2027-01-01T16:24:29.427183+08:00",
+        "checked_at": "2027-01-02T14:51:11.909274+08:00",
         "publication_date": "2025-03-04",
-        "content_sha256": "63c167809ca71b6b694b193fdd6dd791902cbe150f5c9f19bec5c950d8bced84",
+        "content_sha256": "379bbf0c37c83f643645694ae29c86f04d9a7d110cbe76e0b6cbb372f06545d4",
         "status": "collected",
         "manager": {
           "appointments": [
@@ -9564,7 +9691,7 @@
         "fact_reverified": false
       },
       "attempted": true,
-      "change_status": "unchanged bytes; not reverified"
+      "change_status": "changed"
     },
     {
       "id": "announcements_011370",
@@ -9575,7 +9702,7 @@
       "family": "manager_011370",
       "code": "011370",
       "status": "collected",
-      "checked_at": "2027-01-01T16:24:30.007834+08:00",
+      "checked_at": "2027-01-02T14:51:12.255647+08:00",
       "publication_date": "2026-10-27",
       "date_candidates": [
         {
@@ -9617,7 +9744,7 @@
       "requires_independent_review": true,
       "last_success": {
         "id": "announcements_011370",
-        "checked_at": "2027-01-01T16:24:30.007834+08:00",
+        "checked_at": "2027-01-02T14:51:12.255647+08:00",
         "publication_date": "2026-10-27",
         "content_sha256": "03f17b162ef930486bb814940f876a0bdc745ba48910bc1773164de2d0a8fe2f",
         "status": "collected",
@@ -9806,7 +9933,7 @@
       "title": "current",
       "present": true,
       "status": "needs independent review",
-      "content_sha256": "6daa533ceeafd258b2ecc6426a5ff85bdd0a2ddb4f3349bc813e1706ea3a2957",
+      "content_sha256": "32ff10ab390ad75e90ecf4f604590fc17e1d7e9d20c43347d46acc91afeaca96",
       "last_independent_review": "2026-11-22",
       "verified_on": null,
       "related_fresh_check_ids": [
@@ -10752,17 +10879,28 @@
       "status": "needs independent review",
       "last_independent_review": "2026-11-22",
       "independent_review_complete": false,
-      "is_new_manager": null,
-      "new_manager_or_appointment": null,
+      "is_new_manager": false,
+      "new_manager_or_appointment": false,
       "appointment_changed_since_previous_collection": null,
-      "appointment_signature": null,
-      "current_managers": null,
-      "current_appointments": [],
+      "appointment_signature": "402e35284587169fcea7abf407439b5570b331aed2f9cc64fb7ecb027a6d25ab",
+      "current_managers": [
+        "田维"
+      ],
+      "current_appointments": [
+        {
+          "start_date": "2024-12-06",
+          "end_date": null,
+          "managers": [
+            "田维"
+          ],
+          "end_marker": "至今"
+        }
+      ],
       "source_checks": [
         "manager_022415",
         "announcements_022415"
       ],
-      "evidence_status": "partial",
+      "evidence_status": "collected",
       "disclosure_ids": [
         "AN202610301831251690",
         "AN202610271830981947"
@@ -10961,17 +11099,28 @@
       "status": "needs independent review",
       "last_independent_review": "2026-11-22",
       "independent_review_complete": false,
-      "is_new_manager": null,
-      "new_manager_or_appointment": null,
+      "is_new_manager": true,
+      "new_manager_or_appointment": false,
       "appointment_changed_since_previous_collection": null,
-      "appointment_signature": null,
-      "current_managers": null,
-      "current_appointments": [],
+      "appointment_signature": "d802fe4b098f2f1af18cf8dc763dd2326d1336bb0573feeed58c22a92d2df529",
+      "current_managers": [
+        "黄蕴藉"
+      ],
+      "current_appointments": [
+        {
+          "start_date": "2026-05-29",
+          "end_date": null,
+          "managers": [
+            "黄蕴藉"
+          ],
+          "end_marker": "至今"
+        }
+      ],
       "source_checks": [
         "manager_010390",
         "announcements_010390"
       ],
-      "evidence_status": "partial",
+      "evidence_status": "collected",
       "disclosure_ids": [],
       "disclosures": [],
       "new_disclosure_ids": [],
@@ -10989,7 +11138,7 @@
       "independent_review_complete": false,
       "is_new_manager": false,
       "new_manager_or_appointment": false,
-      "appointment_changed_since_previous_collection": null,
+      "appointment_changed_since_previous_collection": false,
       "appointment_signature": "78d7e2a3e3ec23b87208b2857ea2572b8e2fca0fc25e61678b2fae0f6f212e9f",
       "current_managers": [
         "莫海波"
@@ -11050,7 +11199,7 @@
       "independent_review_complete": false,
       "is_new_manager": false,
       "new_manager_or_appointment": false,
-      "appointment_changed_since_previous_collection": null,
+      "appointment_changed_since_previous_collection": false,
       "appointment_signature": "db2ac5f9c17fcb2b21326313fb27444af85c32f97789bf280882f5ec337ba6ff",
       "current_managers": [
         "何帅"
@@ -11190,17 +11339,28 @@
       "status": "needs independent review",
       "last_independent_review": "2026-11-22",
       "independent_review_complete": false,
-      "is_new_manager": null,
-      "new_manager_or_appointment": null,
+      "is_new_manager": false,
+      "new_manager_or_appointment": false,
       "appointment_changed_since_previous_collection": null,
-      "appointment_signature": null,
-      "current_managers": null,
-      "current_appointments": [],
+      "appointment_signature": "e72f4acececf183875336430dc8d49ec929456e0c76aae10e7232bad1533966c",
+      "current_managers": [
+        "徐彦"
+      ],
+      "current_appointments": [
+        {
+          "start_date": "2019-12-30",
+          "end_date": null,
+          "managers": [
+            "徐彦"
+          ],
+          "end_marker": "至今"
+        }
+      ],
       "source_checks": [
         "manager_008270",
         "announcements_008270"
       ],
-      "evidence_status": "partial",
+      "evidence_status": "collected",
       "disclosure_ids": [
         "AN202610271831024849",
         "AN202610271830979311",
@@ -11621,6 +11781,7 @@
       "family": "manager_010390",
       "status": "historical; related family collected",
       "related_fresh_check_ids": [
+        "manager_010390",
         "announcements_010390"
       ],
       "historical": true,
@@ -11976,6 +12137,7 @@
       "family": "manager_022415",
       "status": "historical; related family collected",
       "related_fresh_check_ids": [
+        "manager_022415",
         "announcements_022415"
       ],
       "historical": true,
@@ -12043,6 +12205,7 @@
       "family": "manager_010390",
       "status": "historical; related family collected",
       "related_fresh_check_ids": [
+        "manager_010390",
         "announcements_010390"
       ],
       "historical": true,
@@ -12110,6 +12273,7 @@
       "family": "manager_008270",
       "status": "historical; related family collected",
       "related_fresh_check_ids": [
+        "manager_008270",
         "announcements_008270"
       ],
       "historical": true,
@@ -12614,8 +12778,8 @@
   ],
   "coverage": {
     "attempted": 82,
-    "success": 76,
-    "failed": 6,
+    "success": 79,
+    "failed": 3,
     "groups": {
       "macro_market": {
         "attempted": 15,
@@ -12633,8 +12797,8 @@
       },
       "manager": {
         "attempted": 14,
-        "success": 11,
-        "failed": 3,
+        "success": 14,
+        "failed": 0,
         "planned": 14,
         "not_attempted": 0
       },
@@ -12657,6 +12821,18 @@
     "not_attempted": 0
   },
   "changes": [
+    {
+      "kind": "site",
+      "status": "needs independent review",
+      "change": "changed",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "intel_schema_reference",
+      "status": "needs independent review",
+      "change": "changed",
+      "requires_independent_review": true
+    },
     {
       "kind": "source",
       "id": "fed_calendar",
@@ -12683,7 +12859,91 @@
     },
     {
       "kind": "source",
-      "id": "nav_006038",
+      "id": "nav_008270",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "nav_019484",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_021902",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_011066",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_021180",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_022714",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "announcements_022714",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_519697",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_027170",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_019032",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_017787",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_020254",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_012817",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "announcements_012817",
+      "status": "needs independent review",
+      "requires_independent_review": true
+    },
+    {
+      "kind": "source",
+      "id": "manager_011370",
       "status": "needs independent review",
       "requires_independent_review": true
     }
@@ -12706,24 +12966,6 @@
       "status": "failed",
       "error": "Short, empty, or access-challenge index",
       "http_status": 200
-    },
-    {
-      "id": "manager_022415",
-      "status": "failed",
-      "error": "URLError",
-      "http_status": null
-    },
-    {
-      "id": "manager_010390",
-      "status": "failed",
-      "error": "URLError",
-      "http_status": null
-    },
-    {
-      "id": "manager_008270",
-      "status": "failed",
-      "error": "URLError",
-      "http_status": null
     }
   ],
   "errors": [
@@ -12744,24 +12986,6 @@
       "status": "failed",
       "error": "Short, empty, or access-challenge index",
       "http_status": 200
-    },
-    {
-      "id": "manager_022415",
-      "status": "failed",
-      "error": "URLError",
-      "http_status": null
-    },
-    {
-      "id": "manager_010390",
-      "status": "failed",
-      "error": "URLError",
-      "http_status": null
-    },
-    {
-      "id": "manager_008270",
-      "status": "failed",
-      "error": "URLError",
-      "http_status": null
     }
   ],
   "limitations": [

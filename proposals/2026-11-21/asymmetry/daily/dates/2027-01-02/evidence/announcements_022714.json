@@ -1,0 +1,113 @@
+{
+  "id": "announcements_022714",
+  "name": "万家新兴蓝筹C disclosures",
+  "url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=022714&pageIndex=1&pageSize=20&type=0",
+  "kind": "announcements",
+  "group": "announcements",
+  "family": "manager_022714",
+  "code": "022714",
+  "status": "collected",
+  "checked_at": "2027-01-02T14:51:08.962513+08:00",
+  "publication_date": "2026-10-27",
+  "date_candidates": [
+    {
+      "title": "万家基金管理有限公司关于旗下基金2026年第3季度报告提示性公告",
+      "url": "https://fund.eastmoney.com/gonggao/022714,AN202610271830997609.html",
+      "publication_date": "2026-10-27"
+    },
+    {
+      "title": "万家新兴蓝筹灵活配置混合型证券投资基金2026年第3季度报告",
+      "url": "https://fund.eastmoney.com/gonggao/022714,AN202610271830981439.html",
+      "publication_date": "2026-10-27"
+    }
+  ],
+  "content_sha256": "8e76cfb34a20a4e5523e2bb5ddfc0933d88084091d35c2003038a169d69b275e",
+  "excerpt": "",
+  "http_status": 200,
+  "error": null,
+  "fact_reverified": false,
+  "requires_independent_review": true,
+  "last_success": {
+    "id": "announcements_022714",
+    "checked_at": "2027-01-02T14:51:08.962513+08:00",
+    "publication_date": "2026-10-27",
+    "content_sha256": "8e76cfb34a20a4e5523e2bb5ddfc0933d88084091d35c2003038a169d69b275e",
+    "status": "collected",
+    "announcements": {
+      "items": [
+        {
+          "id": "AN202610271830997609",
+          "title": "万家基金管理有限公司关于旗下基金2026年第3季度报告提示性公告",
+          "publication_date": "2026-10-27",
+          "kind": "periodic_report",
+          "url": "https://fund.eastmoney.com/gonggao/022714,AN202610271830997609.html",
+          "body_reviewed": false,
+          "requires_independent_review": true,
+          "new_since_independent_review": false
+        },
+        {
+          "id": "AN202610271830981439",
+          "title": "万家新兴蓝筹灵活配置混合型证券投资基金2026年第3季度报告",
+          "publication_date": "2026-10-27",
+          "kind": "periodic_report",
+          "url": "https://fund.eastmoney.com/gonggao/022714,AN202610271830981439.html",
+          "body_reviewed": false,
+          "requires_independent_review": true,
+          "new_since_independent_review": false
+        }
+      ],
+      "records_returned": 20,
+      "api_total_count": 126,
+      "window": "first 20 announcements only; older or omitted pages are not reviewed",
+      "excluded_future_count": 0,
+      "fact_reverified": false
+    },
+    "date_candidates": [
+      {
+        "title": "万家基金管理有限公司关于旗下基金2026年第3季度报告提示性公告",
+        "url": "https://fund.eastmoney.com/gonggao/022714,AN202610271830997609.html",
+        "publication_date": "2026-10-27"
+      },
+      {
+        "title": "万家新兴蓝筹灵活配置混合型证券投资基金2026年第3季度报告",
+        "url": "https://fund.eastmoney.com/gonggao/022714,AN202610271830981439.html",
+        "publication_date": "2026-10-27"
+      }
+    ],
+    "excerpt": ""
+  },
+  "stale": false,
+  "bytes": 6069,
+  "final_url": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=022714&pageIndex=1&pageSize=20&type=0",
+  "announcements": {
+    "items": [
+      {
+        "id": "AN202610271830997609",
+        "title": "万家基金管理有限公司关于旗下基金2026年第3季度报告提示性公告",
+        "publication_date": "2026-10-27",
+        "kind": "periodic_report",
+        "url": "https://fund.eastmoney.com/gonggao/022714,AN202610271830997609.html",
+        "body_reviewed": false,
+        "requires_independent_review": true,
+        "new_since_independent_review": false
+      },
+      {
+        "id": "AN202610271830981439",
+        "title": "万家新兴蓝筹灵活配置混合型证券投资基金2026年第3季度报告",
+        "publication_date": "2026-10-27",
+        "kind": "periodic_report",
+        "url": "https://fund.eastmoney.com/gonggao/022714,AN202610271830981439.html",
+        "body_reviewed": false,
+        "requires_independent_review": true,
+        "new_since_independent_review": false
+      }
+    ],
+    "records_returned": 20,
+    "api_total_count": 126,
+    "window": "first 20 announcements only; older or omitted pages are not reviewed",
+    "excluded_future_count": 0,
+    "fact_reverified": false
+  },
+  "attempted": true,
+  "change_status": "changed"
+}
